@@ -17,7 +17,7 @@
   "sale_method": "Asking price",
   "deadline_at": null,
   "listed_at": "2026-10-27T01:44:43.253000+00:00",
-  "days_on_market": 32,
+  "days_on_market": 33,
   "lat": -36.7395926,
   "lon": 174.7472287,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2337797087.jpg",
@@ -29,11 +29,11 @@
   "estimate_high": 2030460,
   "estimate_source": "homes_avm",
   "estimate_updated_at": "2026-11-25T11:00:00+00:00",
-  "comp_low": 1650820,
-  "comp_mid": 1908261,
+  "comp_low": 1650592,
+  "comp_mid": 1900000,
   "comp_high": 2077872,
   "comp_confidence": "high",
-  "comp_n": 111,
+  "comp_n": 112,
   "value_low": 1797619,
   "value_mid": 1914039,
   "value_high": 2030460,
@@ -51,8 +51,8 @@
   "ask_gap": -115039,
   "ask_gap_pct": -0.0601,
   "deal_gap": 0.0601,
-  "view_count": 2016,
-  "watchers": 47,
+  "view_count": 2036,
+  "watchers": 48,
   "is_standard": 1,
   "standard_reason": null,
   "tenure": "freehold",
@@ -63,7 +63,7 @@
   "change_signal": "price increase",
   "change_count": 12,
   "last_change_at": "2026-11-26T15:59:00.214563+00:00",
-  "days_since_last_change": 2.31,
+  "days_since_last_change": 3.47,
   "price_drop_count": 0,
   "description_change_count": 5,
   "prior_sale_count": 1,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 5,
-  "sale_pressure": 75.3,
+  "sale_pressure": 75.5,
   "sale_pressure_label": "high",
-  "model_low": 1767470,
-  "model_mid": 1919695,
-  "model_high": 2099221,
+  "model_low": 1764304,
+  "model_mid": 1919033,
+  "model_high": 2098375,
   "model_confidence": "high",
-  "text_signal_pct": -3.2251,
-  "description_index": -0.184861,
+  "text_signal_pct": 2.3599,
+  "description_index": 0.127736,
   "events_count": 12,
   "last_event": "new_listing",
   "schools": [
@@ -288,52 +288,33 @@
   ],
   "model": {
     "listing_id": 6199685040,
-    "low": 1767470,
-    "mid": 1919695,
-    "high": 2099221,
+    "low": 1764304,
+    "mid": 1919033,
+    "high": 2098375,
     "confidence": "high",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0826, 0.0894], \"rel_width\": 0.1728, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0841, 0.0893], \"rel_width\": 0.1741, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
   },
   "text": {
     "listing_id": 6199685040,
     "word_count": 172,
     "exclamations": 1,
-    "urgency": 0.376,
+    "urgency": 0.3757,
     "luxury": 0.0,
     "condition_renovation": 0.2471,
-    "views_waterfront": 0.4698,
-    "family_school": 0.3052,
+    "views_waterfront": 0.4692,
+    "family_school": 0.3089,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.5173,
-    "description_premium_pct": -3.2251,
-    "description_index": -0.184861,
+    "description_premium_pct": 2.3599,
+    "description_index": 0.127736,
     "lexicon_hits_json": "{\"urgency\": 1, \"luxury\": 0, \"condition_renovation\": 1, \"views_waterfront\": 3, \"family_school\": 3, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-11-28T23:24:56.536741+00:00",
+    "updated_at": "2026-11-30T03:20:38.180013+00:00",
     "top_topics": [
       {
-        "topic_id": 10,
-        "weight": 0.476774,
-        "label": "Sea views & coastal outlook",
-        "top_terms": [
-          "sea",
-          "sea views",
-          "views",
-          "elevated",
-          "rangitoto",
-          "position",
-          "outlook",
-          "elevated position",
-          "spectacular",
-          "gulf",
-          "sweeping",
-          "rangitoto college"
-        ]
-      },
-      {
         "topic_id": 4,
-        "weight": 0.209741,
+        "weight": 0.244532,
         "label": "Apartment / lock-up-and-leave",
         "top_terms": [
           "apartment",
@@ -346,13 +327,13 @@
           "complex",
           "balcony",
           "kensington",
-          "restaurants",
-          "bedroom apartment"
+          "pool",
+          "restaurants"
         ]
       },
       {
         "topic_id": 2,
-        "weight": 0.192373,
+        "weight": 0.224318,
         "label": "New build / brand-new quality",
         "top_terms": [
           "brand new",
@@ -363,15 +344,34 @@
           "new",
           "single",
           "easy care",
-          "quality",
           "care",
+          "quality",
           "new home",
-          "stylish"
+          "convenience"
+        ]
+      },
+      {
+        "topic_id": 10,
+        "weight": 0.161153,
+        "label": "Resort amenities (pool / tennis / spa)",
+        "top_terms": [
+          "views",
+          "residence",
+          "expansive",
+          "scale",
+          "waterfront",
+          "gulf",
+          "harbour",
+          "spectacular",
+          "pool",
+          "hauraki",
+          "hauraki gulf",
+          "elevated"
         ]
       },
       {
         "topic_id": 6,
-        "weight": 0.052,
+        "weight": 0.099336,
         "label": "Parking, garden & section",
         "top_terms": [
           "street",
@@ -379,13 +379,13 @@
           "parking",
           "fully fenced",
           "garden",
+          "brick",
           "fully",
           "room",
           "street parking",
-          "brick",
-          "double",
           "sunny",
-          "plus"
+          "north facing",
+          "facing"
         ]
       }
     ]
@@ -525,14 +525,14 @@
     "first_description_change_at": "2026-11-16T14:36:55.487134+00:00",
     "last_description_change_at": "2026-11-25T20:12:17.182461+00:00",
     "days_to_first_change": 28.34,
-    "days_since_last_change": 4.0,
+    "days_since_last_change": 5.17,
     "avg_days_between_changes": null,
     "cumulative_change": 0,
     "cumulative_change_pct": 0.0,
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": "set",
-    "updated_at": "2026-11-28T23:24:55.391539+00:00"
+    "updated_at": "2026-11-30T03:20:36.990737+00:00"
   },
   "body": "Sometimes, it all comes down to timing. If you've considered this property before, or perhaps overlooked it, now could be the time to take another look. With our vendor committed to a new venture, there's genuine motivation to get a deal done.\r\n\r\nAnd the bonus? The property is vacant, so you could be settling in and celebrating Christmas in your new home!\r\n\r\n* Motivated Vendor: Committed to their next venture and ready to make a move.\r\n* Great Location: An easy stroll to Mairangi Bay village and beach, zoned for Rangitoto College and just minutes from the Constellation motorway link.\r\n* Sunshine: A warm northerly aspect welcomes natural light and sunshine into the home.\r\n* Flexible Living: Visually appealing, with a spacious and versatile floorplan, two ensuite bedrooms, open-plan living and a generous master retreat.\r\n* Easy Care: A lift connecting all levels, low-maintenance living and an ideal lock-and-leave option.\r\n* Sea Views: Enjoy expansive sea views from the master suite.\r\n\r\nOur vendor is ready to negotiate. A fantastic opportunity in this enviable location.\r\n\r\nMore property information please click on:\r\nhttps://www.harcourtsfiles.co.nz/listings/AV51\r\n\r\nAll agents welcome for conjunctional sales.",
   "photos": [
@@ -887,18 +887,18 @@
       "estimate_mid": 2030000
     },
     {
-      "property_id": "77529e50-4b3d-4015-b0af-d7728aa4c95d",
-      "address": "67A Sunrise Avenue, Murrays Bay, Auckland",
-      "sale_price": 1410000,
-      "sale_date": "2026-11-26T00:00:00+00:00",
-      "distance_km": 0.73,
-      "bedrooms": 3,
-      "bathrooms": 2,
+      "property_id": "56469668-3974-4944-a56e-c4fdfb52ec17",
+      "address": "7 Brighton Terrace, Mairangi Bay, Auckland",
+      "sale_price": 2750000,
+      "sale_date": "2026-11-10T00:00:00+00:00",
+      "distance_km": 0.64,
+      "bedrooms": 4,
+      "bathrooms": 3,
       "land_area": null,
       "floor_area": null,
       "property_type": null,
-      "cv": 1350000,
-      "estimate_mid": 1400000
+      "cv": 3300000,
+      "estimate_mid": 2800000
     }
   ],
   "valuation": {
@@ -921,21 +921,21 @@
       {
         "name": "Nearby sold comparables",
         "range": "$1.65M – $2.08M",
-        "low": 1650820,
-        "mid": 1908261,
+        "low": 1650592,
+        "mid": 1900000,
         "high": 2077872,
-        "updated_at": "2026-11-28T23:24:55.391539+00:00",
+        "updated_at": "2026-11-30T03:20:36.990737+00:00",
         "confidence": "high",
-        "n": 111,
+        "n": 112,
         "basis": {
           "confidence": "high",
           "source": "sold_comps",
-          "n": 111,
-          "n_eff": 20.23,
+          "n": 112,
+          "n_eff": 20.48,
           "radius_km": 3.0,
-          "median_ratio": 1.0043,
-          "iqr_ratio": 0.2238,
-          "same_suburb": 31,
+          "median_ratio": 1.0,
+          "iqr_ratio": 0.2249,
+          "same_suburb": 32,
           "model_version": "comp-cv-v1"
         }
       },

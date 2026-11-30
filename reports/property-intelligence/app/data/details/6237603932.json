@@ -17,7 +17,7 @@
   "sale_method": "Auction",
   "deadline_at": "2026-12-15T20:30:00+00:00",
   "listed_at": "2026-11-18T22:06:13.153000+00:00",
-  "days_on_market": 9,
+  "days_on_market": 10,
   "lat": -36.7672501,
   "lon": 174.7666931,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2342950980.jpg",
@@ -51,7 +51,7 @@
   "ask_gap": null,
   "ask_gap_pct": null,
   "deal_gap": null,
-  "view_count": 1304,
+  "view_count": 1372,
   "watchers": 47,
   "is_standard": 1,
   "standard_reason": null,
@@ -63,7 +63,7 @@
   "change_signal": null,
   "change_count": 2,
   "last_change_at": "2026-11-26T18:10:19.376220+00:00",
-  "days_since_last_change": 2.22,
+  "days_since_last_change": 3.38,
   "price_drop_count": 0,
   "description_change_count": 0,
   "prior_sale_count": 1,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 0,
-  "sale_pressure": 1.5,
+  "sale_pressure": 1.7,
   "sale_pressure_label": "low",
-  "model_low": 2090769,
-  "model_mid": 2270839,
-  "model_high": 2483203,
+  "model_low": 2088311,
+  "model_mid": 2271457,
+  "model_high": 2483734,
   "model_confidence": "medium",
-  "text_signal_pct": -20.0843,
-  "description_index": -1.264262,
+  "text_signal_pct": -8.7771,
+  "description_index": -0.503074,
   "events_count": 2,
   "last_event": "new_listing",
   "schools": [
@@ -298,11 +298,11 @@
   ],
   "model": {
     "listing_id": 6237603932,
-    "low": 2090769,
-    "mid": 2270839,
-    "high": 2483203,
+    "low": 2088311,
+    "mid": 2271457,
+    "high": 2483734,
     "confidence": "medium",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0826, 0.0894], \"rel_width\": 0.1728, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0841, 0.0893], \"rel_width\": 0.1741, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
   },
   "text": {
     "listing_id": 6237603932,
@@ -311,39 +311,39 @@
     "urgency": 0.0,
     "luxury": 0.0,
     "condition_renovation": 0.2796,
-    "views_waterfront": 0.1772,
-    "family_school": 0.2303,
+    "views_waterfront": 0.177,
+    "family_school": 0.233,
     "investment": 0.0,
-    "risk": 0.5047,
+    "risk": 0.5015,
     "readability": 0.6297,
-    "description_premium_pct": -20.0843,
-    "description_index": -1.264262,
+    "description_premium_pct": -8.7771,
+    "description_index": -0.503074,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 0, \"condition_renovation\": 1, \"views_waterfront\": 1, \"family_school\": 2, \"investment\": 0, \"risk\": 1}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-11-28T23:24:56.536741+00:00",
+    "updated_at": "2026-11-30T03:20:38.180013+00:00",
     "top_topics": [
       {
         "topic_id": 8,
-        "weight": 0.518884,
+        "weight": 0.58916,
         "label": "Bedrooms, bathrooms & layout",
         "top_terms": [
-          "separate",
-          "bathroom",
-          "ensuite",
-          "walk wardrobe",
-          "extended",
           "wardrobe",
-          "upstairs",
-          "extended family",
-          "guests",
+          "walk wardrobe",
+          "ensuite",
+          "walk",
           "master",
+          "upstairs",
+          "bathroom",
+          "family bathroom",
+          "suite",
+          "lounge",
           "floor",
-          "walk"
+          "master suite"
         ]
       },
       {
         "topic_id": 4,
-        "weight": 0.14106,
+        "weight": 0.106401,
         "label": "Apartment / lock-up-and-leave",
         "top_terms": [
           "apartment",
@@ -356,13 +356,32 @@
           "complex",
           "balcony",
           "kensington",
-          "restaurants",
-          "bedroom apartment"
+          "pool",
+          "restaurants"
+        ]
+      },
+      {
+        "topic_id": 1,
+        "weight": 0.085252,
+        "label": "Development & land potential",
+        "top_terms": [
+          "potential",
+          "future",
+          "site",
+          "property",
+          "development",
+          "land",
+          "subject",
+          "existing",
+          "council",
+          "value",
+          "possibilities",
+          "housing"
         ]
       },
       {
         "topic_id": 6,
-        "weight": 0.138751,
+        "weight": 0.079737,
         "label": "Parking, garden & section",
         "top_terms": [
           "street",
@@ -370,32 +389,13 @@
           "parking",
           "fully fenced",
           "garden",
+          "brick",
           "fully",
           "room",
           "street parking",
-          "brick",
-          "double",
           "sunny",
-          "plus"
-        ]
-      },
-      {
-        "topic_id": 10,
-        "weight": 0.089762,
-        "label": "Sea views & coastal outlook",
-        "top_terms": [
-          "sea",
-          "sea views",
-          "views",
-          "elevated",
-          "rangitoto",
-          "position",
-          "outlook",
-          "elevated position",
-          "spectacular",
-          "gulf",
-          "sweeping",
-          "rangitoto college"
+          "north facing",
+          "facing"
         ]
       }
     ]
@@ -460,7 +460,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-11-28T23:24:55.391539+00:00"
+    "updated_at": "2026-11-30T03:20:36.990737+00:00"
   },
   "body": "Auction: 8-12 The Promenade, Takapuna on Wednesday 16 December 2026 at 9:30AM  (unless sold prior)\r\n\r\nJust a two-minute walk from Milford Beach; the location couldn't be better.\r\n\r\nThis 1990s, two-level, four-bedroom townhouse offers comfort, size and convenience.\r\nOn the ground floor, there is the open-plan kitchen, dining, and living area, which extends into an additional living/TV room.\r\n\r\nThe dining and living areas open onto the sunny, northeast-facing courtyard, perfect for those summer BBQs. The double garage has internal access for convenience.\r\n\r\nUpstairs offers four generous bedrooms. The master bedroom includes an ensuite, a walk-through wardrobe and a peak of the sea from the Juliet balcony. An additional bathroom services the other three bedrooms.\r\n\r\n There is also a study area and a separate laundry.\r\n\r\nJust moments from the Milford shopping Mall and Milford Cruising Club and park.\r\n\r\nThis property offers huge potential for savvy buyers. The property has water tightness issues and is offered on an 'as is, where is' basis.\r\n\r\nViewing is a must!\r\n\r\nSee interactive features for this property on barfoot.co.nz. Click the \"View office website\" link at the bottom of this page.",
   "photos": [
@@ -661,20 +661,6 @@
   ],
   "comps": [
     {
-      "property_id": "7fbe1592-dfaf-4871-95b3-d67ff46ec402",
-      "address": "2E Rangitoto Terrace, Milford, Auckland",
-      "sale_price": 1400000,
-      "sale_date": "2026-09-04T00:00:00+00:00",
-      "distance_km": 0.53,
-      "bedrooms": 4,
-      "bathrooms": 3,
-      "land_area": null,
-      "floor_area": null,
-      "property_type": null,
-      "cv": 1520000,
-      "estimate_mid": 1410000
-    },
-    {
       "property_id": "fb7e7c3c-20cb-46f5-a7a7-cb89f9e14c96",
       "address": "3/6 Shakespeare Road, Milford, Auckland",
       "sale_price": 1275000,
@@ -827,6 +813,20 @@
       "property_type": null,
       "cv": 650000,
       "estimate_mid": 625000
+    },
+    {
+      "property_id": "4aa0a4e0-332a-49d5-bf1e-a3104aa6cf55",
+      "address": "201E Hurstmere Road, Takapuna, Auckland",
+      "sale_price": 1730000,
+      "sale_date": "2026-09-30T00:00:00+00:00",
+      "distance_km": 1.69,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "land_area": null,
+      "floor_area": null,
+      "property_type": null,
+      "cv": 1950000,
+      "estimate_mid": 1750000
     }
   ],
   "valuation": {
@@ -852,14 +852,14 @@
         "low": 2056061,
         "mid": 2239474,
         "high": 2405143,
-        "updated_at": "2026-11-28T23:24:55.391539+00:00",
+        "updated_at": "2026-11-30T03:20:36.990737+00:00",
         "confidence": "high",
         "n": 70,
         "basis": {
           "confidence": "high",
           "source": "sold_comps",
           "n": 70,
-          "n_eff": 9.59,
+          "n_eff": 9.53,
           "radius_km": 3.0,
           "median_ratio": 0.9737,
           "iqr_ratio": 0.1559,

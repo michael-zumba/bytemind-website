@@ -17,7 +17,7 @@
   "sale_method": "Price by negotiation",
   "deadline_at": null,
   "listed_at": "2026-06-10T23:12:13.043000+00:00",
-  "days_on_market": 170,
+  "days_on_market": 171,
   "lat": -36.5894661,
   "lon": 174.6623535,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2311813099.jpg",
@@ -51,8 +51,8 @@
   "ask_gap": null,
   "ask_gap_pct": null,
   "deal_gap": null,
-  "view_count": 1700,
-  "watchers": 28,
+  "view_count": 1709,
+  "watchers": 27,
   "is_standard": 1,
   "standard_reason": null,
   "tenure": "unknown",
@@ -63,7 +63,7 @@
   "change_signal": null,
   "change_count": 1,
   "last_change_at": "2026-11-03T21:13:49.678584+00:00",
-  "days_since_last_change": 25.09,
+  "days_since_last_change": 26.25,
   "price_drop_count": 0,
   "description_change_count": 0,
   "prior_sale_count": 0,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 3,
-  "sale_pressure": 58.3,
+  "sale_pressure": 58.5,
   "sale_pressure_label": "medium",
-  "model_low": 864990,
-  "model_mid": 1172570,
-  "model_high": 1589478,
+  "model_low": 780603,
+  "model_mid": 1063370,
+  "model_high": 1438379,
   "model_confidence": "low",
-  "text_signal_pct": -25.9819,
-  "description_index": -1.696567,
+  "text_signal_pct": -30.6586,
+  "description_index": -2.005016,
   "events_count": 1,
   "last_event": "new_listing",
   "schools": [
@@ -268,11 +268,11 @@
   ],
   "model": {
     "listing_id": 5980550309,
-    "low": 864990,
-    "mid": 1172570,
-    "high": 1589478,
+    "low": 780603,
+    "mid": 1063370,
+    "high": 1438379,
     "confidence": "low",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3042, 0.3042], \"rel_width\": 0.6179, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3091, 0.3021], \"rel_width\": 0.6186, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
   },
   "text": {
     "listing_id": 5980550309,
@@ -282,19 +282,38 @@
     "luxury": 0.0,
     "condition_renovation": 0.0,
     "views_waterfront": 0.0,
-    "family_school": 0.625,
-    "investment": 0.5543,
+    "family_school": 0.6324,
+    "investment": 0.5553,
     "risk": 0.0,
     "readability": 0.3884,
-    "description_premium_pct": -25.9819,
-    "description_index": -1.696567,
+    "description_premium_pct": -30.6586,
+    "description_index": -2.005016,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 0, \"condition_renovation\": 0, \"views_waterfront\": 0, \"family_school\": 7, \"investment\": 3, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-11-28T23:24:56.536741+00:00",
+    "updated_at": "2026-11-30T03:20:38.180013+00:00",
     "top_topics": [
       {
+        "topic_id": 11,
+        "weight": 0.432541,
+        "label": "Investment & rental income",
+        "top_terms": [
+          "extended",
+          "extended family",
+          "flexibility",
+          "living areas",
+          "areas",
+          "guests",
+          "multiple",
+          "family living",
+          "teenagers",
+          "separate",
+          "income",
+          "families"
+        ]
+      },
+      {
         "topic_id": 2,
-        "weight": 0.423737,
+        "weight": 0.356914,
         "label": "New build / brand-new quality",
         "top_terms": [
           "brand new",
@@ -305,67 +324,48 @@
           "new",
           "single",
           "easy care",
-          "quality",
           "care",
+          "quality",
           "new home",
-          "stylish"
+          "convenience"
+        ]
+      },
+      {
+        "topic_id": 3,
+        "weight": 0.085499,
+        "label": "Luxury, architectural & prestige",
+        "top_terms": [
+          "premium",
+          "quality",
+          "finishes",
+          "designer",
+          "appliances",
+          "year",
+          "luxury",
+          "comfort",
+          "designer kitchen",
+          "new",
+          "heating",
+          "design"
         ]
       },
       {
         "topic_id": 8,
-        "weight": 0.329215,
+        "weight": 0.078619,
         "label": "Bedrooms, bathrooms & layout",
         "top_terms": [
-          "separate",
-          "bathroom",
-          "ensuite",
-          "walk wardrobe",
-          "extended",
           "wardrobe",
-          "upstairs",
-          "extended family",
-          "guests",
+          "walk wardrobe",
+          "ensuite",
+          "walk",
           "master",
+          "upstairs",
+          "bathroom",
+          "family bathroom",
+          "suite",
+          "lounge",
           "floor",
-          "walk"
-        ]
-      },
-      {
-        "topic_id": 0,
-        "weight": 0.082916,
-        "label": "Family living & entertaining",
-        "top_terms": [
-          "morning",
-          "friends",
-          "relaxed",
-          "coffee",
-          "life",
-          "morning coffee",
-          "setting",
-          "inviting",
-          "sense",
-          "welcoming",
-          "step",
-          "summer"
-        ]
-      },
-      {
-        "topic_id": 11,
-        "weight": 0.080016,
-        "label": "Resort amenities (pool / tennis / spa)",
-        "top_terms": [
-          "residence",
-          "pool",
-          "expansive",
-          "scale",
-          "waterfront",
-          "substantial",
-          "swimming",
-          "swimming pool",
-          "harbour",
-          "views",
-          "spaces",
-          "setting"
+          "master suite"
         ]
       }
     ]
@@ -414,7 +414,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-11-28T23:24:55.391539+00:00"
+    "updated_at": "2026-11-30T03:20:36.990737+00:00"
   },
   "body": "Whether you are stepping onto the property ladder, growing your investment portfolio, or looking for a practical family home, this well-designed home offers outstanding value and a layout that simply works.\r\n\r\nThe heart of the home is the light-filled open-plan living, dining and kitchen area, complete with a stylish feature TV wall and seamless flow to two outdoor decks, perfect for entertaining, relaxing in the sun, or enjoying family gatherings throughout the year.\r\n\r\nThe flexible four-bedroom layout, including two master bedrooms with ensuites, making it ideal for extended family, guests, teenagers, or even flatmates. The remaining bedrooms are well-serviced by a family bathroom, creating a functional setup for busy households.\r\n\r\nDesigned with family living in mind, the home offers excellent separation between bedrooms while keeping the main living spaces connected and welcoming. The indoor-outdoor flow is effortless, giving everyone plenty of room to enjoy both inside and out.\r\n\r\nKey Features:\r\n• Four bedrooms, including two master with ensuites\r\n• Two sunny outdoor decks\r\n• Spacious open-plan living, dining and kitchen\r\n• Stylish feature TV wall\r\n• Excellent indoor-outdoor flow\r\n• Family-friendly layout with great separation of space\r\n• Affordable option for first-home buyers and investors\r\n\r\nContact us today for your private viewing or attend our Open Home.\r\n\r\nSee interactive features for this property on barfoot.co.nz. Click the \"View office website\" link at the bottom of this page.",
   "photos": [
@@ -633,14 +633,14 @@
         "low": 1045000,
         "mid": 1135000,
         "high": 1427500,
-        "updated_at": "2026-11-28T23:24:55.391539+00:00",
+        "updated_at": "2026-11-30T03:20:36.990737+00:00",
         "confidence": "medium",
         "n": 73,
         "basis": {
           "confidence": "medium",
           "source": "sold_comps_absolute",
           "n": 73,
-          "n_eff": 22.93,
+          "n_eff": 22.79,
           "radius_km": 3.0,
           "iqr_ratio": 0.337,
           "same_suburb": 41,

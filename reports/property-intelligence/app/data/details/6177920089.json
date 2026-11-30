@@ -17,7 +17,7 @@
   "sale_method": "Price by negotiation",
   "deadline_at": null,
   "listed_at": "2026-10-13T14:15:37.700000+00:00",
-  "days_on_market": 46,
+  "days_on_market": 47,
   "lat": -36.7372627,
   "lon": 174.747345,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2334960095.jpg",
@@ -29,11 +29,11 @@
   "estimate_high": 1496263,
   "estimate_source": "homes_avm",
   "estimate_updated_at": "2026-11-25T11:00:00+00:00",
-  "comp_low": 1137500,
-  "comp_mid": 1305652,
-  "comp_high": 1430000,
+  "comp_low": 1129508,
+  "comp_mid": 1300000,
+  "comp_high": 1421702,
   "comp_confidence": "high",
-  "comp_n": 114,
+  "comp_n": 115,
   "value_low": 1324681,
   "value_mid": 1410472,
   "value_high": 1496263,
@@ -63,7 +63,7 @@
   "change_signal": null,
   "change_count": 3,
   "last_change_at": "2026-11-25T20:12:15.813445+00:00",
-  "days_since_last_change": 3.13,
+  "days_since_last_change": 4.3,
   "price_drop_count": 0,
   "description_change_count": 0,
   "prior_sale_count": 5,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 3,
-  "sale_pressure": 37.7,
+  "sale_pressure": 37.8,
   "sale_pressure_label": "low",
-  "model_low": 1243951,
-  "model_mid": 1351087,
-  "model_high": 1477438,
+  "model_low": 1242667,
+  "model_mid": 1351649,
+  "model_high": 1477967,
   "model_confidence": "high",
-  "text_signal_pct": -5.6161,
-  "description_index": -0.325937,
+  "text_signal_pct": -12.2363,
+  "description_index": -0.714773,
   "events_count": 3,
   "last_event": "cv_change",
   "schools": [
@@ -278,11 +278,11 @@
   ],
   "model": {
     "listing_id": 6177920089,
-    "low": 1243951,
-    "mid": 1351087,
-    "high": 1477438,
+    "low": 1242667,
+    "mid": 1351649,
+    "high": 1477967,
     "confidence": "high",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0826, 0.0894], \"rel_width\": 0.1728, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0841, 0.0893], \"rel_width\": 0.1741, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
   },
   "text": {
     "listing_id": 6177920089,
@@ -291,20 +291,39 @@
     "urgency": 0.0,
     "luxury": 0.0,
     "condition_renovation": 0.3728,
-    "views_waterfront": 0.1181,
-    "family_school": 0.9211,
+    "views_waterfront": 0.118,
+    "family_school": 0.932,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.4121,
-    "description_premium_pct": -5.6161,
-    "description_index": -0.325937,
+    "description_premium_pct": -12.2363,
+    "description_index": -0.714773,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 0, \"condition_renovation\": 2, \"views_waterfront\": 1, \"family_school\": 12, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-11-28T23:24:56.536741+00:00",
+    "updated_at": "2026-11-30T03:20:38.180013+00:00",
     "top_topics": [
       {
+        "topic_id": 11,
+        "weight": 0.264939,
+        "label": "Investment & rental income",
+        "top_terms": [
+          "extended",
+          "extended family",
+          "flexibility",
+          "living areas",
+          "areas",
+          "guests",
+          "multiple",
+          "family living",
+          "teenagers",
+          "separate",
+          "income",
+          "families"
+        ]
+      },
+      {
         "topic_id": 7,
-        "weight": 0.234381,
+        "weight": 0.220141,
         "label": "School zones & catchments",
         "top_terms": [
           "macleans",
@@ -315,15 +334,15 @@
           "suburb intermediate",
           "primary",
           "marina",
+          "suburb marina",
           "pigeon",
           "pigeon mountain",
-          "mountain",
-          "suburb marina"
+          "mountain"
         ]
       },
       {
         "topic_id": 6,
-        "weight": 0.138262,
+        "weight": 0.146665,
         "label": "Parking, garden & section",
         "top_terms": [
           "street",
@@ -331,37 +350,18 @@
           "parking",
           "fully fenced",
           "garden",
+          "brick",
           "fully",
           "room",
           "street parking",
-          "brick",
-          "double",
           "sunny",
-          "plus"
-        ]
-      },
-      {
-        "topic_id": 8,
-        "weight": 0.124463,
-        "label": "Bedrooms, bathrooms & layout",
-        "top_terms": [
-          "separate",
-          "bathroom",
-          "ensuite",
-          "walk wardrobe",
-          "extended",
-          "wardrobe",
-          "upstairs",
-          "extended family",
-          "guests",
-          "master",
-          "floor",
-          "walk"
+          "north facing",
+          "facing"
         ]
       },
       {
         "topic_id": 4,
-        "weight": 0.105466,
+        "weight": 0.117067,
         "label": "Apartment / lock-up-and-leave",
         "top_terms": [
           "apartment",
@@ -374,8 +374,8 @@
           "complex",
           "balcony",
           "kensington",
-          "restaurants",
-          "bedroom apartment"
+          "pool",
+          "restaurants"
         ]
       }
     ]
@@ -479,7 +479,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-11-28T23:24:55.391539+00:00"
+    "updated_at": "2026-11-30T03:20:36.990737+00:00"
   },
   "body": "Perfectly located in the heart of Mairangi Bay, this delightful weatherboard dwelling presents purchasers with an opportunity to secure a home in this vibrant and popular seaside community. Occupying its own 812m² freehold site in a family-friendly cul-de-sac, you are within walking distance of gorgeous beaches, village shops, and some of the best schools in Auckland.\r\n\r\nFull of character, this beautifully presented property delivers on spaces both inside and out, catering perfectly to families at all ages and stages. Four bedrooms, three bathrooms, and multiple living areas are arranged over two levels. The independent ground floor features a bedroom, bathroom, and living area—ideal for extended family, teens, or overnight guests. The main floor boasts a bright and spacious living room with a kitchen, offering a seamless connection to the private, sun-drenched deck and garden, giving you every reason to relax, enjoy the outdoors, and host BBQs with friends and family.\r\n\r\nSet in the ultimate location in Auckland's most sought-after suburb, it's only a short stroll to beautiful beaches and all the wonderful amenities of Mairangi Bay Village, including vibrant cafes, restaurants, wine bars, supermarkets, and an abundance of sports clubs. Rangitoto College, Murrays Bay Intermediate, and Murrays Bay School are all within walking distance, with a local kindergarten situated at the end of the street. What more could your family need?\r\n\r\nProperties in this suburb rarely stay on the market for long, so call me today for more information or welcome to our open homes.",
   "photos": [
@@ -721,6 +721,20 @@
       "estimate_mid": 1460000
     },
     {
+      "property_id": "56469668-3974-4944-a56e-c4fdfb52ec17",
+      "address": "7 Brighton Terrace, Mairangi Bay, Auckland",
+      "sale_price": 2750000,
+      "sale_date": "2026-11-10T00:00:00+00:00",
+      "distance_km": 0.54,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "land_area": null,
+      "floor_area": null,
+      "property_type": null,
+      "cv": 3300000,
+      "estimate_mid": 2800000
+    },
+    {
       "property_id": "77529e50-4b3d-4015-b0af-d7728aa4c95d",
       "address": "67A Sunrise Avenue, Murrays Bay, Auckland",
       "sale_price": 1410000,
@@ -831,20 +845,6 @@
       "property_type": null,
       "cv": 1650000,
       "estimate_mid": 2030000
-    },
-    {
-      "property_id": "5212a748-2986-47d9-9a50-f22cde47fd96",
-      "address": "33 Saddleback Rise, Murrays Bay, Auckland",
-      "sale_price": 1750000,
-      "sale_date": "2026-09-17T00:00:00+00:00",
-      "distance_km": 0.72,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "land_area": null,
-      "floor_area": null,
-      "property_type": null,
-      "cv": 1500000,
-      "estimate_mid": 1750000
     }
   ],
   "valuation": {
@@ -866,22 +866,22 @@
       },
       {
         "name": "Nearby sold comparables",
-        "range": "$1.14M – $1.43M",
-        "low": 1137500,
-        "mid": 1305652,
-        "high": 1430000,
-        "updated_at": "2026-11-28T23:24:55.391539+00:00",
+        "range": "$1.13M – $1.42M",
+        "low": 1129508,
+        "mid": 1300000,
+        "high": 1421702,
+        "updated_at": "2026-11-30T03:20:36.990737+00:00",
         "confidence": "high",
-        "n": 114,
+        "n": 115,
         "basis": {
           "confidence": "high",
           "source": "sold_comps",
-          "n": 114,
-          "n_eff": 20.49,
+          "n": 115,
+          "n_eff": 20.77,
           "radius_km": 3.0,
-          "median_ratio": 1.0043,
-          "iqr_ratio": 0.224,
-          "same_suburb": 31,
+          "median_ratio": 1.0,
+          "iqr_ratio": 0.2248,
+          "same_suburb": 32,
           "model_version": "comp-cv-v1"
         }
       },

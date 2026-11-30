@@ -17,7 +17,7 @@
   "sale_method": "Auction",
   "deadline_at": "2026-12-15T21:00:00+00:00",
   "listed_at": "2026-11-25T03:22:53.103000+00:00",
-  "days_on_market": 3,
+  "days_on_market": 4,
   "lat": -36.8615287,
   "lon": 174.8422894,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2344253036.jpg",
@@ -29,11 +29,11 @@
   "estimate_high": 1683343,
   "estimate_source": "homes_avm",
   "estimate_updated_at": "2026-11-25T11:00:00+00:00",
-  "comp_low": 1343158,
+  "comp_low": 1342439,
   "comp_mid": 1511811,
   "comp_high": 1659259,
   "comp_confidence": "high",
-  "comp_n": 108,
+  "comp_n": 109,
   "value_low": 1490307,
   "value_mid": 1586825,
   "value_high": 1683343,
@@ -51,8 +51,8 @@
   "ask_gap": null,
   "ask_gap_pct": null,
   "deal_gap": null,
-  "view_count": 1625,
-  "watchers": 103,
+  "view_count": 2440,
+  "watchers": 132,
   "is_standard": 1,
   "standard_reason": null,
   "tenure": "crosslease",
@@ -63,7 +63,7 @@
   "change_signal": null,
   "change_count": 1,
   "last_change_at": "2026-11-25T21:59:19.235397+00:00",
-  "days_since_last_change": 3.06,
+  "days_since_last_change": 4.22,
   "price_drop_count": 0,
   "description_change_count": 0,
   "prior_sale_count": 3,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 0,
-  "sale_pressure": 0.5,
+  "sale_pressure": 0.7,
   "sale_pressure_label": "low",
-  "model_low": 1439983,
-  "model_mid": 1564003,
-  "model_high": 1710266,
+  "model_low": 1438996,
+  "model_mid": 1565196,
+  "model_high": 1711470,
   "model_confidence": "high",
-  "text_signal_pct": -8.3637,
-  "description_index": -0.492532,
+  "text_signal_pct": -3.0941,
+  "description_index": -0.172116,
   "events_count": 1,
   "last_event": "new_listing",
   "schools": [
@@ -278,11 +278,11 @@
   ],
   "model": {
     "listing_id": 6248059826,
-    "low": 1439983,
-    "mid": 1564003,
-    "high": 1710266,
+    "low": 1438996,
+    "mid": 1565196,
+    "high": 1711470,
     "confidence": "high",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0826, 0.0894], \"rel_width\": 0.1728, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0841, 0.0893], \"rel_width\": 0.1741, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
   },
   "text": {
     "listing_id": 6248059826,
@@ -292,19 +292,38 @@
     "luxury": 0.0976,
     "condition_renovation": 0.5923,
     "views_waterfront": 0.0,
-    "family_school": 0.3049,
+    "family_school": 0.3085,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.612,
-    "description_premium_pct": -8.3637,
-    "description_index": -0.492532,
+    "description_premium_pct": -3.0941,
+    "description_index": -0.172116,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 1, \"condition_renovation\": 4, \"views_waterfront\": 0, \"family_school\": 5, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-11-28T23:24:56.536741+00:00",
+    "updated_at": "2026-11-30T03:20:38.180013+00:00",
     "top_topics": [
       {
+        "topic_id": 8,
+        "weight": 0.436859,
+        "label": "Bedrooms, bathrooms & layout",
+        "top_terms": [
+          "wardrobe",
+          "walk wardrobe",
+          "ensuite",
+          "walk",
+          "master",
+          "upstairs",
+          "bathroom",
+          "family bathroom",
+          "suite",
+          "lounge",
+          "floor",
+          "master suite"
+        ]
+      },
+      {
         "topic_id": 6,
-        "weight": 0.433075,
+        "weight": 0.349106,
         "label": "Parking, garden & section",
         "top_terms": [
           "street",
@@ -312,56 +331,37 @@
           "parking",
           "fully fenced",
           "garden",
+          "brick",
           "fully",
           "room",
           "street parking",
-          "brick",
-          "double",
           "sunny",
-          "plus"
-        ]
-      },
-      {
-        "topic_id": 8,
-        "weight": 0.275084,
-        "label": "Bedrooms, bathrooms & layout",
-        "top_terms": [
-          "separate",
-          "bathroom",
-          "ensuite",
-          "walk wardrobe",
-          "extended",
-          "wardrobe",
-          "upstairs",
-          "extended family",
-          "guests",
-          "master",
-          "floor",
-          "walk"
+          "north facing",
+          "facing"
         ]
       },
       {
         "topic_id": 3,
-        "weight": 0.186031,
+        "weight": 0.111876,
         "label": "Luxury, architectural & prestige",
         "top_terms": [
           "premium",
           "quality",
-          "appliances",
-          "designer",
           "finishes",
+          "designer",
+          "appliances",
           "year",
           "luxury",
-          "designer kitchen",
-          "heating",
           "comfort",
-          "built",
+          "designer kitchen",
+          "new",
+          "heating",
           "design"
         ]
       },
       {
         "topic_id": 0,
-        "weight": 0.072121,
+        "weight": 0.086402,
         "label": "Family living & entertaining",
         "top_terms": [
           "morning",
@@ -370,12 +370,12 @@
           "coffee",
           "life",
           "morning coffee",
-          "setting",
           "inviting",
           "sense",
+          "setting",
           "welcoming",
-          "step",
-          "summer"
+          "peaceful",
+          "day"
         ]
       }
     ]
@@ -449,7 +449,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-11-28T23:24:55.391539+00:00"
+    "updated_at": "2026-11-30T03:20:36.990737+00:00"
   },
   "body": "Tucked into a quiet pocket of Kohimarama, this two-level executive-style home has been thoughtfully updated. Everyday living gathers around a private, covered deck and a bushy setting of trees and ferns. Convenient, easy to look after, and a pleasure to come home to.\r\n\r\nA quiet sitting room sits beside the entry. The open-plan kitchen, dining, living and family rooms flow together beneath a double-height volume. Stacking doors open to the covered outdoor room and the greenery beyond.\r\n\r\nThe kitchen has been carefully updated, with white cabinetry, a dark stone island, timber floors, a stainless splashback, gas cooktop, dishwasher and Bosch double wall ovens. A gold mosaic feature wall adds warmth to the living space. Central heating and a living-area heat pump keep the home comfortable year-round.\r\n\r\nOutside, a covered, louvred-pergola terrace looks into trees and ferns, a natural place for morning coffee and quiet evenings.\r\n\r\n* Three bedrooms upstairs, including a master with a walk-in wardrobe and ensuite, and a well-presented family bathroom with a bath. The third bedroom works readily as a home office. A guest WC and a separate laundry with outdoor access sit on the ground floor.\r\n\r\n* Secure parking is a breeze with a double internal-access garage and up to two additional off-street parks.\r\n\r\nSt Thomas's School is just around the corner, with Selwyn College close by. The Allum Street shops, including Forbes, are a short stroll away. Madills Farm, Kohimarama Beach and the cafes of Tamaki Drive are an easy walk.\r\n\r\nOur vendors have loved living here, and have now decided to make Pauanui their home. They are ready for someone else to enjoy it, as they have. Your earliest inspection is recommended. \r\n\r\nCall Team Frazer MJ Today.",
   "photos": [
@@ -838,20 +838,20 @@
       {
         "name": "Nearby sold comparables",
         "range": "$1.34M – $1.66M",
-        "low": 1343158,
+        "low": 1342439,
         "mid": 1511811,
         "high": 1659259,
-        "updated_at": "2026-11-28T23:24:55.391539+00:00",
+        "updated_at": "2026-11-30T03:20:36.990737+00:00",
         "confidence": "high",
-        "n": 108,
+        "n": 109,
         "basis": {
           "confidence": "high",
           "source": "sold_comps",
-          "n": 108,
-          "n_eff": 19.09,
+          "n": 109,
+          "n_eff": 19.16,
           "radius_km": 3.0,
           "median_ratio": 0.9449,
-          "iqr_ratio": 0.2091,
+          "iqr_ratio": 0.2096,
           "same_suburb": 20,
           "model_version": "comp-cv-v1"
         }

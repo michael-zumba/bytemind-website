@@ -17,7 +17,7 @@
   "sale_method": "Asking price",
   "deadline_at": null,
   "listed_at": "2026-11-05T08:12:22.577000+00:00",
-  "days_on_market": 23,
+  "days_on_market": 24,
   "lat": -36.6322835,
   "lon": 174.7520692,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2339969674.jpg",
@@ -51,8 +51,8 @@
   "ask_gap": null,
   "ask_gap_pct": null,
   "deal_gap": null,
-  "view_count": 7416,
-  "watchers": 164,
+  "view_count": 7551,
+  "watchers": 165,
   "is_standard": 1,
   "standard_reason": null,
   "tenure": "unknown",
@@ -63,7 +63,7 @@
   "change_signal": "copy changed",
   "change_count": 6,
   "last_change_at": "2026-11-25T01:29:31.223906+00:00",
-  "days_since_last_change": 3.91,
+  "days_since_last_change": 5.08,
   "price_drop_count": 0,
   "description_change_count": 5,
   "prior_sale_count": 0,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 4,
-  "sale_pressure": 63.8,
+  "sale_pressure": 64.0,
   "sale_pressure_label": "medium",
-  "model_low": 1376224,
-  "model_mid": 1865593,
-  "model_high": 2528905,
+  "model_low": 1289520,
+  "model_mid": 1756638,
+  "model_high": 2376135,
   "model_confidence": "low",
-  "text_signal_pct": 33.3708,
-  "description_index": 1.623839,
+  "text_signal_pct": 22.0409,
+  "description_index": 1.090794,
   "events_count": 6,
   "last_event": "new_listing",
   "schools": [
@@ -268,11 +268,11 @@
   ],
   "model": {
     "listing_id": 6215212517,
-    "low": 1376224,
-    "mid": 1865593,
-    "high": 2528905,
+    "low": 1289520,
+    "mid": 1756638,
+    "high": 2376135,
     "confidence": "low",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3042, 0.3042], \"rel_width\": 0.6179, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3091, 0.3021], \"rel_width\": 0.6186, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
   },
   "text": {
     "listing_id": 6215212517,
@@ -282,38 +282,19 @@
     "luxury": 0.3146,
     "condition_renovation": 0.4775,
     "views_waterfront": 0.0,
-    "family_school": 0.5899,
+    "family_school": 0.5969,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.2146,
-    "description_premium_pct": 33.3708,
-    "description_index": 1.623839,
+    "description_premium_pct": 22.0409,
+    "description_index": 1.090794,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 2, \"condition_renovation\": 2, \"views_waterfront\": 0, \"family_school\": 6, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-11-28T23:24:56.536741+00:00",
+    "updated_at": "2026-11-30T03:20:38.180013+00:00",
     "top_topics": [
       {
-        "topic_id": 11,
-        "weight": 0.51698,
-        "label": "Resort amenities (pool / tennis / spa)",
-        "top_terms": [
-          "residence",
-          "pool",
-          "expansive",
-          "scale",
-          "waterfront",
-          "substantial",
-          "swimming",
-          "swimming pool",
-          "harbour",
-          "views",
-          "spaces",
-          "setting"
-        ]
-      },
-      {
         "topic_id": 6,
-        "weight": 0.302448,
+        "weight": 0.28651,
         "label": "Parking, garden & section",
         "top_terms": [
           "street",
@@ -321,18 +302,56 @@
           "parking",
           "fully fenced",
           "garden",
+          "brick",
           "fully",
           "room",
           "street parking",
-          "brick",
-          "double",
           "sunny",
-          "plus"
+          "north facing",
+          "facing"
+        ]
+      },
+      {
+        "topic_id": 10,
+        "weight": 0.283013,
+        "label": "Resort amenities (pool / tennis / spa)",
+        "top_terms": [
+          "views",
+          "residence",
+          "expansive",
+          "scale",
+          "waterfront",
+          "gulf",
+          "harbour",
+          "spectacular",
+          "pool",
+          "hauraki",
+          "hauraki gulf",
+          "elevated"
+        ]
+      },
+      {
+        "topic_id": 11,
+        "weight": 0.166319,
+        "label": "Investment & rental income",
+        "top_terms": [
+          "extended",
+          "extended family",
+          "flexibility",
+          "living areas",
+          "areas",
+          "guests",
+          "multiple",
+          "family living",
+          "teenagers",
+          "separate",
+          "income",
+          "families"
         ]
       },
       {
         "topic_id": 4,
-        "weight": 0.082607,
+        "weight": 0.139728,
         "label": "Apartment / lock-up-and-leave",
         "top_terms": [
           "apartment",
@@ -345,27 +364,8 @@
           "complex",
           "balcony",
           "kensington",
-          "restaurants",
-          "bedroom apartment"
-        ]
-      },
-      {
-        "topic_id": 7,
-        "weight": 0.069973,
-        "label": "School zones & catchments",
-        "top_terms": [
-          "macleans",
-          "macleans college",
-          "college",
-          "intermediate",
-          "school",
-          "suburb intermediate",
-          "primary",
-          "marina",
-          "pigeon",
-          "pigeon mountain",
-          "mountain",
-          "suburb marina"
+          "pool",
+          "restaurants"
         ]
       }
     ]
@@ -449,7 +449,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-11-28T23:24:55.391539+00:00"
+    "updated_at": "2026-11-30T03:20:36.990737+00:00"
   },
   "body": "** 28/29 NOV - VIEWING BY APPOINTMENT ONLY **\r\n\r\nA ONCE IN A LIFETIME OPPORTUNITY\r\n\r\nTightly held for the last 18 years, this much loved family home offers a resort style paradise in the heart of Manly.\r\n\r\n2 Onepu Lane is an expansive home where character and contemporary style combine effortlessly to create a relaxed lifestyle environment for you and your family to spread out, relax and enjoy!\r\n\r\nSet on 820m² (more or less) of beautifully landscaped grounds and boasting an inground heated swimming pool, spa cabana, double garaging and generous off-street parking options.\r\n\r\nFeatures you will love:\r\nA modern designer kitchen\r\nFisher & Paykel Appliances \r\nIndoor/outdoor flow to inground heated swimming pool/spa and expansive decks\r\n4 double bedrooms\r\n2 bathrooms\r\n2 living areas plus bonus rumpus/office room above garage\r\nDouble Internal Access Garage\r\n4 off-street parking spaces with room for the boat, tractor or campervan\r\nLandscaped gardens with mature trees offering privacy and room for the trampoline/play equipment\r\nExtensive underhouse storage \r\nWalking distance to Manly Beach, Whangaparaoa Primary School, Whangaparaoa College, Edith Hopper Park, Coast Plaza, Cafes, Restaurants, Library and Cinema.\r\n\r\nThis is a truly special opportunity so phone the owner now to view or for further information.",
   "photos": [
@@ -666,14 +666,14 @@
         "low": 845000,
         "mid": 1000000,
         "high": 1300599,
-        "updated_at": "2026-11-28T23:24:55.391539+00:00",
+        "updated_at": "2026-11-30T03:20:36.990737+00:00",
         "confidence": "low",
         "n": 35,
         "basis": {
           "confidence": "low",
           "source": "sold_comps_absolute",
           "n": 35,
-          "n_eff": 11.95,
+          "n_eff": 11.88,
           "radius_km": 3.0,
           "iqr_ratio": 0.4556,
           "same_suburb": 18,

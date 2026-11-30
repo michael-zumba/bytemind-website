@@ -17,7 +17,7 @@
   "sale_method": "Auction",
   "deadline_at": "2026-12-15T04:30:00+00:00",
   "listed_at": "2026-11-19T03:23:51.777000+00:00",
-  "days_on_market": 9,
+  "days_on_market": 10,
   "lat": -36.6239992,
   "lon": 174.7254716,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2343032586.jpg",
@@ -63,7 +63,7 @@
   "change_signal": "copy changed",
   "change_count": 3,
   "last_change_at": "2026-11-26T02:11:15.474073+00:00",
-  "days_since_last_change": 2.88,
+  "days_since_last_change": 4.05,
   "price_drop_count": 0,
   "description_change_count": 1,
   "prior_sale_count": 5,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 0,
-  "sale_pressure": 6.5,
+  "sale_pressure": 6.7,
   "sale_pressure_label": "low",
-  "model_low": 811147,
-  "model_mid": 881008,
-  "model_high": 963398,
+  "model_low": 811071,
+  "model_mid": 882202,
+  "model_high": 964648,
   "model_confidence": "high",
-  "text_signal_pct": -12.644,
-  "description_index": -0.762275,
+  "text_signal_pct": -20.2327,
+  "description_index": -1.237944,
   "events_count": 3,
   "last_event": "new_listing",
   "schools": [
@@ -268,11 +268,11 @@
   ],
   "model": {
     "listing_id": 6238030486,
-    "low": 811147,
-    "mid": 881008,
-    "high": 963398,
+    "low": 811071,
+    "mid": 882202,
+    "high": 964648,
     "confidence": "high",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0826, 0.0894], \"rel_width\": 0.1728, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0841, 0.0893], \"rel_width\": 0.1741, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
   },
   "text": {
     "listing_id": 6238030486,
@@ -281,20 +281,39 @@
     "urgency": 0.0,
     "luxury": 0.0,
     "condition_renovation": 0.7456,
-    "views_waterfront": 0.1575,
-    "family_school": 0.9211,
+    "views_waterfront": 0.1573,
+    "family_school": 0.932,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.2478,
-    "description_premium_pct": -12.644,
-    "description_index": -0.762275,
+    "description_premium_pct": -20.2327,
+    "description_index": -1.237944,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 0, \"condition_renovation\": 3, \"views_waterfront\": 1, \"family_school\": 9, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-11-28T23:24:56.536741+00:00",
+    "updated_at": "2026-11-30T03:20:38.180013+00:00",
     "top_topics": [
       {
+        "topic_id": 11,
+        "weight": 0.495481,
+        "label": "Investment & rental income",
+        "top_terms": [
+          "extended",
+          "extended family",
+          "flexibility",
+          "living areas",
+          "areas",
+          "guests",
+          "multiple",
+          "family living",
+          "teenagers",
+          "separate",
+          "income",
+          "families"
+        ]
+      },
+      {
         "topic_id": 6,
-        "weight": 0.301304,
+        "weight": 0.277453,
         "label": "Parking, garden & section",
         "top_terms": [
           "street",
@@ -302,37 +321,18 @@
           "parking",
           "fully fenced",
           "garden",
+          "brick",
           "fully",
           "room",
           "street parking",
-          "brick",
-          "double",
           "sunny",
-          "plus"
-        ]
-      },
-      {
-        "topic_id": 8,
-        "weight": 0.238321,
-        "label": "Bedrooms, bathrooms & layout",
-        "top_terms": [
-          "separate",
-          "bathroom",
-          "ensuite",
-          "walk wardrobe",
-          "extended",
-          "wardrobe",
-          "upstairs",
-          "extended family",
-          "guests",
-          "master",
-          "floor",
-          "walk"
+          "north facing",
+          "facing"
         ]
       },
       {
         "topic_id": 0,
-        "weight": 0.206757,
+        "weight": 0.126992,
         "label": "Family living & entertaining",
         "top_terms": [
           "morning",
@@ -341,31 +341,31 @@
           "coffee",
           "life",
           "morning coffee",
-          "setting",
           "inviting",
           "sense",
+          "setting",
           "welcoming",
-          "step",
-          "summer"
+          "peaceful",
+          "day"
         ]
       },
       {
-        "topic_id": 1,
-        "weight": 0.111386,
-        "label": "Development & land potential",
+        "topic_id": 2,
+        "weight": 0.047699,
+        "label": "New build / brand-new quality",
         "top_terms": [
-          "potential",
-          "future",
-          "site",
-          "property",
-          "subject",
-          "land",
-          "development",
-          "existing",
-          "council",
-          "value",
-          "possibilities",
-          "housing"
+          "brand new",
+          "brand",
+          "maintenance",
+          "low maintenance",
+          "low",
+          "new",
+          "single",
+          "easy care",
+          "care",
+          "quality",
+          "new home",
+          "convenience"
         ]
       }
     ]
@@ -469,7 +469,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-11-28T23:24:55.391539+00:00"
+    "updated_at": "2026-11-30T03:20:36.990737+00:00"
   },
   "body": "Discover the perfect blend of space, comfort and versatility in this beautifully updated home, offering fantastic flexibility for extended families or multi-generational split level living.\r\n\r\nFeaturing a modern kitchen, stylishly renovated bathrooms and inviting living spaces, this home has been thoughtfully updated for comfortable family living.\r\n\r\nAdding to its appeal, the downstairs area, originally designated as storage, has been converted into additional living space, complete with a separate room, living area, bathroom and kitchenette. \r\n\r\nSet on a freehold site, the property boasts expansive, private decking, perfect for entertaining family and friends, while the generous rear garden provides a wonderful space for children and pets to play. Four off-street parking spaces provide added convenience for larger families and visitors.\r\n\r\nConveniently located close to Stanmore Bay School, the beach, local shops and amenities, and just a short drive from the planned Penlink interchange.\r\n\r\nA versatile property offering space, flexibility and fantastic indoor-outdoor living in a popular coastal location.\r\n\r\nContact Sam or Mel for more information.\r\n\r\nTo view/download property files please copy this link into your browser: https://www.harcourtsfiles.co.nz/listings/F8A8\r\n\r\nAuction in rooms Manly Tuesday 15 December at 5:30pm (Unless Sold Prior)",
   "photos": [
@@ -861,14 +861,14 @@
         "low": 754471,
         "mid": 896000,
         "high": 944390,
-        "updated_at": "2026-11-28T23:24:55.391539+00:00",
+        "updated_at": "2026-11-30T03:20:36.990737+00:00",
         "confidence": "medium",
         "n": 40,
         "basis": {
           "confidence": "medium",
           "source": "sold_comps",
           "n": 40,
-          "n_eff": 6.32,
+          "n_eff": 6.29,
           "radius_km": 3.0,
           "median_ratio": 1.0182,
           "iqr_ratio": 0.212,

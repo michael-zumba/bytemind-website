@@ -693,7 +693,7 @@ def insert_property_sales(
 
 
 def _current_inventory_ids(raw_dir: Path) -> set[int] | None:
-    """IDs from the latest complete 17-suburb search cache, or None if incomplete."""
+    """IDs from the latest complete suburb-sweep search cache, or None if incomplete."""
     search_files = sorted((raw_dir / "search").glob("*.json"))
     if len(search_files) < len(config.SUBURBS):
         return None

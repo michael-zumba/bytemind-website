@@ -1,8 +1,8 @@
 # Auckland Property Scout — public research release
 
-Release: **20261101**  
-Database build: **2026-10-31T20:01:31.702044+00:00**  
-Code revision: **0a3b7f7667cb37701463d521e280e5c65c1dcd70**
+Release: **20261201**  
+Database build: **2026-12-01T02:49:50.894482+00:00**  
+Code revision: **f802c07f51d4a8217d34df98db2fd8da12ab0107**
 
 This bundle is a compact, reproducible snapshot of the Auckland Property Scout
 research database. It contains derived listing facts, delisted history, model
@@ -42,18 +42,18 @@ released tables.
 
 ```json
 {
-  "listings": 1106,
-  "listing_snapshots": 10523,
-  "listing_events": 894,
-  "listing_price_history": 1173,
-  "listing_price_dynamics": 1106,
-  "property_sales": 1546,
-  "listing_signals": 1106,
-  "listing_sale_outcomes": 1,
-  "sale_feedback_calibration": 4,
-  "model_predictions": 2629,
-  "text_features": 1079,
-  "text_term_associations": 102,
-  "sales": 311
+  "listings": 2773,
+  "listing_snapshots": 68726,
+  "listing_events": 8678,
+  "listing_price_history": 3362,
+  "listing_price_dynamics": 2773,
+  "property_sales": 3875,
+  "listing_signals": 2773,
+  "listing_sale_outcomes": 22,
+  "sale_feedback_calibration": 19,
+  "model_predictions": 6062,
+  "text_features": 2642,
+  "text_term_associations": 104,
+  "sales": 731
 }
 ```

@@ -36,7 +36,10 @@ USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
-BLOCKED_TYPES = {"image", "font", "stylesheet", "media", "script"}
+# Scripts must stay enabled: Trade Me's anti-bot layer returns a challenge page
+# (HTTP 406 / no server-rendered state) when JavaScript is blocked. Images,
+# fonts, styles and media are still blocked to keep the fetch light.
+BLOCKED_TYPES = {"image", "font", "stylesheet", "media"}
 
 
 def load_catalogue() -> dict[int, dict[str, Any]]:
@@ -99,18 +102,45 @@ def fallback(basic: dict[str, Any], error: str, captured_at: str) -> dict[str, A
     return payload
 
 
-async def fetch_one(page, url: str) -> str | None:
+async def fetch_one(context, url: str) -> str | None:
+    """Fetch one detail page in a *fresh* browser context.
+
+    Trade Me rate-limits a repeated navigation inside the same browser session
+    (the first page loads, later pages return HTTP 406). A new context per
+    listing keeps the request rate sustainable without the anti-bot block.
+    """
     for attempt in range(2):
+        page = await context.new_page()
         try:
-            resp = await page.goto(url, wait_until="domcontentloaded", timeout=35_000)
+            resp = await page.goto(url, wait_until="domcontentloaded", timeout=45_000)
             if resp and resp.status == 200:
+                # The server-rendered state appears only after the client-side
+                # challenge has run; wait for the element instead of reading
+                # the DOM immediately after navigation.
+                try:
+                    await page.wait_for_selector("#frend-state", timeout=15_000)
+                except Exception:
+                    await page.wait_for_timeout(2_000)
                 html = await page.content()
                 if 'id="frend-state"' in html:
                     return html
         except Exception as exc:  # noqa: BLE001 - browser errors are varied
             log.debug("browser fetch failed (%s): %s", attempt, exc)
+        finally:
+            await page.close()
         await asyncio.sleep(2.0 + random.random())
     return None
+
+
+async def new_context(browser):
+    context = await browser.new_context(user_agent=USER_AGENT, locale="en-NZ")
+    await context.route(
+        "**/*",
+        lambda route: route.abort()
+        if route.request.resource_type in BLOCKED_TYPES
+        else route.continue_(),
+    )
+    return context
 
 
 class Pacer:
@@ -138,14 +168,6 @@ async def worker(
     progress: dict[str, int],
     total: int,
 ) -> None:
-    context = await browser.new_context(user_agent=USER_AGENT, locale="en-NZ")
-    await context.route(
-        "**/*",
-        lambda route: route.abort()
-        if route.request.resource_type in BLOCKED_TYPES
-        else route.continue_(),
-    )
-    page = await context.new_page()
     while True:
         try:
             listing_id = queue.get_nowait()
@@ -158,7 +180,11 @@ async def worker(
             queue.task_done()
             continue
         await pacer.wait()
-        html = await fetch_one(page, url)
+        context = await new_context(browser)
+        try:
+            html = await fetch_one(context, url)
+        finally:
+            await context.close()
         captured_at = datetime.now(timezone.utc).isoformat()
         if html:
             try:

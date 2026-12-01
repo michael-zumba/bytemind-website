@@ -14,8 +14,10 @@ FIXTURE_DIR = Path(__file__).resolve().parent / "fixtures"
 for _p in (DATA_DIR, RAW_DIR, SEARCH_DIR, LISTING_DIR, FIXTURE_DIR):
     _p.mkdir(parents=True, exist_ok=True)
 
-# The 17 target suburbs. `tm_name` is the name Trade Me returns; `name` is what we show
-# in the UI. St Heliers is listed as "Saint Heliers" on Trade Me.
+# The 30 target suburbs across five areas. `tm_name` is the name Trade Me returns;
+# `name` is what we show in the UI. St Heliers is listed as "Saint Heliers" on Trade
+# Me, and Whangaparāoa is listed as "Whangaparaoa". Big Manly is a valid Trade Me
+# location but had no active listings when the suburb was added.
 SUBURBS: list[dict[str, str]] = [
     {"name": "Browns Bay", "tm_name": "Browns Bay", "slug": "browns-bay", "district": "north-shore-city", "group": "North Shore"},
     {"name": "Murrays Bay", "tm_name": "Murrays Bay", "slug": "murrays-bay", "district": "north-shore-city", "group": "North Shore"},
@@ -34,6 +36,22 @@ SUBURBS: list[dict[str, str]] = [
     {"name": "St Heliers", "tm_name": "Saint Heliers", "slug": "saint-heliers", "district": "auckland-city", "group": "East"},
     {"name": "Glendowie", "tm_name": "Glendowie", "slug": "glendowie", "district": "auckland-city", "group": "East"},
     {"name": "Ōrākei", "tm_name": "Orakei", "slug": "orakei", "district": "auckland-city", "group": "East"},
+    # Eastern Beaches (Howick) — added 2026-11-04.
+    {"name": "Half Moon Bay", "tm_name": "Half Moon Bay", "slug": "half-moon-bay", "district": "manukau-city", "group": "Eastern Beaches"},
+    {"name": "Eastern Beach", "tm_name": "Eastern Beach", "slug": "eastern-beach", "district": "manukau-city", "group": "Eastern Beaches"},
+    {"name": "Bucklands Beach", "tm_name": "Bucklands Beach", "slug": "bucklands-beach", "district": "manukau-city", "group": "Eastern Beaches"},
+    # Hibiscus Coast — added 2026-11-04.
+    {"name": "Orewa", "tm_name": "Orewa", "slug": "orewa", "district": "rodney", "group": "Hibiscus Coast"},
+    {"name": "Red Beach", "tm_name": "Red Beach", "slug": "red-beach", "district": "rodney", "group": "Hibiscus Coast"},
+    {"name": "Silverdale", "tm_name": "Silverdale", "slug": "silverdale", "district": "rodney", "group": "Hibiscus Coast"},
+    {"name": "Millwater", "tm_name": "Millwater", "slug": "millwater", "district": "rodney", "group": "Hibiscus Coast"},
+    # Whangaparāoa Peninsula — added 2026-11-04.
+    {"name": "Stanmore Bay", "tm_name": "Stanmore Bay", "slug": "stanmore-bay", "district": "rodney", "group": "Whangaparāoa Peninsula"},
+    {"name": "Big Manly", "tm_name": "Big Manly", "slug": "big-manly", "district": "rodney", "group": "Whangaparāoa Peninsula"},
+    {"name": "Manly", "tm_name": "Manly", "slug": "manly", "district": "rodney", "group": "Whangaparāoa Peninsula"},
+    {"name": "Whangaparāoa", "tm_name": "Whangaparaoa", "slug": "whangaparaoa", "district": "rodney", "group": "Whangaparāoa Peninsula"},
+    {"name": "Gulf Harbour", "tm_name": "Gulf Harbour", "slug": "gulf-harbour", "district": "rodney", "group": "Whangaparāoa Peninsula"},
+    {"name": "Army Bay", "tm_name": "Army Bay", "slug": "army-bay", "district": "rodney", "group": "Whangaparāoa Peninsula"},
 ]
 
 SUBURB_BY_SLUG = {s["slug"]: s for s in SUBURBS}

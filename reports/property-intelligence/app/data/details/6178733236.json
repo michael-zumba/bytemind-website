@@ -11,13 +11,13 @@
   "parking": 2,
   "land_area": 1267.0,
   "floor_area": null,
-  "price_display": "Asking price $1,685,000",
-  "asking_price": 1685000,
-  "asking_kind": "asking",
-  "sale_method": "Asking price",
+  "price_display": "Price by negotiation",
+  "asking_price": null,
+  "asking_kind": null,
+  "sale_method": "Price by negotiation",
   "deadline_at": null,
   "listed_at": "2026-10-14T02:52:54.870000+00:00",
-  "days_on_market": 46,
+  "days_on_market": 47,
   "lat": -36.7303352,
   "lon": 174.7431793,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2335070288.jpg",
@@ -51,8 +51,8 @@
   "ask_gap": null,
   "ask_gap_pct": null,
   "deal_gap": null,
-  "view_count": 3217,
-  "watchers": 67,
+  "view_count": 3290,
+  "watchers": 66,
   "is_standard": 1,
   "standard_reason": null,
   "tenure": "freehold",
@@ -61,9 +61,9 @@
   "school_zone_eqi_mean": 380.0,
   "school_zone_label": "In zone for 4 schools",
   "change_signal": "price increase",
-  "change_count": 5,
-  "last_change_at": "2026-11-03T14:23:54.346729+00:00",
-  "days_since_last_change": 26.54,
+  "change_count": 7,
+  "last_change_at": "2026-12-01T00:48:34.844301+00:00",
+  "days_since_last_change": 0.08,
   "price_drop_count": 0,
   "description_change_count": 1,
   "prior_sale_count": 0,
@@ -73,16 +73,16 @@
   "sale_frequency_label": "No recorded sales",
   "status": "active",
   "delisted_at": null,
-  "sale_method_stage": 5,
-  "sale_pressure": 77.7,
-  "sale_pressure_label": "high",
-  "model_low": 1272603,
-  "model_mid": 1733593,
-  "model_high": 2344963,
+  "sale_method_stage": 3,
+  "sale_pressure": 57.8,
+  "sale_pressure_label": "medium",
+  "model_low": 1378225,
+  "model_mid": 1881474,
+  "model_high": 2523986,
   "model_confidence": "low",
-  "text_signal_pct": -5.1867,
-  "description_index": -0.29167,
-  "events_count": 5,
+  "text_signal_pct": -3.6679,
+  "description_index": -0.204689,
+  "events_count": 7,
   "last_event": "price_display_change",
   "schools": [
     {
@@ -288,33 +288,33 @@
   ],
   "model": {
     "listing_id": 6178733236,
-    "low": 1272603,
-    "mid": 1733593,
-    "high": 2344963,
+    "low": 1378225,
+    "mid": 1881474,
+    "high": 2523986,
     "confidence": "low",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3091, 0.3021], \"rel_width\": 0.6186, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3113, 0.2938], \"rel_width\": 0.609, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
   },
   "text": {
     "listing_id": 6178733236,
     "word_count": 91,
     "exclamations": 0,
     "urgency": 0.0,
-    "luxury": 0.3077,
+    "luxury": 0.3056,
     "condition_renovation": 0.0,
-    "views_waterfront": 0.5912,
+    "views_waterfront": 0.5908,
     "family_school": 1.0,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.3839,
-    "description_premium_pct": -5.1867,
-    "description_index": -0.29167,
+    "description_premium_pct": -3.6679,
+    "description_index": -0.204689,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 1, \"condition_renovation\": 0, \"views_waterfront\": 2, \"family_school\": 7, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-11-30T03:20:38.180013+00:00",
+    "updated_at": "2026-12-01T02:49:52.041071+00:00",
     "top_topics": [
       {
         "topic_id": 5,
-        "weight": 0.353927,
+        "weight": 0.357439,
         "label": "Westlake school zone",
         "top_terms": [
           "westlake",
@@ -333,7 +333,7 @@
       },
       {
         "topic_id": 1,
-        "weight": 0.341825,
+        "weight": 0.343327,
         "label": "Development & land potential",
         "top_terms": [
           "potential",
@@ -352,7 +352,7 @@
       },
       {
         "topic_id": 7,
-        "weight": 0.184724,
+        "weight": 0.179775,
         "label": "School zones & catchments",
         "top_terms": [
           "macleans",
@@ -363,15 +363,15 @@
           "suburb intermediate",
           "primary",
           "marina",
-          "suburb marina",
           "pigeon",
           "pigeon mountain",
-          "mountain"
+          "mountain",
+          "suburb marina"
         ]
       },
       {
         "topic_id": 11,
-        "weight": 0.119523,
+        "weight": 0.119459,
         "label": "Investment & rental income",
         "top_terms": [
           "extended",
@@ -383,8 +383,8 @@
           "multiple",
           "family living",
           "teenagers",
-          "separate",
           "income",
+          "separate",
           "families"
         ]
       }
@@ -393,6 +393,20 @@
   "sales_history": [],
   "sale_outcome": null,
   "sale_events": [
+    {
+      "event_type": "method_change",
+      "event_at": "2026-12-01T00:48:34.844301+00:00",
+      "old_value": "asking/asking",
+      "new_value": "negotiation/",
+      "detail_json": "{\"old\": [\"asking\", \"asking\"], \"new\": [\"negotiation\", null]}"
+    },
+    {
+      "event_type": "price_change",
+      "event_at": "2026-12-01T00:48:34.844301+00:00",
+      "old_value": "1685000",
+      "new_value": "",
+      "detail_json": "{\"direction\": \"removed\", \"old_display\": \"Asking price $1,685,000\", \"new_display\": \"Price by negotiation\"}"
+    },
     {
       "event_type": "method_change",
       "event_at": "2026-11-03T14:23:54.346729+00:00",
@@ -453,34 +467,46 @@
       "change_pct": null,
       "days_since_previous": 11.33,
       "source": "event"
+    },
+    {
+      "observed_at": "2026-12-01T00:48:34.844301+00:00",
+      "price": null,
+      "price_display": "Price by negotiation",
+      "sale_method": null,
+      "event_type": "price_removed",
+      "previous_price": 1685000,
+      "change_amount": null,
+      "change_pct": null,
+      "days_since_previous": 27.43,
+      "source": "event"
     }
   ],
   "price_dynamics": {
     "listing_id": 6178733236,
     "first_price": 1685000,
     "current_price": 1685000,
-    "n_observations": 2,
-    "n_price_changes": 1,
+    "n_observations": 3,
+    "n_price_changes": 2,
     "n_description_changes": 1,
     "first_change_at": "2026-11-03T14:23:54.346729+00:00",
-    "last_change_at": "2026-11-03T14:23:54.346729+00:00",
+    "last_change_at": "2026-12-01T00:48:34.844301+00:00",
     "first_description_change_at": "2026-10-31T18:35:39.637198+00:00",
     "last_description_change_at": "2026-10-31T18:35:39.637198+00:00",
     "days_to_first_change": 11.33,
-    "days_since_last_change": 26.54,
-    "avg_days_between_changes": null,
+    "days_since_last_change": 0.08,
+    "avg_days_between_changes": 27.43,
     "cumulative_change": 0,
     "cumulative_change_pct": 0.0,
     "largest_drop": null,
     "largest_drop_pct": null,
-    "last_direction": "set",
-    "updated_at": "2026-11-30T03:20:36.990737+00:00"
+    "last_direction": "removed",
+    "updated_at": "2026-12-01T02:49:50.894482+00:00"
   },
   "body": "Positioned in sought-after Murrays Bay, this is a rare opportunity to secure a substantial freehold site of approximately 1,267sqm, complemented by a spacious family home of approximately 200m².\r\n\r\nZoned for Murrays Bay School, Murrays Bay Intermediate and Rangitoto College (subject to confirmation), this property combines sought-after schooling with the space and flexibility that are increasingly hard to find on the North Shore.\r\n\r\nA superb opportunity for families, land seekers and astute buyers looking to secure a sizeable landholding in a premium coastal location.\r\n\r\nBig land. Top school zones. Endless possibilities.\r\n\r\nContact us today to find out more.",
   "photos": [
-    "https://trademe.tmcdn.co.nz/photoserver/tq/2335070288.jpg",
-    "https://trademe.tmcdn.co.nz/photoserver/tq/2335070305.jpg",
     "https://trademe.tmcdn.co.nz/photoserver/tq/2335070313.jpg",
+    "https://trademe.tmcdn.co.nz/photoserver/tq/2335070305.jpg",
+    "https://trademe.tmcdn.co.nz/photoserver/tq/2335070288.jpg",
     "https://trademe.tmcdn.co.nz/photoserver/tq/2335070324.jpg",
     "https://trademe.tmcdn.co.nz/photoserver/tq/2335070346.jpg",
     "https://trademe.tmcdn.co.nz/photoserver/tq/2335070354.jpg",
@@ -596,20 +622,6 @@
       "estimate_mid": 1500000
     },
     {
-      "property_id": "95ff843e-5b1e-4d37-a7b9-4d8636d60833",
-      "address": "492 Beach Road, Murrays Bay, Auckland",
-      "sale_price": 1250000,
-      "sale_date": "2026-09-16T00:00:00+00:00",
-      "distance_km": 0.76,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "land_area": null,
-      "floor_area": null,
-      "property_type": null,
-      "cv": 1525000,
-      "estimate_mid": 1280000
-    },
-    {
       "property_id": "fc750642-2c5d-47b7-b72e-e67602d854e6",
       "address": "92 Penguin Drive, Murrays Bay, Auckland",
       "sale_price": 2565000,
@@ -678,6 +690,20 @@
       "property_type": null,
       "cv": 1500000,
       "estimate_mid": 1480000
+    },
+    {
+      "property_id": "8eddc0b2-528e-4a99-b9a7-36fe88512195",
+      "address": "1/63 Churchill Road, Murrays Bay, Auckland",
+      "sale_price": 1590000,
+      "sale_date": "2026-09-24T00:00:00+00:00",
+      "distance_km": 1.03,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "land_area": null,
+      "floor_area": null,
+      "property_type": null,
+      "cv": 1650000,
+      "estimate_mid": 1610000
     }
   ],
   "valuation": {
@@ -693,14 +719,14 @@
         "low": 1138000,
         "mid": 1421000,
         "high": 1750000,
-        "updated_at": "2026-11-30T03:20:36.990737+00:00",
+        "updated_at": "2026-12-01T02:49:50.894482+00:00",
         "confidence": "low",
         "n": 117,
         "basis": {
           "confidence": "low",
           "source": "sold_comps_absolute",
           "n": 117,
-          "n_eff": 31.62,
+          "n_eff": 31.53,
           "radius_km": 3.0,
           "iqr_ratio": 0.4307,
           "same_suburb": 15,

@@ -16,7 +16,7 @@
   "asking_kind": null,
   "sale_method": "Price by negotiation",
   "deadline_at": null,
-  "listed_at": "2026-05-21T02:14:14.737000+00:00",
+  "listed_at": "2026-05-21T01:14:14.737000+00:00",
   "days_on_market": 196,
   "lat": -36.7726179,
   "lon": 174.7735877,
@@ -29,11 +29,11 @@
   "estimate_high": 5654309,
   "estimate_source": "homes_avm",
   "estimate_updated_at": "2026-11-25T11:00:00+00:00",
-  "comp_low": 4369359,
-  "comp_mid": 4728000,
+  "comp_low": 4334000,
+  "comp_mid": 4720423,
   "comp_high": 5228077,
   "comp_confidence": "high",
-  "comp_n": 69,
+  "comp_n": 73,
   "value_low": 5005908,
   "value_mid": 5330109,
   "value_high": 5654309,
@@ -63,7 +63,7 @@
   "change_signal": null,
   "change_count": 4,
   "last_change_at": "2026-11-26T18:10:17.513875+00:00",
-  "days_since_last_change": 6.49,
+  "days_since_last_change": 6.97,
   "price_drop_count": 0,
   "description_change_count": 0,
   "prior_sale_count": 3,
@@ -76,12 +76,12 @@
   "sale_method_stage": 3,
   "sale_pressure": 60.0,
   "sale_pressure_label": "medium",
-  "model_low": 4549739,
-  "model_mid": 4963936,
-  "model_high": 5411346,
+  "model_low": 4491404,
+  "model_mid": 4882761,
+  "model_high": 5326238,
   "model_confidence": "high",
-  "text_signal_pct": 73.8551,
-  "description_index": 3.0,
+  "text_signal_pct": 53.7837,
+  "description_index": 2.104967,
   "events_count": 4,
   "last_event": "estimate_change",
   "schools": [
@@ -298,52 +298,90 @@
   ],
   "model": {
     "listing_id": 5946199884,
-    "low": 4549739,
-    "mid": 4963936,
-    "high": 5411346,
+    "low": 4491404,
+    "mid": 4882761,
+    "high": 5326238,
     "confidence": "high",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0871, 0.0863], \"rel_width\": 0.1736, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0835, 0.0869], \"rel_width\": 0.171, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
   },
   "text": {
     "listing_id": 5946199884,
     "word_count": 80,
     "exclamations": 0,
     "urgency": 0.0,
-    "luxury": 0.3525,
-    "condition_renovation": 0.5289,
-    "views_waterfront": 0.3392,
-    "family_school": 0.22,
+    "luxury": 0.3471,
+    "condition_renovation": 0.5307,
+    "views_waterfront": 0.3368,
+    "family_school": 0.2188,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.5012,
-    "description_premium_pct": 73.8551,
-    "description_index": 3.0,
+    "description_premium_pct": 53.7837,
+    "description_index": 2.104967,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 1, \"condition_renovation\": 1, \"views_waterfront\": 1, \"family_school\": 1, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-12-03T05:49:33.681412+00:00",
+    "updated_at": "2026-12-03T17:23:57.630057+00:00",
     "top_topics": [
       {
         "topic_id": 10,
-        "weight": 0.62831,
-        "label": "Resort amenities (pool / tennis / spa)",
+        "weight": 0.566543,
+        "label": "Sea views & coastal outlook",
         "top_terms": [
           "views",
           "residence",
+          "sea",
           "expansive",
-          "waterfront",
+          "sea views",
+          "pool",
           "scale",
           "gulf",
-          "harbour",
+          "substantial",
+          "elevated",
           "spectacular",
+          "hauraki"
+        ]
+      },
+      {
+        "topic_id": 1,
+        "weight": 0.124571,
+        "label": "Development & land potential",
+        "top_terms": [
+          "potential",
+          "future",
+          "site",
+          "property",
+          "land",
+          "subject",
+          "development",
+          "existing",
+          "council",
+          "value",
+          "possibilities",
+          "housing"
+        ]
+      },
+      {
+        "topic_id": 4,
+        "weight": 0.119689,
+        "label": "Apartment / lock-up-and-leave",
+        "top_terms": [
+          "apartment",
+          "lock",
+          "leave",
+          "lock leave",
+          "car",
+          "secure",
+          "park",
+          "balcony",
+          "complex",
+          "kensington",
           "pool",
-          "hauraki",
-          "hauraki gulf",
-          "substantial"
+          "bedroom apartment"
         ]
       },
       {
         "topic_id": 5,
-        "weight": 0.137843,
+        "weight": 0.117958,
         "label": "Westlake school zone",
         "top_terms": [
           "westlake",
@@ -357,45 +395,7 @@
           "westlake boys",
           "intermediate",
           "school suburb",
-          "shore"
-        ]
-      },
-      {
-        "topic_id": 1,
-        "weight": 0.122458,
-        "label": "Development & land potential",
-        "top_terms": [
-          "potential",
-          "future",
-          "site",
-          "property",
-          "development",
-          "land",
-          "subject",
-          "existing",
-          "council",
-          "value",
-          "possibilities",
-          "housing"
-        ]
-      },
-      {
-        "topic_id": 6,
-        "weight": 0.067103,
-        "label": "Parking, garden & section",
-        "top_terms": [
-          "fenced",
-          "street",
-          "parking",
-          "fully fenced",
-          "fully",
-          "garden",
-          "brick",
-          "room",
-          "street parking",
-          "sunny",
-          "north facing",
-          "facing"
+          "suburb normal"
         ]
       }
     ]
@@ -490,7 +490,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-12-03T05:49:32.375335+00:00"
+    "updated_at": "2026-12-03T17:23:56.431165+00:00"
   },
   "body": "One back from the beach, in a position that is always admired and rarely available.\r\n\r\nNorth-facing and constructed in concrete block and weatherboard on a freehold site, within one of the North Shore's most tightly held seaside enclaves. Combining timeless charm with quiet luxury, the expansive home unfolds into four bedrooms, three living spaces, swimming pool, and everything else you would expect from a home in one of Auckland's most coveted beachside pockets.\r\n\r\nContact Harry Richards to learn more",
   "photos": [
@@ -824,6 +824,20 @@
       "estimate_mid": 1060000
     },
     {
+      "property_id": "5a492c33-ccb8-4e3e-a9c6-7df788b785a7",
+      "address": "502/10 Auburn Street, Takapuna, Auckland",
+      "sale_price": 555000,
+      "sale_date": "2026-10-09T00:00:00+00:00",
+      "distance_km": 1.87,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "land_area": null,
+      "floor_area": null,
+      "property_type": null,
+      "cv": 725000,
+      "estimate_mid": 615000
+    },
+    {
       "property_id": "ed20af0e-8cc4-4041-b244-5d84c47aba1f",
       "address": "98 Beach Road, Castor Bay, Auckland",
       "sale_price": 1200000,
@@ -836,20 +850,6 @@
       "property_type": null,
       "cv": 1175000,
       "estimate_mid": 1250000
-    },
-    {
-      "property_id": "0d3bef7d-b867-493f-8fb1-57ec9dabac88",
-      "address": "104 Beach Road, Castor Bay, Auckland",
-      "sale_price": 1667500,
-      "sale_date": "2026-09-24T00:00:00+00:00",
-      "distance_km": 2.0,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "land_area": null,
-      "floor_area": null,
-      "property_type": null,
-      "cv": 1600000,
-      "estimate_mid": 1680000
     }
   ],
   "valuation": {
@@ -871,21 +871,21 @@
       },
       {
         "name": "Nearby sold comparables",
-        "range": "$4.37M – $5.23M",
-        "low": 4369359,
-        "mid": 4728000,
+        "range": "$4.33M – $5.23M",
+        "low": 4334000,
+        "mid": 4720423,
         "high": 5228077,
-        "updated_at": "2026-12-03T05:49:32.375335+00:00",
+        "updated_at": "2026-12-03T17:23:56.431165+00:00",
         "confidence": "high",
-        "n": 69,
+        "n": 73,
         "basis": {
           "confidence": "high",
           "source": "sold_comps",
-          "n": 69,
-          "n_eff": 8.26,
+          "n": 73,
+          "n_eff": 8.68,
           "radius_km": 3.0,
-          "median_ratio": 0.96,
-          "iqr_ratio": 0.1816,
+          "median_ratio": 0.9585,
+          "iqr_ratio": 0.1894,
           "same_suburb": 18,
           "model_version": "comp-cv-v1"
         }

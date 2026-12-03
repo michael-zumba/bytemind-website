@@ -17,7 +17,7 @@
   "sale_method": "Price by negotiation",
   "deadline_at": null,
   "listed_at": "2026-08-19T00:18:07.767000+00:00",
-  "days_on_market": 104,
+  "days_on_market": 106,
   "lat": -36.7069435,
   "lon": 174.7505951,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2344160219.jpg",
@@ -29,14 +29,14 @@
   "estimate_high": null,
   "estimate_source": null,
   "estimate_updated_at": null,
-  "comp_low": 1045000,
+  "comp_low": 1050000,
   "comp_mid": 1200000,
-  "comp_high": 1565000,
+  "comp_high": 1498000,
   "comp_confidence": "low",
-  "comp_n": 116,
-  "value_low": 1045000,
+  "comp_n": 118,
+  "value_low": 1050000,
   "value_mid": 1200000,
-  "value_high": 1565000,
+  "value_high": 1498000,
   "value_source": "sold_comps_absolute",
   "value_confidence": "low",
   "cv": null,
@@ -51,7 +51,7 @@
   "ask_gap": null,
   "ask_gap_pct": null,
   "deal_gap": null,
-  "view_count": 5486,
+  "view_count": 5504,
   "watchers": 54,
   "is_standard": 1,
   "standard_reason": null,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 3,
-  "sale_pressure": 47.3,
+  "sale_pressure": 47.7,
   "sale_pressure_label": "medium",
-  "model_low": 964566,
-  "model_mid": 1326303,
-  "model_high": 1797458,
+  "model_low": 1010284,
+  "model_mid": 1383927,
+  "model_high": 1905695,
   "model_confidence": "low",
-  "text_signal_pct": -8.1573,
-  "description_index": -0.461584,
+  "text_signal_pct": -14.2294,
+  "description_index": -0.750737,
   "events_count": 0,
   "last_event": null,
   "schools": [
@@ -288,11 +288,11 @@
   ],
   "model": {
     "listing_id": 6090139860,
-    "low": 964566,
-    "mid": 1326303,
-    "high": 1797458,
+    "low": 1010284,
+    "mid": 1383927,
+    "high": 1905695,
     "confidence": "low",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3185, 0.304], \"rel_width\": 0.628, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3147, 0.3199], \"rel_width\": 0.647, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
   },
   "text": {
     "listing_id": 6090139860,
@@ -300,59 +300,78 @@
     "exclamations": 2,
     "urgency": 0.0,
     "luxury": 1.0,
-    "condition_renovation": 0.2439,
-    "views_waterfront": 0.1564,
-    "family_school": 0.4058,
-    "investment": 0.107,
+    "condition_renovation": 0.2447,
+    "views_waterfront": 0.1553,
+    "family_school": 0.4035,
+    "investment": 0.1046,
     "risk": 0.0,
     "readability": 0.3098,
-    "description_premium_pct": -8.1573,
-    "description_index": -0.461584,
+    "description_premium_pct": -14.2294,
+    "description_index": -0.750737,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 19, \"condition_renovation\": 2, \"views_waterfront\": 2, \"family_school\": 8, \"investment\": 1, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-12-03T05:49:33.681412+00:00",
+    "updated_at": "2026-12-03T17:23:57.630057+00:00",
     "top_topics": [
       {
         "topic_id": 3,
-        "weight": 0.691459,
+        "weight": 0.493042,
         "label": "Luxury, architectural & prestige",
         "top_terms": [
           "premium",
-          "quality",
           "designer",
           "appliances",
+          "quality",
+          "luxury",
+          "designer kitchen",
           "finishes",
           "year",
-          "designer kitchen",
-          "luxury",
-          "new",
           "comfort",
           "heating",
-          "design"
+          "high",
+          "built"
+        ]
+      },
+      {
+        "topic_id": 11,
+        "weight": 0.399244,
+        "label": "New build / brand-new quality II",
+        "top_terms": [
+          "brand new",
+          "brand",
+          "new",
+          "lot",
+          "homes",
+          "standalone",
+          "new home",
+          "quality",
+          "bedrooms bathrooms",
+          "title",
+          "floor area",
+          "floor"
         ]
       },
       {
         "topic_id": 9,
-        "weight": 0.113819,
-        "label": "Sea views & coastal outlook",
+        "weight": 0.068109,
+        "label": "New build / brand-new quality",
         "top_terms": [
           "section",
           "dream",
           "build",
           "dream home",
+          "whangaparaoa",
           "views",
           "land",
-          "whangaparaoa",
-          "sea",
           "sections",
-          "sea views",
+          "auckland",
           "penlink",
-          "auckland"
+          "community",
+          "minutes"
         ]
       },
       {
         "topic_id": 5,
-        "weight": 0.095788,
+        "weight": 0.019166,
         "label": "Westlake school zone",
         "top_terms": [
           "westlake",
@@ -366,26 +385,7 @@
           "westlake boys",
           "intermediate",
           "school suburb",
-          "shore"
-        ]
-      },
-      {
-        "topic_id": 6,
-        "weight": 0.045033,
-        "label": "Parking, garden & section",
-        "top_terms": [
-          "fenced",
-          "street",
-          "parking",
-          "fully fenced",
-          "fully",
-          "garden",
-          "brick",
-          "room",
-          "street parking",
-          "sunny",
-          "north facing",
-          "facing"
+          "suburb normal"
         ]
       }
     ]
@@ -426,7 +426,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-12-03T05:49:32.375335+00:00"
+    "updated_at": "2026-12-03T17:23:56.431165+00:00"
   },
   "body": "Title and CCC issued, ready to move in today!\r\n\r\nEmbrace a permanent holiday lifestyle just steps from the serene shores of Waiake Beach. \r\nThis exclusive collection of six brand-new, STANDALONE FREEHOLD residences blends high-end architectural design with effortless coastal living. Minutes from Browns Bay and Torbay, these homes offer the ultimate beachside retreat for families, upsizers, and investors alike.\r\n\r\nThe Luxury of Premium Craftsmanship\r\nEvery detail in these residences has been meticulously upgraded to deliver modern comfort, superior durability, and timeless elegance:\r\n\r\n•\tPremium Cladding: Architectural Abodo feature cladding paired with trusted vertical shiplap weatherboards.\r\n•\tElite Insulation: Full double glazing utilizing New Zealand’s leading Omega window systems.\r\n•\tBespoke Interiors: Custom NZ-made kitchens, premium cabinetry, and luxury engineered timber flooring with integrated underfloor waterproofing.\r\n•\tClimate Control: Fully centralized Samsung air conditioning for year-round comfort.\r\n•\tUpgraded Finishes: 13mm enhanced living area ceiling boards, premium hardwood decking, pure wool carpets, and stylish Hager switches.\r\n•\tGourmet Kitchens: High-end Fisher & Paykel appliances, elegant, tiled splashbacks, and a built-in water purification system.\r\n•\tDesigner Bathrooms: Fully tiled luxury bathrooms equipped with premium fixtures and a high capacity 180L hot water cylinder.\r\n•\tAdvanced Security: Upgraded touchscreen alarm systems for ultimate peace of mind with fully fenced homes.\r\n\r\nAn Enviable Location\r\nSituated in a tightly held, safe, and prestigious neighbourhood, 889 Beach Road offers an unparalleled lifestyle. Enjoy morning swims, paddleboarding, and scenic coastal walks right on your doorstep.\r\n\r\nFamilies will also secure top-tier education, with elite school zoning for:\r\n•\tTorbay Primary\r\n•\tNorthcross Intermediate\r\n•\tLong Bay College\r\n\r\nExclusive Site Plan & Configurations\r\nChoose the layout that perfectly fits your lifestyle. All options include a Single Garage:\r\n\r\nResidence \tFA\t        \tLA \t\t        Configuration\r\nLot 1\t \t157.1m²\t        258m²\t\t4 Bedrooms + 2.5 Bathrooms\r\nLot 2\t \t161.6m²\t        232m²\t\t4 Bedrooms + 2.5 Bathrooms\r\nLot 3\t\t166.7m²\t        211m²\t\t4 Bedrooms + 2 Bathrooms + 2 Toilets\r\nLot 4\t \t152.0m²\t        232m²\t\t4 Bedrooms + 2.5 Bathrooms\r\nLot 5\t \t159.6m²\t        177m²\t\t4 Bedrooms + 2.5 Bathrooms\r\nLot 6\t \t158.7m²\t        187m²\t\t4 Bedrooms + 2.5 Bathrooms \r\n\r\nContact us today on 022 364 5005 to arrange a private viewing or to request a comprehensive property information pack!",
   "photos": [
@@ -464,6 +464,20 @@
   "history": [],
   "comps": [
     {
+      "property_id": "fb5c2ba6-70ef-42c0-98fd-4bd0460dd310",
+      "address": "2/3 Sharon Road, Waiake, Auckland",
+      "sale_price": 1406500,
+      "sale_date": "2026-10-22T00:00:00+00:00",
+      "distance_km": 0.07,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "land_area": null,
+      "floor_area": null,
+      "property_type": null,
+      "cv": 1375000,
+      "estimate_mid": 1400000
+    },
+    {
       "property_id": "bcd360f6-8c4d-42be-b8be-c77f5f179b36",
       "address": "71A Hebron Road, Waiake, Auckland",
       "sale_price": 1910000,
@@ -490,6 +504,20 @@
       "property_type": null,
       "cv": 1650000,
       "estimate_mid": 1720000
+    },
+    {
+      "property_id": "68e42dbf-14a2-41cf-aea5-81527815c52d",
+      "address": "1/964 Beach Road, Torbay, Auckland",
+      "sale_price": 1185000,
+      "sale_date": "2026-10-15T00:00:00+00:00",
+      "distance_km": 0.72,
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "land_area": null,
+      "floor_area": null,
+      "property_type": null,
+      "cv": 1150000,
+      "estimate_mid": 1180000
     },
     {
       "property_id": "25874d4a-8dd9-4f8a-910a-52d4f17324da",
@@ -534,6 +562,20 @@
       "estimate_mid": 1420000
     },
     {
+      "property_id": "cd0f8968-9fee-42f9-86ff-12fa0a6010ea",
+      "address": "978 Beach Road, Torbay, Auckland",
+      "sale_price": 1100000,
+      "sale_date": "2026-10-17T00:00:00+00:00",
+      "distance_km": 0.83,
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "land_area": null,
+      "floor_area": null,
+      "property_type": null,
+      "cv": 1175000,
+      "estimate_mid": 1130000
+    },
+    {
       "property_id": "0ecf4221-68f3-4489-8e1b-52d4bb03a92c",
       "address": "2/26 Salem Place, Torbay, Auckland",
       "sale_price": 1060000,
@@ -562,20 +604,6 @@
       "estimate_mid": 1010000
     },
     {
-      "property_id": "99c6fe0c-c97f-4b4b-ab2a-f83eee568eb6",
-      "address": "40C Waiake Street, Torbay, Auckland",
-      "sale_price": 1455000,
-      "sale_date": "2026-09-20T00:00:00+00:00",
-      "distance_km": 0.94,
-      "bedrooms": 4,
-      "bathrooms": 3,
-      "land_area": null,
-      "floor_area": null,
-      "property_type": null,
-      "cv": 1425000,
-      "estimate_mid": 1470000
-    },
-    {
       "property_id": "33e6d80d-eb30-4df5-af7b-bf48ede30a2e",
       "address": "40B Waiake Street, Torbay, Auckland",
       "sale_price": 1430000,
@@ -602,60 +630,32 @@
       "property_type": null,
       "cv": 1025000,
       "estimate_mid": 945000
-    },
-    {
-      "property_id": "33166bf8-e3d6-43f1-9e0b-3935cf1a465b",
-      "address": "B 5/30 Bute Road, Browns Bay, Auckland",
-      "sale_price": 800000,
-      "sale_date": "2026-10-06T00:00:00+00:00",
-      "distance_km": 1.06,
-      "bedrooms": 2,
-      "bathrooms": 2,
-      "land_area": null,
-      "floor_area": null,
-      "property_type": null,
-      "cv": 780000,
-      "estimate_mid": 805000
-    },
-    {
-      "property_id": "8af95095-512b-4d19-86e1-d8c28be93811",
-      "address": "2/7 Sunburst Lane, Torbay, Auckland",
-      "sale_price": 955000,
-      "sale_date": "2026-10-14T00:00:00+00:00",
-      "distance_km": 1.13,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "land_area": null,
-      "floor_area": null,
-      "property_type": null,
-      "cv": 950000,
-      "estimate_mid": 930000
     }
   ],
   "valuation": {
-    "value_low": 1045000,
+    "value_low": 1050000,
     "value_mid": 1200000,
-    "value_high": 1565000,
+    "value_high": 1498000,
     "value_source": "sold_comps_absolute",
     "value_confidence": "low",
     "sources": [
       {
         "name": "Nearby sold comparables",
-        "range": "$1.04M – $1.56M",
-        "low": 1045000,
+        "range": "$1.05M – $1.50M",
+        "low": 1050000,
         "mid": 1200000,
-        "high": 1565000,
-        "updated_at": "2026-12-03T05:49:32.375335+00:00",
+        "high": 1498000,
+        "updated_at": "2026-12-03T17:23:56.431165+00:00",
         "confidence": "low",
-        "n": 116,
+        "n": 118,
         "basis": {
           "confidence": "low",
           "source": "sold_comps_absolute",
-          "n": 116,
-          "n_eff": 30.3,
+          "n": 118,
+          "n_eff": 32.0,
           "radius_km": 3.0,
-          "iqr_ratio": 0.4333,
-          "same_suburb": 33,
+          "iqr_ratio": 0.3733,
+          "same_suburb": 35,
           "model_version": "comp-cv-v1"
         }
       }

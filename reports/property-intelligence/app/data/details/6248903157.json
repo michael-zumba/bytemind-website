@@ -30,13 +30,13 @@
   "estimate_source": null,
   "estimate_updated_at": null,
   "comp_low": 1060000,
-  "comp_mid": 1185000,
-  "comp_high": 1445000,
+  "comp_mid": 1200000,
+  "comp_high": 1455000,
   "comp_confidence": "medium",
-  "comp_n": 83,
+  "comp_n": 89,
   "value_low": 1060000,
-  "value_mid": 1185000,
-  "value_high": 1445000,
+  "value_mid": 1200000,
+  "value_high": 1455000,
   "value_source": "sold_comps_absolute",
   "value_confidence": "medium",
   "cv": null,
@@ -63,7 +63,7 @@
   "change_signal": null,
   "change_count": 1,
   "last_change_at": "2026-11-25T21:35:40.654764+00:00",
-  "days_since_last_change": 5.84,
+  "days_since_last_change": 7.34,
   "price_drop_count": 0,
   "description_change_count": 0,
   "prior_sale_count": 0,
@@ -76,12 +76,12 @@
   "sale_method_stage": 3,
   "sale_pressure": 31.0,
   "sale_pressure_label": "low",
-  "model_low": 976394,
-  "model_mid": 1331361,
-  "model_high": 1780841,
+  "model_low": 950207,
+  "model_mid": 1306558,
+  "model_high": 1770699,
   "model_confidence": "low",
-  "text_signal_pct": 4.4117,
-  "description_index": 0.238267,
+  "text_signal_pct": 2.0159,
+  "description_index": 0.108262,
   "events_count": 1,
   "last_event": "new_listing",
   "schools": [
@@ -288,52 +288,33 @@
   ],
   "model": {
     "listing_id": 6248903157,
-    "low": 976394,
-    "mid": 1331361,
-    "high": 1780841,
+    "low": 950207,
+    "mid": 1306558,
+    "high": 1770699,
     "confidence": "low",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3101, 0.2909], \"rel_width\": 0.6042, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3185, 0.304], \"rel_width\": 0.628, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
   },
   "text": {
     "listing_id": 6248903157,
     "word_count": 320,
     "exclamations": 1,
     "urgency": 0.0,
-    "luxury": 0.2615,
+    "luxury": 0.2644,
     "condition_renovation": 0.0,
-    "views_waterfront": 0.5049,
-    "family_school": 0.6022,
+    "views_waterfront": 0.5088,
+    "family_school": 0.605,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.5436,
-    "description_premium_pct": 4.4117,
-    "description_index": 0.238267,
+    "description_premium_pct": 2.0159,
+    "description_index": 0.108262,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 3, \"condition_renovation\": 0, \"views_waterfront\": 6, \"family_school\": 11, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-12-01T17:45:57.000492+00:00",
+    "updated_at": "2026-12-03T05:49:33.681412+00:00",
     "top_topics": [
       {
-        "topic_id": 6,
-        "weight": 0.169254,
-        "label": "Parking, garden & section",
-        "top_terms": [
-          "fenced",
-          "street",
-          "parking",
-          "fully fenced",
-          "garden",
-          "fully",
-          "brick",
-          "room",
-          "street parking",
-          "sunny",
-          "north facing",
-          "facing"
-        ]
-      },
-      {
         "topic_id": 11,
-        "weight": 0.168462,
+        "weight": 0.173523,
         "label": "Investment & rental income",
         "top_terms": [
           "extended",
@@ -345,47 +326,66 @@
           "multiple",
           "family living",
           "teenagers",
-          "income",
           "separate",
-          "families"
+          "families",
+          "income"
+        ]
+      },
+      {
+        "topic_id": 6,
+        "weight": 0.164317,
+        "label": "Parking, garden & section",
+        "top_terms": [
+          "fenced",
+          "street",
+          "parking",
+          "fully fenced",
+          "fully",
+          "garden",
+          "brick",
+          "room",
+          "street parking",
+          "sunny",
+          "north facing",
+          "facing"
         ]
       },
       {
         "topic_id": 9,
-        "weight": 0.148383,
-        "label": "New build / brand-new quality",
+        "weight": 0.159437,
+        "label": "Sea views & coastal outlook",
         "top_terms": [
           "section",
           "dream",
           "build",
           "dream home",
+          "views",
           "land",
           "whangaparaoa",
-          "views",
-          "sections",
           "sea",
+          "sections",
+          "sea views",
           "penlink",
-          "auckland",
-          "building"
+          "auckland"
         ]
       },
       {
-        "topic_id": 10,
-        "weight": 0.102668,
-        "label": "Sea views & coastal outlook",
+        "topic_id": 3,
+        "weight": 0.103524,
+        "label": "Luxury, architectural & prestige",
         "top_terms": [
-          "views",
-          "residence",
-          "expansive",
-          "scale",
-          "waterfront",
-          "gulf",
-          "pool",
-          "spectacular",
-          "harbour",
-          "hauraki",
-          "hauraki gulf",
-          "substantial"
+          "premium",
+          "quality",
+          "designer",
+          "appliances",
+          "finishes",
+          "year",
+          "designer kitchen",
+          "luxury",
+          "new",
+          "comfort",
+          "heating",
+          "design"
         ]
       }
     ]
@@ -434,7 +434,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-12-01T17:45:55.856785+00:00"
+    "updated_at": "2026-12-03T05:49:32.375335+00:00"
   },
   "body": "A very affordable, brand new, large family home of exceptional quality and sea views is finally available, and in time for summer.  Sunshine literally fills this home from first light where you can sit on your balcony to watch the sunrise beyond Coromandel Peninsula, stroll to Torbay Village for coffee, or push your kayak into the glassy water just down the road.\r\n\r\nSpanning approx. 168m² of gross building area on 188m² of freehold land, the home brings together three bedrooms, plus a study that works equally well as an extra bedroom or home office, three bathrooms and two living areas in a thoughtfully designed layout.\r\n\r\nYour home enjoys sea views, from sweeping panoramas across the Hauraki Gulf to a peaceful outlook over treetops to the water.\r\n\r\nThe upstairs living area features high stud ceilings, designer skylights and oversized windows, creating a bright, spacious setting for everyday family life. A high-spec kitchen with an island bench connects with the open-plan living area, where light beach-toned flooring adds to the coastal feel. Sliding out to the sunny balcony, it’s the perfect spot for your first coffee of the day.\r\n\r\nDownstairs is all about flexibility, with generous bedrooms and bathrooms providing privacy for teenagers or visiting guests, space to work from home, and a private deck and garden to enjoy. An internal access garage, generous off-street parking and an extra-wide driveway make coming home easy, while a 10-Year Master Build Guarantee brings lasting peace of mind.\r\n\r\nYou can literally stroll to your local shops and cafés, swim and picnic at Long Bay Regional Park, launch your boat or kayak just down the road at Waiake Beach, even learn to sail at the Torbay Sailing Club. Zoned for Torbay School, Northcross Intermediate and Long Bay College. \r\n\r\nSunshine, space and sea views so close to the sand rarely come together, and the seller has given clear instructions to sell.  Enquire now to secure your new home this summer!",
   "photos": [
@@ -484,20 +484,6 @@
       "property_type": null,
       "cv": 1200000,
       "estimate_mid": 1070000
-    },
-    {
-      "property_id": "70d55144-b298-48c8-b218-f53a258aaa48",
-      "address": "29 Auld Street, Torbay, Auckland",
-      "sale_price": 1123000,
-      "sale_date": "2026-09-13T00:00:00+00:00",
-      "distance_km": 0.31,
-      "bedrooms": 4,
-      "bathrooms": 2,
-      "land_area": null,
-      "floor_area": null,
-      "property_type": null,
-      "cv": 1300000,
-      "estimate_mid": 1320000
     },
     {
       "property_id": "99c6fe0c-c97f-4b4b-ab2a-f83eee568eb6",
@@ -556,6 +542,20 @@
       "estimate_mid": 1110000
     },
     {
+      "property_id": "787566cd-9010-41a1-af56-7f677f22a317",
+      "address": "3 Tainui Street, Torbay, Auckland",
+      "sale_price": 1365000,
+      "sale_date": "2026-10-23T00:00:00+00:00",
+      "distance_km": 0.82,
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "land_area": null,
+      "floor_area": null,
+      "property_type": null,
+      "cv": 1325000,
+      "estimate_mid": 1350000
+    },
+    {
       "property_id": "25874d4a-8dd9-4f8a-910a-52d4f17324da",
       "address": "2/3 Bronwyn Place, Torbay, Auckland",
       "sale_price": 1155000,
@@ -612,20 +612,6 @@
       "estimate_mid": 1420000
     },
     {
-      "property_id": "bf2c932a-9695-4b0e-82cd-f052399f6e09",
-      "address": "16 Moki Place, Long Bay, Auckland",
-      "sale_price": 1378000,
-      "sale_date": "2026-09-15T00:00:00+00:00",
-      "distance_km": 1.49,
-      "bedrooms": 4,
-      "bathrooms": 3,
-      "land_area": null,
-      "floor_area": null,
-      "property_type": null,
-      "cv": 1500000,
-      "estimate_mid": 1450000
-    },
-    {
       "property_id": "dce6b8fb-9861-4991-9ba2-8b3c3f0d28de",
       "address": "101/25A Pennant Street, Long Bay, Auckland",
       "sale_price": 802000,
@@ -638,31 +624,45 @@
       "property_type": null,
       "cv": 950000,
       "estimate_mid": 805000
+    },
+    {
+      "property_id": "23c9e230-774c-4700-aeb5-62f9fed05f2b",
+      "address": "141 Glamorgan Drive, Torbay, Auckland",
+      "sale_price": 1310888,
+      "sale_date": "2026-10-21T00:00:00+00:00",
+      "distance_km": 1.63,
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "land_area": null,
+      "floor_area": null,
+      "property_type": null,
+      "cv": 1575000,
+      "estimate_mid": 1350000
     }
   ],
   "valuation": {
     "value_low": 1060000,
-    "value_mid": 1185000,
-    "value_high": 1445000,
+    "value_mid": 1200000,
+    "value_high": 1455000,
     "value_source": "sold_comps_absolute",
     "value_confidence": "medium",
     "sources": [
       {
         "name": "Nearby sold comparables",
-        "range": "$1.06M – $1.45M",
+        "range": "$1.06M – $1.46M",
         "low": 1060000,
-        "mid": 1185000,
-        "high": 1445000,
-        "updated_at": "2026-12-01T17:45:55.856785+00:00",
+        "mid": 1200000,
+        "high": 1455000,
+        "updated_at": "2026-12-03T05:49:32.375335+00:00",
         "confidence": "medium",
-        "n": 83,
+        "n": 89,
         "basis": {
           "confidence": "medium",
           "source": "sold_comps_absolute",
-          "n": 83,
-          "n_eff": 22.71,
+          "n": 89,
+          "n_eff": 24.15,
           "radius_km": 3.0,
-          "iqr_ratio": 0.3249,
+          "iqr_ratio": 0.3292,
           "same_suburb": 33,
           "model_version": "comp-cv-v1"
         }

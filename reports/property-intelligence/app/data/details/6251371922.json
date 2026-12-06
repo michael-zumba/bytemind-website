@@ -17,7 +17,7 @@
   "sale_method": "Price by negotiation",
   "deadline_at": null,
   "listed_at": "2026-11-26T23:32:01.697000+00:00",
-  "days_on_market": 6,
+  "days_on_market": 8,
   "lat": -36.5906181,
   "lon": 174.6715698,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2344604807.jpg",
@@ -29,13 +29,13 @@
   "estimate_high": null,
   "estimate_source": null,
   "estimate_updated_at": null,
-  "comp_low": 1140000,
-  "comp_mid": 1400000,
+  "comp_low": 1095000,
+  "comp_mid": 1345000,
   "comp_high": 1525000,
   "comp_confidence": "medium",
   "comp_n": 57,
-  "value_low": 1140000,
-  "value_mid": 1400000,
+  "value_low": 1095000,
+  "value_mid": 1345000,
   "value_high": 1525000,
   "value_source": "sold_comps_absolute",
   "value_confidence": "medium",
@@ -51,8 +51,8 @@
   "ask_gap": null,
   "ask_gap_pct": null,
   "deal_gap": null,
-  "view_count": 390,
-  "watchers": 12,
+  "view_count": 415,
+  "watchers": 13,
   "is_standard": 1,
   "standard_reason": null,
   "tenure": "unknown",
@@ -63,7 +63,7 @@
   "change_signal": null,
   "change_count": 1,
   "last_change_at": "2026-11-27T17:58:44.271382+00:00",
-  "days_since_last_change": 5.98,
+  "days_since_last_change": 8.11,
   "price_drop_count": 0,
   "description_change_count": 0,
   "prior_sale_count": 0,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 3,
-  "sale_pressure": 31.0,
+  "sale_pressure": 31.3,
   "sale_pressure_label": "low",
-  "model_low": 1069462,
-  "model_mid": 1464991,
-  "model_high": 2017323,
+  "model_low": 1230748,
+  "model_mid": 1687473,
+  "model_high": 2313925,
   "model_confidence": "low",
-  "text_signal_pct": -26.9768,
-  "description_index": -1.537689,
+  "text_signal_pct": -19.1282,
+  "description_index": -1.187438,
   "events_count": 1,
   "last_event": "new_listing",
   "schools": [
@@ -268,11 +268,11 @@
   ],
   "model": {
     "listing_id": 6251371922,
-    "low": 1069462,
-    "mid": 1464991,
-    "high": 2017323,
+    "low": 1230748,
+    "mid": 1687473,
+    "high": 2313925,
     "confidence": "low",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3147, 0.3199], \"rel_width\": 0.647, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3156, 0.3157], \"rel_width\": 0.6419, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
   },
   "text": {
     "listing_id": 6251371922,
@@ -282,38 +282,57 @@
     "luxury": 0.0,
     "condition_renovation": 0.0,
     "views_waterfront": 0.0,
-    "family_school": 0.6516,
+    "family_school": 0.6521,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.442,
-    "description_premium_pct": -26.9768,
-    "description_index": -1.537689,
+    "description_premium_pct": -19.1282,
+    "description_index": -1.187438,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 0, \"condition_renovation\": 0, \"views_waterfront\": 0, \"family_school\": 7, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-12-03T17:23:57.630057+00:00",
+    "updated_at": "2026-12-05T20:35:57.498376+00:00",
     "top_topics": [
       {
-        "topic_id": 8,
-        "weight": 0.684025,
+        "topic_id": 11,
+        "weight": 0.477483,
         "label": "Bedrooms, bathrooms & layout",
         "top_terms": [
-          "separate",
-          "bathroom",
-          "ensuite",
-          "walk wardrobe",
-          "upstairs",
           "wardrobe",
-          "extended",
-          "guests",
+          "walk wardrobe",
+          "ensuite",
+          "walk",
           "master",
+          "upstairs",
+          "bathroom",
+          "family bathroom",
           "floor",
+          "lounge",
+          "suite",
+          "master suite"
+        ]
+      },
+      {
+        "topic_id": 7,
+        "weight": 0.329416,
+        "label": "Investment & rental income",
+        "top_terms": [
+          "extended",
           "extended family",
-          "walk"
+          "flexibility",
+          "living areas",
+          "areas",
+          "guests",
+          "multiple",
+          "family living",
+          "separate",
+          "income",
+          "teenagers",
+          "families"
         ]
       },
       {
         "topic_id": 9,
-        "weight": 0.109062,
+        "weight": 0.08519,
         "label": "New build / brand-new quality",
         "top_terms": [
           "section",
@@ -321,51 +340,32 @@
           "build",
           "dream home",
           "whangaparaoa",
-          "views",
           "land",
-          "sections",
           "auckland",
-          "penlink",
-          "community",
-          "minutes"
+          "marina",
+          "sections",
+          "regional",
+          "minutes",
+          "building"
         ]
       },
       {
         "topic_id": 2,
-        "weight": 0.083657,
+        "weight": 0.047694,
         "label": "Brick / tile / low-maintenance units",
         "top_terms": [
           "low maintenance",
           "maintenance",
           "low",
+          "brand new",
+          "brand",
+          "new",
+          "single",
           "easy care",
           "care",
-          "single",
-          "home buyers",
-          "buyers",
+          "quality",
           "stylish",
-          "strathmill",
-          "investors",
-          "single level"
-        ]
-      },
-      {
-        "topic_id": 6,
-        "weight": 0.082478,
-        "label": "Parking, garden & section",
-        "top_terms": [
-          "street",
-          "parking",
-          "room",
-          "fenced",
-          "garden",
-          "fully",
-          "fully fenced",
-          "street parking",
-          "double",
-          "plus",
-          "facing",
-          "north facing"
+          "strathmill"
         ]
       }
     ]
@@ -414,7 +414,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-12-03T17:23:56.431165+00:00"
+    "updated_at": "2026-12-05T20:35:17.567526+00:00"
   },
   "body": "Backing onto a peaceful reserve, this impressive family home in Millwater enjoys beautiful reserve views from almost every room. Set on a generous 600sqm section with approximately 287sqm of floor area, the home offers 5 bedrooms, 3 living areas and 4.5 bathrooms, with a master bedroom on each level, ideal for multi-generational\r\nliving.\r\n\r\nGround Level\r\n\r\n• Modern kitchen with a spacious central island\r\n• Open-plan living and dining area with easy outdoor access\r\n• Separate media room\r\n• Master bedroom with ensuite, plus a separate guest toilet\r\n\r\nMid Level\r\n\r\n• Second master bedroom with ensuite and walk-in wardrobe\r\n• Two additional bedrooms sharing a family bathroom\r\n• Good-sized under-stair storage room.\r\n\r\nLower Level\r\n\r\n• Third master bedroom with ensuite\r\n• Separate living area with access to a private outdoor space\r\n• Ideal for extended family, teenagers or guests\r\n\r\nThis home also offers generous off-street parking with space for a boat or trailer.\r\n\r\nEnjoy all that Millwater has to offer, with local schools, parks and walking tracks close by. Orewa Beach and the shopping centres in Silverdale and Orewa are all just a short drive away.\r\n\r\nA wonderful opportunity for families seeking space, privacy and flexible living. Contact us today to arrange a private viewing.\r\n\r\nSee interactive features for this property on barfoot.co.nz. Click the \"View office website\" link at the bottom of this page.",
   "photos": [
@@ -519,7 +519,7 @@
       "floor_area": null,
       "property_type": null,
       "cv": 1025000,
-      "estimate_mid": 1020000
+      "estimate_mid": 1000000
     },
     {
       "property_id": "662eacd4-1f92-4c9f-be7c-7fcdf88b6bb3",
@@ -621,29 +621,29 @@
     }
   ],
   "valuation": {
-    "value_low": 1140000,
-    "value_mid": 1400000,
+    "value_low": 1095000,
+    "value_mid": 1345000,
     "value_high": 1525000,
     "value_source": "sold_comps_absolute",
     "value_confidence": "medium",
     "sources": [
       {
         "name": "Nearby sold comparables",
-        "range": "$1.14M – $1.52M",
-        "low": 1140000,
-        "mid": 1400000,
+        "range": "$1.09M – $1.52M",
+        "low": 1095000,
+        "mid": 1345000,
         "high": 1525000,
-        "updated_at": "2026-12-03T17:23:56.431165+00:00",
+        "updated_at": "2026-12-05T20:35:17.567526+00:00",
         "confidence": "medium",
         "n": 57,
         "basis": {
           "confidence": "medium",
           "source": "sold_comps_absolute",
           "n": 57,
-          "n_eff": 18.21,
+          "n_eff": 18.52,
           "radius_km": 3.0,
-          "iqr_ratio": 0.275,
-          "same_suburb": 13,
+          "iqr_ratio": 0.3197,
+          "same_suburb": 14,
           "model_version": "comp-cv-v1"
         }
       }

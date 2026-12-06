@@ -17,7 +17,7 @@
   "sale_method": "Price by negotiation",
   "deadline_at": null,
   "listed_at": "2026-05-22T07:31:45.710000+00:00",
-  "days_on_market": 195,
+  "days_on_market": 197,
   "lat": -36.5823754,
   "lon": 174.6597402,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2342981595.jpg",
@@ -29,12 +29,12 @@
   "estimate_high": null,
   "estimate_source": null,
   "estimate_updated_at": null,
-  "comp_low": 1020000,
+  "comp_low": 1000000,
   "comp_mid": 1095000,
   "comp_high": 1440000,
   "comp_confidence": "low",
-  "comp_n": 63,
-  "value_low": 1020000,
+  "comp_n": 64,
+  "value_low": 1000000,
   "value_mid": 1095000,
   "value_high": 1440000,
   "value_source": "sold_comps_absolute",
@@ -51,8 +51,8 @@
   "ask_gap": null,
   "ask_gap_pct": null,
   "deal_gap": null,
-  "view_count": 2201,
-  "watchers": 23,
+  "view_count": 2221,
+  "watchers": 24,
   "is_standard": 1,
   "standard_reason": null,
   "tenure": "freehold",
@@ -63,7 +63,7 @@
   "change_signal": null,
   "change_count": 1,
   "last_change_at": "2026-11-03T21:14:15.922409+00:00",
-  "days_since_last_change": 29.84,
+  "days_since_last_change": 31.97,
   "price_drop_count": 0,
   "description_change_count": 0,
   "prior_sale_count": 0,
@@ -76,12 +76,12 @@
   "sale_method_stage": 3,
   "sale_pressure": 60.0,
   "sale_pressure_label": "medium",
-  "model_low": 962695,
-  "model_mid": 1318738,
-  "model_high": 1815930,
+  "model_low": 976264,
+  "model_mid": 1338551,
+  "model_high": 1835471,
   "model_confidence": "low",
-  "text_signal_pct": -7.5703,
-  "description_index": -0.385025,
+  "text_signal_pct": -9.3351,
+  "description_index": -0.548119,
   "events_count": 1,
   "last_event": "new_listing",
   "schools": [
@@ -268,71 +268,90 @@
   ],
   "model": {
     "listing_id": 5948354419,
-    "low": 962695,
-    "mid": 1318738,
-    "high": 1815930,
+    "low": 976264,
+    "mid": 1338551,
+    "high": 1835471,
     "confidence": "low",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3147, 0.3199], \"rel_width\": 0.647, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3156, 0.3157], \"rel_width\": 0.6419, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
   },
   "text": {
     "listing_id": 5948354419,
     "word_count": 223,
     "exclamations": 0,
     "urgency": 0.0,
-    "luxury": 0.1245,
-    "condition_renovation": 0.3808,
-    "views_waterfront": 0.2417,
-    "family_school": 0.2354,
+    "luxury": 0.1253,
+    "condition_renovation": 0.3839,
+    "views_waterfront": 0.2385,
+    "family_school": 0.2356,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.0,
-    "description_premium_pct": -7.5703,
-    "description_index": -0.385025,
+    "description_premium_pct": -9.3351,
+    "description_index": -0.548119,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 1, \"condition_renovation\": 2, \"views_waterfront\": 2, \"family_school\": 3, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-12-03T17:23:57.630057+00:00",
+    "updated_at": "2026-12-05T20:35:57.498376+00:00",
     "top_topics": [
       {
         "topic_id": 2,
-        "weight": 0.26902,
+        "weight": 0.245009,
         "label": "Brick / tile / low-maintenance units",
         "top_terms": [
           "low maintenance",
           "maintenance",
           "low",
+          "brand new",
+          "brand",
+          "new",
+          "single",
           "easy care",
           "care",
-          "single",
-          "home buyers",
-          "buyers",
+          "quality",
           "stylish",
-          "strathmill",
-          "investors",
-          "single level"
+          "strathmill"
         ]
       },
       {
-        "topic_id": 3,
-        "weight": 0.207236,
+        "topic_id": 11,
+        "weight": 0.195556,
+        "label": "Bedrooms, bathrooms & layout",
+        "top_terms": [
+          "wardrobe",
+          "walk wardrobe",
+          "ensuite",
+          "walk",
+          "master",
+          "upstairs",
+          "bathroom",
+          "family bathroom",
+          "floor",
+          "lounge",
+          "suite",
+          "master suite"
+        ]
+      },
+      {
+        "topic_id": 4,
+        "weight": 0.181853,
         "label": "Luxury, architectural & prestige",
         "top_terms": [
+          "quality",
           "premium",
           "designer",
+          "finishes",
           "appliances",
-          "quality",
+          "year",
           "luxury",
           "designer kitchen",
-          "finishes",
-          "year",
+          "design",
           "comfort",
-          "heating",
-          "high",
-          "built"
+          "new",
+          "heating"
         ]
       },
       {
         "topic_id": 9,
-        "weight": 0.1972,
+        "weight": 0.1626,
         "label": "New build / brand-new quality",
         "top_terms": [
           "section",
@@ -340,32 +359,13 @@
           "build",
           "dream home",
           "whangaparaoa",
-          "views",
           "land",
-          "sections",
           "auckland",
-          "penlink",
-          "community",
-          "minutes"
-        ]
-      },
-      {
-        "topic_id": 8,
-        "weight": 0.181368,
-        "label": "Bedrooms, bathrooms & layout",
-        "top_terms": [
-          "separate",
-          "bathroom",
-          "ensuite",
-          "walk wardrobe",
-          "upstairs",
-          "wardrobe",
-          "extended",
-          "guests",
-          "master",
-          "floor",
-          "extended family",
-          "walk"
+          "marina",
+          "sections",
+          "regional",
+          "minutes",
+          "building"
         ]
       }
     ]
@@ -414,7 +414,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-12-03T17:23:56.431165+00:00"
+    "updated_at": "2026-12-05T20:35:17.567526+00:00"
   },
   "body": "Discover a beautifully finished single-level home set on a generous 518m² freehold site in one of Orewa's most desirable new neighbourhoods. Thoughtfully crafted and designed for modern living, this home brings together comfort, style, and everyday convenience in a way that feels instantly welcoming.\r\n\r\nKey Features & Highlights:\r\n*  Backed by a 10 Year Master Build Guarantee for long term confidence  \r\n*  Beautifully finished single level home on a generous 518m² freehold site in sought after Ara Hills  \r\n*  Modern, thoughtful design crafted for comfort, style, and everyday ease  \r\n*  Elevated sea views and sweeping outlooks across Ara Hills - a daily connection to nature  \r\n*  Peaceful, welcoming atmosphere with a strong sense of calm and retreat  \r\n\r\nInterior & Layout:\r\n*  Four generous bedrooms, offering flexibility for families, guests, or work from home  \r\n*  Master suite with private ensuite and walk in wardrobe  \r\n*  Spacious open plan kitchen, dining, and living area with effortless indoor outdoor flow  \r\n*  Light filled central living zone ideal for entertaining or relaxed everyday living  \r\n\r\nPractical Living:\r\n*  Double internal access garage providing secure parking and valuable storage  \r\n*  Well balanced floorplan designed for comfort and functionality in all seasons  \r\n\r\nLocation Benefits:\r\n*  Set within the tranquil Ara Hills community\r\n*  Close to excellent schools, Orewa Beach, and the vibrant amenities of the Hibiscus Coast  \r\n*  Quick motorway access for easy commuting and convenience  \r\n\r\nThis exceptional property must be seen to be fully appreciated.\r\nContact Shaun - 021 871 252 for your private viewing.",
   "photos": [
@@ -475,6 +475,20 @@
       "estimate_mid": 760000
     },
     {
+      "property_id": "3a2a535a-0d69-4cba-9027-3f958501417e",
+      "address": "40 Tamaota Terrace, Wainui, Wainui",
+      "sale_price": 433000,
+      "sale_date": "2026-11-11T00:00:00+00:00",
+      "distance_km": 0.84,
+      "bedrooms": null,
+      "bathrooms": null,
+      "land_area": null,
+      "floor_area": null,
+      "property_type": null,
+      "cv": 550000,
+      "estimate_mid": 440000
+    },
+    {
       "property_id": "c029b4e4-f2ba-4adf-b2be-7a7fe7db60cc",
       "address": "242F West Hoe Heights, Orewa, Orewa",
       "sale_price": 1290000,
@@ -514,7 +528,7 @@
       "floor_area": null,
       "property_type": null,
       "cv": 1025000,
-      "estimate_mid": 1020000
+      "estimate_mid": 1000000
     },
     {
       "property_id": "fcbeee90-3111-46d0-b50f-11eb5a1e9077",
@@ -598,25 +612,11 @@
       "floor_area": null,
       "property_type": null,
       "cv": 1575000,
-      "estimate_mid": 1850000
-    },
-    {
-      "property_id": "5344e329-ab05-4756-83d7-f147153b1381",
-      "address": "13 Pekanga Road, Orewa, Orewa",
-      "sale_price": 1810000,
-      "sale_date": "2026-10-10T00:00:00+00:00",
-      "distance_km": 1.46,
-      "bedrooms": 5,
-      "bathrooms": null,
-      "land_area": null,
-      "floor_area": null,
-      "property_type": null,
-      "cv": 1775000,
-      "estimate_mid": 1800000
+      "estimate_mid": 1840000
     }
   ],
   "valuation": {
-    "value_low": 1020000,
+    "value_low": 1000000,
     "value_mid": 1095000,
     "value_high": 1440000,
     "value_source": "sold_comps_absolute",
@@ -624,21 +624,21 @@
     "sources": [
       {
         "name": "Nearby sold comparables",
-        "range": "$1.02M – $1.44M",
-        "low": 1020000,
+        "range": "$1M – $1.44M",
+        "low": 1000000,
         "mid": 1095000,
         "high": 1440000,
-        "updated_at": "2026-12-03T17:23:56.431165+00:00",
+        "updated_at": "2026-12-05T20:35:17.567526+00:00",
         "confidence": "low",
-        "n": 63,
+        "n": 64,
         "basis": {
           "confidence": "low",
           "source": "sold_comps_absolute",
-          "n": 63,
-          "n_eff": 17.3,
+          "n": 64,
+          "n_eff": 17.69,
           "radius_km": 3.0,
-          "iqr_ratio": 0.3836,
-          "same_suburb": 42,
+          "iqr_ratio": 0.4018,
+          "same_suburb": 41,
           "model_version": "comp-cv-v1"
         }
       }

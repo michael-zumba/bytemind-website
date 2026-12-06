@@ -17,7 +17,7 @@
   "sale_method": "Price by negotiation",
   "deadline_at": null,
   "listed_at": "2025-02-20T03:27:51.833000+00:00",
-  "days_on_market": 651,
+  "days_on_market": 653,
   "lat": -36.8640775,
   "lon": 174.90772,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2189226616.jpg",
@@ -29,12 +29,12 @@
   "estimate_high": null,
   "estimate_source": null,
   "estimate_updated_at": null,
-  "comp_low": 1200000,
+  "comp_low": 1295000,
   "comp_mid": 1465000,
   "comp_high": 2250000,
   "comp_confidence": "low",
-  "comp_n": 64,
-  "value_low": 1200000,
+  "comp_n": 55,
+  "value_low": 1295000,
   "value_mid": 1465000,
   "value_high": 2250000,
   "value_source": "sold_comps_absolute",
@@ -51,7 +51,7 @@
   "ask_gap": null,
   "ask_gap_pct": null,
   "deal_gap": null,
-  "view_count": 11031,
+  "view_count": 11048,
   "watchers": 136,
   "is_standard": 1,
   "standard_reason": null,
@@ -63,7 +63,7 @@
   "change_signal": null,
   "change_count": 1,
   "last_change_at": "2026-11-03T20:40:02.938657+00:00",
-  "days_since_last_change": 29.86,
+  "days_since_last_change": 32.0,
   "price_drop_count": 0,
   "description_change_count": 0,
   "prior_sale_count": 0,
@@ -76,12 +76,12 @@
   "sale_method_stage": 3,
   "sale_pressure": 60.0,
   "sale_pressure_label": "medium",
-  "model_low": 1253092,
-  "model_mid": 1716535,
-  "model_high": 2363704,
+  "model_low": 1096335,
+  "model_mid": 1503180,
+  "model_high": 2061215,
   "model_confidence": "low",
-  "text_signal_pct": 12.8233,
-  "description_index": 0.590111,
+  "text_signal_pct": 1.7245,
+  "description_index": 0.095633,
   "events_count": 1,
   "last_event": "new_listing",
   "schools": [
@@ -298,52 +298,33 @@
   ],
   "model": {
     "listing_id": 5180598808,
-    "low": 1253092,
-    "mid": 1716535,
-    "high": 2363704,
+    "low": 1096335,
+    "mid": 1503180,
+    "high": 2061215,
     "confidence": "low",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3147, 0.3199], \"rel_width\": 0.647, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3156, 0.3157], \"rel_width\": 0.6419, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
   },
   "text": {
     "listing_id": 5180598808,
     "word_count": 240,
     "exclamations": 2,
     "urgency": 0.0,
-    "luxury": 0.1157,
+    "luxury": 0.1165,
     "condition_renovation": 0.0,
-    "views_waterfront": 0.1123,
-    "family_school": 0.4375,
-    "investment": 0.4535,
+    "views_waterfront": 0.1108,
+    "family_school": 0.4378,
+    "investment": 0.4526,
     "risk": 0.0,
     "readability": 0.5321,
-    "description_premium_pct": 12.8233,
-    "description_index": 0.590111,
+    "description_premium_pct": 1.7245,
+    "description_index": 0.095633,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 1, \"condition_renovation\": 0, \"views_waterfront\": 1, \"family_school\": 6, \"investment\": 3, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-12-03T17:23:57.630057+00:00",
+    "updated_at": "2026-12-05T20:35:57.498376+00:00",
     "top_topics": [
       {
-        "topic_id": 7,
-        "weight": 0.459175,
-        "label": "School zones & catchments",
-        "top_terms": [
-          "macleans",
-          "macleans college",
-          "college",
-          "intermediate",
-          "suburb intermediate",
-          "marina",
-          "primary",
-          "school",
-          "pigeon",
-          "pigeon mountain",
-          "mountain",
-          "suburb marina"
-        ]
-      },
-      {
         "topic_id": 9,
-        "weight": 0.395739,
+        "weight": 0.443715,
         "label": "New build / brand-new quality",
         "top_terms": [
           "section",
@@ -351,32 +332,51 @@
           "build",
           "dream home",
           "whangaparaoa",
-          "views",
           "land",
-          "sections",
           "auckland",
-          "penlink",
-          "community",
-          "minutes"
+          "marina",
+          "sections",
+          "regional",
+          "minutes",
+          "building"
+        ]
+      },
+      {
+        "topic_id": 8,
+        "weight": 0.402148,
+        "label": "School zones & catchments",
+        "top_terms": [
+          "college",
+          "macleans",
+          "school",
+          "intermediate",
+          "suburb intermediate",
+          "macleans college",
+          "primary",
+          "college suburb",
+          "zone",
+          "zoned",
+          "school zones",
+          "east"
         ]
       },
       {
         "topic_id": 1,
-        "weight": 0.145086,
+        "weight": 0.154137,
         "label": "Development & land potential",
         "top_terms": [
           "potential",
           "future",
           "site",
-          "property",
-          "land",
           "subject",
           "development",
-          "existing",
+          "land",
+          "property",
           "council",
-          "value",
-          "possibilities",
-          "housing"
+          "existing",
+          "approval",
+          "subject council",
+          "value"
         ]
       },
       {
@@ -385,17 +385,17 @@
         "label": "Family living & entertaining",
         "top_terms": [
           "morning",
-          "friends",
           "relaxed",
+          "friends",
           "coffee",
           "life",
           "morning coffee",
+          "inviting",
           "setting",
           "sense",
-          "inviting",
-          "summer",
+          "welcoming",
           "step",
-          "day"
+          "summer"
         ]
       }
     ]
@@ -444,7 +444,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-12-03T17:23:56.431165+00:00"
+    "updated_at": "2026-12-05T20:35:17.567526+00:00"
   },
   "body": "If you are looking for an investment opportunity or a construction project then this site could be ideal. Sections such as this, in a location that ticks all the boxes, are few and far between! \r\n\r\nA current Geo-Tech report from a reputable engineering company has been done that will support a new resource consent application to construction a home that, if desired, could encompass the full site. The direction has been given for you to be able to take the next step! \r\n\r\nArchitectural plans have already been drawn up that can be used or modified to accommodate a new resource consent for an extended build. The existing plans are for a superior and innovative three-story home that offers 180 degree views of the spectacular vistas on offer and 360 from the top level. You can also now make your own plans to suit your personal needs and wants.\r\n\r\nOf course, the location adds to the attraction of the property. The Half Moon Bay Marina is just a short drive away, providing easy access to ferry services and many other amenities. Being in zone for the highly regarded Macleans College, Bucklands Beach Intermediate and situated almost opposite Bucklands Beach primary school along with easy access to public transport, beaches and golf course adds to the desirability. \r\n\r\nFor a copy of the latest Geo Tech report or you wish to see for yourself contact Bernard today on 027 217 3143",
   "photos": [
@@ -494,6 +494,20 @@
       "property_type": null,
       "cv": 1350000,
       "estimate_mid": 1230000
+    },
+    {
+      "property_id": "4dec8fa7-b679-475b-86ba-d69f6778cede",
+      "address": "202B Clovelly Road, Bucklands Beach, Auckland",
+      "sale_price": 2065000,
+      "sale_date": "2026-08-26T00:00:00+00:00",
+      "distance_km": 0.56,
+      "bedrooms": 5,
+      "bathrooms": null,
+      "land_area": null,
+      "floor_area": null,
+      "property_type": null,
+      "cv": 2200000,
+      "estimate_mid": 2130000
     },
     {
       "property_id": "2c1f7cda-0033-47df-a6a2-5ffe8e32a060",
@@ -620,24 +634,10 @@
       "property_type": null,
       "cv": 1350000,
       "estimate_mid": 1380000
-    },
-    {
-      "property_id": "16e12c1c-8e20-4f28-b93c-23d51e4d7f1e",
-      "address": "142A Bucklands Beach Road, Bucklands Beach, Auckland",
-      "sale_price": 2050000,
-      "sale_date": "2026-09-12T00:00:00+00:00",
-      "distance_km": 1.02,
-      "bedrooms": 4,
-      "bathrooms": 4,
-      "land_area": null,
-      "floor_area": null,
-      "property_type": null,
-      "cv": 2150000,
-      "estimate_mid": 2120000
     }
   ],
   "valuation": {
-    "value_low": 1200000,
+    "value_low": 1295000,
     "value_mid": 1465000,
     "value_high": 2250000,
     "value_source": "sold_comps_absolute",
@@ -645,20 +645,20 @@
     "sources": [
       {
         "name": "Nearby sold comparables",
-        "range": "$1.20M – $2.25M",
-        "low": 1200000,
+        "range": "$1.29M – $2.25M",
+        "low": 1295000,
         "mid": 1465000,
         "high": 2250000,
-        "updated_at": "2026-12-03T17:23:56.431165+00:00",
+        "updated_at": "2026-12-05T20:35:17.567526+00:00",
         "confidence": "low",
-        "n": 64,
+        "n": 55,
         "basis": {
           "confidence": "low",
           "source": "sold_comps_absolute",
-          "n": 64,
-          "n_eff": 17.59,
+          "n": 55,
+          "n_eff": 16.57,
           "radius_km": 3.0,
-          "iqr_ratio": 0.7167,
+          "iqr_ratio": 0.6519,
           "same_suburb": 25,
           "model_version": "comp-cv-v1"
         }

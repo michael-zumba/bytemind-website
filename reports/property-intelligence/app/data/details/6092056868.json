@@ -17,7 +17,7 @@
   "sale_method": "Price by negotiation",
   "deadline_at": null,
   "listed_at": "2026-08-20T04:56:09.890000+00:00",
-  "days_on_market": 105,
+  "days_on_market": 106,
   "lat": -36.7940576,
   "lon": 174.7736278,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2324476889.jpg",
@@ -51,7 +51,7 @@
   "ask_gap": null,
   "ask_gap_pct": null,
   "deal_gap": null,
-  "view_count": 8618,
+  "view_count": 8660,
   "watchers": 120,
   "is_standard": 1,
   "standard_reason": null,
@@ -63,7 +63,7 @@
   "change_signal": "copy changed",
   "change_count": 6,
   "last_change_at": "2026-11-15T18:39:14.723874+00:00",
-  "days_since_last_change": 17.95,
+  "days_since_last_change": 20.08,
   "price_drop_count": 0,
   "description_change_count": 1,
   "prior_sale_count": 5,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 3,
-  "sale_pressure": 52.5,
+  "sale_pressure": 52.7,
   "sale_pressure_label": "medium",
-  "model_low": 895544,
-  "model_mid": 973577,
-  "model_high": 1062002,
+  "model_low": 895002,
+  "model_mid": 973063,
+  "model_high": 1060436,
   "model_confidence": "medium",
-  "text_signal_pct": -1.478,
-  "description_index": -0.072831,
+  "text_signal_pct": -12.598,
+  "description_index": -0.753114,
   "events_count": 6,
   "last_event": "estimate_change",
   "schools": [
@@ -288,11 +288,11 @@
   ],
   "model": {
     "listing_id": 6092056868,
-    "low": 895544,
-    "mid": 973577,
-    "high": 1062002,
+    "low": 895002,
+    "mid": 973063,
+    "high": 1060436,
     "confidence": "medium",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0835, 0.0869], \"rel_width\": 0.171, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0836, 0.086], \"rel_width\": 0.17, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
   },
   "text": {
     "listing_id": 6092056868,
@@ -302,76 +302,57 @@
     "luxury": 0.0,
     "condition_renovation": 1.0,
     "views_waterfront": 0.0,
-    "family_school": 0.0879,
+    "family_school": 0.088,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.442,
-    "description_premium_pct": -1.478,
-    "description_index": -0.072831,
+    "description_premium_pct": -12.598,
+    "description_index": -0.753114,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 0, \"condition_renovation\": 5, \"views_waterfront\": 0, \"family_school\": 1, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-12-03T17:23:57.630057+00:00",
+    "updated_at": "2026-12-05T20:35:57.498376+00:00",
     "top_topics": [
       {
+        "topic_id": 6,
+        "weight": 0.39892,
+        "label": "Parking, garden & section",
+        "top_terms": [
+          "fenced",
+          "street",
+          "parking",
+          "garden",
+          "fully fenced",
+          "room",
+          "fully",
+          "street parking",
+          "brick",
+          "double",
+          "sunny",
+          "deck"
+        ]
+      },
+      {
         "topic_id": 2,
-        "weight": 0.430623,
+        "weight": 0.34857,
         "label": "Brick / tile / low-maintenance units",
         "top_terms": [
           "low maintenance",
           "maintenance",
           "low",
+          "brand new",
+          "brand",
+          "new",
+          "single",
           "easy care",
           "care",
-          "single",
-          "home buyers",
-          "buyers",
+          "quality",
           "stylish",
-          "strathmill",
-          "investors",
-          "single level"
-        ]
-      },
-      {
-        "topic_id": 6,
-        "weight": 0.291837,
-        "label": "Parking, garden & section",
-        "top_terms": [
-          "street",
-          "parking",
-          "room",
-          "fenced",
-          "garden",
-          "fully",
-          "fully fenced",
-          "street parking",
-          "double",
-          "plus",
-          "facing",
-          "north facing"
+          "strathmill"
         ]
       },
       {
         "topic_id": 3,
-        "weight": 0.116611,
-        "label": "Luxury, architectural & prestige",
-        "top_terms": [
-          "premium",
-          "designer",
-          "appliances",
-          "quality",
-          "luxury",
-          "designer kitchen",
-          "finishes",
-          "year",
-          "comfort",
-          "heating",
-          "high",
-          "built"
-        ]
-      },
-      {
-        "topic_id": 4,
-        "weight": 0.097094,
+        "weight": 0.119412,
         "label": "Apartment / lock-up-and-leave",
         "top_terms": [
           "apartment",
@@ -380,12 +361,31 @@
           "lock leave",
           "car",
           "secure",
-          "park",
-          "balcony",
-          "complex",
-          "kensington",
           "pool",
+          "park",
+          "complex",
+          "balcony",
+          "kensington",
           "bedroom apartment"
+        ]
+      },
+      {
+        "topic_id": 4,
+        "weight": 0.076087,
+        "label": "Luxury, architectural & prestige",
+        "top_terms": [
+          "quality",
+          "premium",
+          "designer",
+          "finishes",
+          "appliances",
+          "year",
+          "luxury",
+          "designer kitchen",
+          "design",
+          "comfort",
+          "new",
+          "heating"
         ]
       }
     ]
@@ -510,7 +510,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-12-03T17:23:56.431165+00:00"
+    "updated_at": "2026-12-05T20:35:17.567526+00:00"
   },
   "body": "Think living in Takapuna is beyond your budget? This might just change your mind.\r\n\r\nHere's your opportunity to enjoy the Takapuna lifestyle in a beautifully presented, low-maintenance brick-and-tile home that has plenty more to offer than first meets the eye.\r\n\r\nStep inside and you'll discover polished timber floors, light-filled living and a stylish modern kitchen featuring stone benchtops, quality appliances and soft-close cabinetry.\r\n\r\nBut there's more.\r\n\r\nThe living area flows straight onto a generous, sunny private deck - ideal for entertaining friends, weekend BBQs or simply enjoying your own outdoor retreat.\r\n\r\nHere's what you'll love:\r\n\r\nTwo genuine double bedrooms\r\n\r\nModern kitchen with stone benchtops\r\n\r\nUpdated bathroom\r\n\r\nBeautiful polished timber floors\r\n\r\nDouble-glazed aluminium joinery\r\n\r\nLow-maintenance brick-and-tile construction\r\n\r\nSunny, private outdoor entertaining deck\r\n\r\nTwo off-street car parks\r\n\r\nAnd then there's the location.\r\n\r\nTakapuna Beach, cafés, restaurants, shopping and public transport are all within easy reach, while motorway access makes commuting particularly convenient.\r\n\r\nDon't judge this home by its street address - come inside and discover what you're missing.\r\n\r\nWith off-street parking available, viewing is easy.\r\n\r\nWhether you're a first-home buyer, busy professional or downsizer wanting to enjoy the Takapuna lifestyle, this home is well worth your attention.\r\n\r\nFor Sale by Negotiation\r\n\r\nPlease be aware that this information has been sourced from third parties. View our property information disclaimer here: raineandhorne.co.nz/property-disclaimer",
   "photos": [
@@ -896,14 +896,14 @@
         "low": 845361,
         "mid": 920000,
         "high": 1000000,
-        "updated_at": "2026-12-03T17:23:56.431165+00:00",
+        "updated_at": "2026-12-05T20:35:17.567526+00:00",
         "confidence": "high",
         "n": 73,
         "basis": {
           "confidence": "high",
           "source": "sold_comps",
           "n": 73,
-          "n_eff": 13.52,
+          "n_eff": 13.44,
           "radius_km": 3.0,
           "median_ratio": 0.92,
           "iqr_ratio": 0.1681,

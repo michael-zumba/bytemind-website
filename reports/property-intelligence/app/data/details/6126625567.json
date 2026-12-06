@@ -17,7 +17,7 @@
   "sale_method": "Asking price",
   "deadline_at": null,
   "listed_at": "2026-09-11T01:39:08.907000+00:00",
-  "days_on_market": 83,
+  "days_on_market": 84,
   "lat": -36.8514862,
   "lon": 174.8293457,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2328393395.jpg",
@@ -29,11 +29,11 @@
   "estimate_high": 1347392,
   "estimate_source": "homes_avm",
   "estimate_updated_at": "2026-11-25T11:00:00+00:00",
-  "comp_low": 1173488,
-  "comp_mid": 1336392,
-  "comp_high": 1471199,
+  "comp_low": 1196250,
+  "comp_mid": 1337222,
+  "comp_high": 1478431,
   "comp_confidence": "high",
-  "comp_n": 88,
+  "comp_n": 85,
   "value_low": 1192881,
   "value_mid": 1270136,
   "value_high": 1347392,
@@ -51,8 +51,8 @@
   "ask_gap": -145136,
   "ask_gap_pct": -0.1143,
   "deal_gap": 0.1143,
-  "view_count": 5636,
-  "watchers": 81,
+  "view_count": 5674,
+  "watchers": 82,
   "is_standard": 1,
   "standard_reason": null,
   "tenure": "freehold",
@@ -63,7 +63,7 @@
   "change_signal": "price cut + copy changed",
   "change_count": 5,
   "last_change_at": "2026-12-03T14:48:34.681747+00:00",
-  "days_since_last_change": 0.11,
+  "days_since_last_change": 2.24,
   "price_drop_count": 1,
   "description_change_count": 3,
   "prior_sale_count": 4,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 5,
-  "sale_pressure": 83.8,
+  "sale_pressure": 84.0,
   "sale_pressure_label": "high",
-  "model_low": 1271792,
-  "model_mid": 1382609,
-  "model_high": 1508184,
+  "model_low": 1251131,
+  "model_mid": 1360253,
+  "model_high": 1482393,
   "model_confidence": "high",
-  "text_signal_pct": -1.6063,
-  "description_index": -0.079203,
+  "text_signal_pct": -0.8718,
+  "description_index": -0.048976,
   "events_count": 5,
   "last_event": "title_change",
   "schools": [
@@ -278,11 +278,11 @@
   ],
   "model": {
     "listing_id": 6126625567,
-    "low": 1271792,
-    "mid": 1382609,
-    "high": 1508184,
+    "low": 1251131,
+    "mid": 1360253,
+    "high": 1482393,
     "confidence": "high",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0835, 0.0869], \"rel_width\": 0.171, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0836, 0.086], \"rel_width\": 0.17, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
   },
   "text": {
     "listing_id": 6126625567,
@@ -290,59 +290,78 @@
     "exclamations": 2,
     "urgency": 0.0,
     "luxury": 0.0,
-    "condition_renovation": 0.5025,
+    "condition_renovation": 0.5065,
     "views_waterfront": 0.0,
-    "family_school": 0.5178,
+    "family_school": 0.5182,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.5552,
-    "description_premium_pct": -1.6063,
-    "description_index": -0.079203,
+    "description_premium_pct": -0.8718,
+    "description_index": -0.048976,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 0, \"condition_renovation\": 2, \"views_waterfront\": 0, \"family_school\": 5, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-12-03T17:23:57.630057+00:00",
+    "updated_at": "2026-12-05T20:35:57.498376+00:00",
     "top_topics": [
       {
         "topic_id": 6,
-        "weight": 0.622219,
+        "weight": 0.512383,
         "label": "Parking, garden & section",
         "top_terms": [
+          "fenced",
           "street",
           "parking",
-          "room",
-          "fenced",
           "garden",
-          "fully",
           "fully fenced",
+          "room",
+          "fully",
           "street parking",
+          "brick",
           "double",
-          "plus",
-          "facing",
-          "north facing"
+          "sunny",
+          "deck"
+        ]
+      },
+      {
+        "topic_id": 11,
+        "weight": 0.221282,
+        "label": "Bedrooms, bathrooms & layout",
+        "top_terms": [
+          "wardrobe",
+          "walk wardrobe",
+          "ensuite",
+          "walk",
+          "master",
+          "upstairs",
+          "bathroom",
+          "family bathroom",
+          "floor",
+          "lounge",
+          "suite",
+          "master suite"
         ]
       },
       {
         "topic_id": 8,
-        "weight": 0.137612,
-        "label": "Bedrooms, bathrooms & layout",
+        "weight": 0.111801,
+        "label": "School zones & catchments",
         "top_terms": [
-          "separate",
-          "bathroom",
-          "ensuite",
-          "walk wardrobe",
-          "upstairs",
-          "wardrobe",
-          "extended",
-          "guests",
-          "master",
-          "floor",
-          "extended family",
-          "walk"
+          "college",
+          "macleans",
+          "school",
+          "intermediate",
+          "suburb intermediate",
+          "macleans college",
+          "primary",
+          "college suburb",
+          "zone",
+          "zoned",
+          "school zones",
+          "east"
         ]
       },
       {
-        "topic_id": 4,
-        "weight": 0.058405,
+        "topic_id": 3,
+        "weight": 0.044598,
         "label": "Apartment / lock-up-and-leave",
         "top_terms": [
           "apartment",
@@ -351,31 +370,12 @@
           "lock leave",
           "car",
           "secure",
-          "park",
-          "balcony",
-          "complex",
-          "kensington",
           "pool",
+          "park",
+          "complex",
+          "balcony",
+          "kensington",
           "bedroom apartment"
-        ]
-      },
-      {
-        "topic_id": 5,
-        "weight": 0.056011,
-        "label": "Westlake school zone",
-        "top_terms": [
-          "westlake",
-          "girls",
-          "school",
-          "girls high",
-          "westlake girls",
-          "high school",
-          "boys",
-          "high",
-          "westlake boys",
-          "intermediate",
-          "school suburb",
-          "suburb normal"
         ]
       }
     ]
@@ -490,14 +490,14 @@
     "first_description_change_at": null,
     "last_description_change_at": null,
     "days_to_first_change": 25.36,
-    "days_since_last_change": 16.08,
+    "days_since_last_change": 18.21,
     "avg_days_between_changes": null,
     "cumulative_change": -50000,
     "cumulative_change_pct": -0.042553,
     "largest_drop": -50000,
     "largest_drop_pct": -0.042553,
     "last_direction": "drop",
-    "updated_at": "2026-12-03T17:23:56.431165+00:00"
+    "updated_at": "2026-12-05T20:35:17.567526+00:00"
   },
   "body": "Tucked away from the road this lovely cedar townhouse is in an enviable location just a short level stroll from shops, restaurants, beach and the iconic Mission Bay Fountain. \r\n\r\nBuilt in the 1980s and meticulously maintained, this hidden two-level gem offers 90m² of thoughtfully designed space. Downstairs features open plan living, kitchen and dining flowing easily to a private courtyard - perfect for alfresco dining, children’s play or tranquil mornings with a coffee and a good book. Upstairs: family bathroom, separate toilet and three bedrooms - the third smaller one could also be configured as a study or home office. A separate laundry, all the mod cons, heat pump, single carport and off-street parking for two cars all add to this property's comfort and convenience.\r\n\r\nSet on a 189m² site in the afore-mentioned desirable location - and in zone for Selwyn College and Kohimarama School. The vibrant Mission Bay lifestyle is a flat walk and you could be in by Christmas. Give yourself the best present ever! Call me!\r\n\r\nPlease visit www.barfoot.co.nz/940710 and scroll down to download or view: Title; LIM (where available); Particulars and Conditions of Sale by Auction (where applicable); and other informative documents",
   "photos": [
@@ -773,7 +773,7 @@
       "floor_area": null,
       "property_type": null,
       "cv": 2400000,
-      "estimate_mid": 2020000
+      "estimate_mid": 2070000
     },
     {
       "property_id": "375b0846-8a49-4ca3-96c8-545581f6743a",
@@ -787,7 +787,7 @@
       "floor_area": null,
       "property_type": null,
       "cv": 2300000,
-      "estimate_mid": 1940000
+      "estimate_mid": 2000000
     },
     {
       "property_id": "b731715b-c9fa-433a-95e6-e53cf4e61c82",
@@ -801,7 +801,7 @@
       "floor_area": null,
       "property_type": null,
       "cv": 2125000,
-      "estimate_mid": 1830000
+      "estimate_mid": 1880000
     },
     {
       "property_id": "bf2e13b6-6717-46c9-93db-4e73a7c21796",
@@ -843,21 +843,21 @@
       "floor_area": null,
       "property_type": null,
       "cv": 1325000,
-      "estimate_mid": 1140000
+      "estimate_mid": 1230000
     },
     {
-      "property_id": "66cbe43a-99f1-406f-946c-9498a45d4e31",
-      "address": "40A Kupe Street, Orakei, Auckland",
+      "property_id": "342452bd-d87f-49d4-88bc-bb30a3f3cc9a",
+      "address": "4A Godden Crescent, Orakei, Auckland",
       "sale_price": 1300000,
-      "sale_date": "2026-09-07T00:00:00+00:00",
-      "distance_km": 1.04,
-      "bedrooms": null,
-      "bathrooms": null,
+      "sale_date": "2026-09-02T00:00:00+00:00",
+      "distance_km": 1.01,
+      "bedrooms": 3,
+      "bathrooms": 1,
       "land_area": null,
       "floor_area": null,
       "property_type": null,
-      "cv": 1400000,
-      "estimate_mid": 1300000
+      "cv": 1275000,
+      "estimate_mid": 1310000
     }
   ],
   "valuation": {
@@ -879,22 +879,22 @@
       },
       {
         "name": "Nearby sold comparables",
-        "range": "$1.17M – $1.47M",
-        "low": 1173488,
-        "mid": 1336392,
-        "high": 1471199,
-        "updated_at": "2026-12-03T17:23:56.431165+00:00",
+        "range": "$1.20M – $1.48M",
+        "low": 1196250,
+        "mid": 1337222,
+        "high": 1478431,
+        "updated_at": "2026-12-05T20:35:17.567526+00:00",
         "confidence": "high",
-        "n": 88,
+        "n": 85,
         "basis": {
           "confidence": "high",
           "source": "sold_comps",
-          "n": 88,
-          "n_eff": 14.93,
+          "n": 85,
+          "n_eff": 14.29,
           "radius_km": 3.0,
-          "median_ratio": 0.9216,
-          "iqr_ratio": 0.2228,
-          "same_suburb": 23,
+          "median_ratio": 0.9222,
+          "iqr_ratio": 0.211,
+          "same_suburb": 21,
           "model_version": "comp-cv-v1"
         }
       },

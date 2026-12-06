@@ -17,7 +17,7 @@
   "sale_method": "Asking price",
   "deadline_at": null,
   "listed_at": "2026-07-14T23:50:16.970000+00:00",
-  "days_on_market": 141,
+  "days_on_market": 143,
   "lat": -36.6333926,
   "lon": 174.7362057,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2317852688.jpg",
@@ -51,8 +51,8 @@
   "ask_gap": 13786,
   "ask_gap_pct": 0.0156,
   "deal_gap": -0.0156,
-  "view_count": 7539,
-  "watchers": 66,
+  "view_count": 7552,
+  "watchers": 64,
   "is_standard": 1,
   "standard_reason": null,
   "tenure": "freehold",
@@ -63,7 +63,7 @@
   "change_signal": "copy changed",
   "change_count": 8,
   "last_change_at": "2026-11-18T17:25:43.201575+00:00",
-  "days_since_last_change": 15.0,
+  "days_since_last_change": 17.13,
   "price_drop_count": 0,
   "description_change_count": 1,
   "prior_sale_count": 2,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 5,
-  "sale_pressure": 78.5,
+  "sale_pressure": 78.8,
   "sale_pressure_label": "high",
-  "model_low": 845379,
-  "model_mid": 919041,
-  "model_high": 1002513,
+  "model_low": 840573,
+  "model_mid": 913888,
+  "model_high": 995947,
   "model_confidence": "high",
-  "text_signal_pct": -5.3723,
-  "description_index": -0.270079,
+  "text_signal_pct": -15.6143,
+  "description_index": -0.949546,
   "events_count": 8,
   "last_event": "new_listing",
   "schools": [
@@ -258,71 +258,90 @@
   ],
   "model": {
     "listing_id": 6034529876,
-    "low": 845379,
-    "mid": 919041,
-    "high": 1002513,
+    "low": 840573,
+    "mid": 913888,
+    "high": 995947,
     "confidence": "high",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0835, 0.0869], \"rel_width\": 0.171, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0836, 0.086], \"rel_width\": 0.17, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
   },
   "text": {
     "listing_id": 6034529876,
     "word_count": 202,
     "exclamations": 1,
-    "urgency": 0.3218,
+    "urgency": 0.3209,
     "luxury": 0.0,
     "condition_renovation": 0.0,
-    "views_waterfront": 0.1334,
-    "family_school": 0.3465,
+    "views_waterfront": 0.1317,
+    "family_school": 0.3468,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.3891,
-    "description_premium_pct": -5.3723,
-    "description_index": -0.270079,
+    "description_premium_pct": -15.6143,
+    "description_index": -0.949546,
     "lexicon_hits_json": "{\"urgency\": 1, \"luxury\": 0, \"condition_renovation\": 0, \"views_waterfront\": 1, \"family_school\": 4, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-12-03T17:23:57.630057+00:00",
+    "updated_at": "2026-12-05T20:35:57.498376+00:00",
     "top_topics": [
       {
+        "topic_id": 4,
+        "weight": 0.288444,
+        "label": "Luxury, architectural & prestige",
+        "top_terms": [
+          "quality",
+          "premium",
+          "designer",
+          "finishes",
+          "appliances",
+          "year",
+          "luxury",
+          "designer kitchen",
+          "design",
+          "comfort",
+          "new",
+          "heating"
+        ]
+      },
+      {
         "topic_id": 2,
-        "weight": 0.388935,
+        "weight": 0.281945,
         "label": "Brick / tile / low-maintenance units",
         "top_terms": [
           "low maintenance",
           "maintenance",
           "low",
+          "brand new",
+          "brand",
+          "new",
+          "single",
           "easy care",
           "care",
-          "single",
-          "home buyers",
-          "buyers",
+          "quality",
           "stylish",
-          "strathmill",
-          "investors",
-          "single level"
+          "strathmill"
+        ]
+      },
+      {
+        "topic_id": 11,
+        "weight": 0.208159,
+        "label": "Bedrooms, bathrooms & layout",
+        "top_terms": [
+          "wardrobe",
+          "walk wardrobe",
+          "ensuite",
+          "walk",
+          "master",
+          "upstairs",
+          "bathroom",
+          "family bathroom",
+          "floor",
+          "lounge",
+          "suite",
+          "master suite"
         ]
       },
       {
         "topic_id": 3,
-        "weight": 0.374219,
-        "label": "Luxury, architectural & prestige",
-        "top_terms": [
-          "premium",
-          "designer",
-          "appliances",
-          "quality",
-          "luxury",
-          "designer kitchen",
-          "finishes",
-          "year",
-          "comfort",
-          "heating",
-          "high",
-          "built"
-        ]
-      },
-      {
-        "topic_id": 4,
-        "weight": 0.109313,
+        "weight": 0.14194,
         "label": "Apartment / lock-up-and-leave",
         "top_terms": [
           "apartment",
@@ -331,31 +350,12 @@
           "lock leave",
           "car",
           "secure",
-          "park",
-          "balcony",
-          "complex",
-          "kensington",
           "pool",
+          "park",
+          "complex",
+          "balcony",
+          "kensington",
           "bedroom apartment"
-        ]
-      },
-      {
-        "topic_id": 8,
-        "weight": 0.070197,
-        "label": "Bedrooms, bathrooms & layout",
-        "top_terms": [
-          "separate",
-          "bathroom",
-          "ensuite",
-          "walk wardrobe",
-          "upstairs",
-          "wardrobe",
-          "extended",
-          "guests",
-          "master",
-          "floor",
-          "extended family",
-          "walk"
         ]
       }
     ]
@@ -470,7 +470,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-12-03T17:23:56.431165+00:00"
+    "updated_at": "2026-12-05T20:35:17.567526+00:00"
   },
   "body": "Vendors have made their instructions clear - this home will be SOLD!\r\n\r\nBuilt by GJ Gardner and beautifully presented throughout, this modern 3 beds home offers the perfect balance of style, comfort and low-maintenance living. Thoughtfully designed with a practical layout, it delivers easy everyday living and effortless entertaining.\r\n\r\nAt the heart of the home is a sleek contemporary kitchen featuring stone benchtop, quality appliances, gas cooking and ample storage. The open-plan living and dining area is light-filled and inviting, flowing seamlessly to an outdoor entertaining space and private landscaped courtyard.\r\n\r\nThe master bedroom is well-appointed with a walk-in wardrobe and ensuite, while the remaining 2 double bedrooms are serviced by a stylish family bathroom. Whether you're downsizing, purchasing your first home or seeking a lock-and-leave lifestyle, this home offers comfort without compromise.\r\n\r\nKey features include:\r\n* Built by GJ Gardner with the balance of 10-Year Master Build Guarantee\r\n* Easy-care, lock-and-leave lifestyle\r\n* Open-plan living with excellent indoor-outdoor flow\r\n* Modern kitchen with stone benchtops and quality appliances\r\n* Two stylish bathrooms + guest toilet + internal-access garage\r\n* Private, fully fenced and landscaped courtyard\r\n* Two heat pumps and three underfloor heating systems for year-round comfort\r\n* Freehold title - No Body Corporate fees\r\n\r\nEnjoy the convenience of being just minutes from Stanmore Bay Beach, local parks, schools, cafés, shopping and everyday amenities, while still having the relaxed coastal atmosphere that makes this part of the Hibiscus Coast so desirable. \r\n\r\nConjunctional sales with all agencies are warmly welcomed.\r\n\r\nContact Tim and Amy 021 055 2650 today to arrange your private viewing or visit our open home to experience it for yourself.",
   "photos": [
@@ -693,6 +693,20 @@
       "estimate_mid": 820000
     },
     {
+      "property_id": "d6bb3bf5-a261-4c43-bfe6-e513ff938957",
+      "address": "15B Rishworth Avenue, Stanmore Bay, Whangaparaoa",
+      "sale_price": 800000,
+      "sale_date": "2026-09-02T00:00:00+00:00",
+      "distance_km": 0.79,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "land_area": null,
+      "floor_area": null,
+      "property_type": null,
+      "cv": 760000,
+      "estimate_mid": 800000
+    },
+    {
       "property_id": "9f569592-6e85-4d72-927d-1e3c8faf0f28",
       "address": "9A Rishworth Avenue, Stanmore Bay, Whangaparāoa",
       "sale_price": 830000,
@@ -817,20 +831,6 @@
       "property_type": null,
       "cv": 1300000,
       "estimate_mid": 1450000
-    },
-    {
-      "property_id": "e48f8b51-c93d-4e19-80ca-59d42ef6c0a2",
-      "address": "42 Polkinghorne Drive, Manly, Whangaparaoa",
-      "sale_price": 860500,
-      "sale_date": "2026-10-15T00:00:00+00:00",
-      "distance_km": 1.33,
-      "bedrooms": 3,
-      "bathrooms": 1,
-      "land_area": null,
-      "floor_area": null,
-      "property_type": null,
-      "cv": 900000,
-      "estimate_mid": 865000
     }
   ],
   "valuation": {
@@ -856,14 +856,14 @@
         "low": 907586,
         "mid": 963500,
         "high": 1032840,
-        "updated_at": "2026-12-03T17:23:56.431165+00:00",
+        "updated_at": "2026-12-05T20:35:17.567526+00:00",
         "confidence": "medium",
         "n": 47,
         "basis": {
           "confidence": "medium",
           "source": "sold_comps",
           "n": 47,
-          "n_eff": 7.07,
+          "n_eff": 7.03,
           "radius_km": 3.0,
           "median_ratio": 1.025,
           "iqr_ratio": 0.13,

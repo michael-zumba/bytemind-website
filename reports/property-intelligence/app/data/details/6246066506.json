@@ -17,7 +17,7 @@
   "sale_method": "Price by negotiation",
   "deadline_at": null,
   "listed_at": "2026-11-23T23:08:59.183000+00:00",
-  "days_on_market": 10,
+  "days_on_market": 12,
   "lat": -36.683979,
   "lon": 174.7373657,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2343931788.jpg",
@@ -51,8 +51,8 @@
   "ask_gap": null,
   "ask_gap_pct": null,
   "deal_gap": null,
-  "view_count": 973,
-  "watchers": 27,
+  "view_count": 1027,
+  "watchers": 29,
   "is_standard": 1,
   "standard_reason": null,
   "tenure": "unknown",
@@ -63,7 +63,7 @@
   "change_signal": null,
   "change_count": 1,
   "last_change_at": "2026-11-25T00:41:53.000163+00:00",
-  "days_since_last_change": 10.83,
+  "days_since_last_change": 12.1,
   "price_drop_count": 0,
   "description_change_count": 0,
   "prior_sale_count": 0,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 3,
-  "sale_pressure": 31.7,
+  "sale_pressure": 32.0,
   "sale_pressure_label": "low",
-  "model_low": 1376454,
-  "model_mid": 1887249,
-  "model_high": 2587866,
+  "model_low": 1353483,
+  "model_mid": 1855923,
+  "model_high": 2510585,
   "model_confidence": "low",
-  "text_signal_pct": -13.0163,
-  "description_index": -0.779949,
+  "text_signal_pct": -14.1557,
+  "description_index": -0.827222,
   "events_count": 1,
   "last_event": "new_listing",
   "schools": [
@@ -288,11 +288,11 @@
   ],
   "model": {
     "listing_id": 6246066506,
-    "low": 1376454,
-    "mid": 1887249,
-    "high": 2587866,
+    "low": 1353483,
+    "mid": 1855923,
+    "high": 2510585,
     "confidence": "low",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3156, 0.3157], \"rel_width\": 0.6419, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3157, 0.3021], \"rel_width\": 0.6235, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
   },
   "text": {
     "listing_id": 6246066506,
@@ -301,20 +301,20 @@
     "urgency": 0.0,
     "luxury": 0.0,
     "condition_renovation": 0.0,
-    "views_waterfront": 0.0981,
-    "family_school": 0.4524,
+    "views_waterfront": 0.0994,
+    "family_school": 0.452,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.3672,
-    "description_premium_pct": -13.0163,
-    "description_index": -0.779949,
+    "description_premium_pct": -14.1557,
+    "description_index": -0.827222,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 0, \"condition_renovation\": 0, \"views_waterfront\": 1, \"family_school\": 7, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-12-05T20:35:57.498376+00:00",
+    "updated_at": "2026-12-07T03:11:38.150704+00:00",
     "top_topics": [
       {
-        "topic_id": 11,
-        "weight": 0.588693,
+        "topic_id": 8,
+        "weight": 0.563313,
         "label": "Bedrooms, bathrooms & layout",
         "top_terms": [
           "wardrobe",
@@ -324,17 +324,17 @@
           "master",
           "upstairs",
           "bathroom",
-          "family bathroom",
-          "floor",
-          "lounge",
           "suite",
-          "master suite"
+          "family bathroom",
+          "lounge",
+          "master suite",
+          "floor"
         ]
       },
       {
-        "topic_id": 7,
-        "weight": 0.22647,
-        "label": "Investment & rental income",
+        "topic_id": 11,
+        "weight": 0.256004,
+        "label": "Family living & entertaining II",
         "top_terms": [
           "extended",
           "extended family",
@@ -344,34 +344,15 @@
           "guests",
           "multiple",
           "family living",
-          "separate",
-          "income",
           "teenagers",
-          "families"
+          "separate",
+          "families",
+          "sea views"
         ]
       },
       {
-        "topic_id": 9,
-        "weight": 0.064,
-        "label": "New build / brand-new quality",
-        "top_terms": [
-          "section",
-          "dream",
-          "build",
-          "dream home",
-          "whangaparaoa",
-          "land",
-          "auckland",
-          "marina",
-          "sections",
-          "regional",
-          "minutes",
-          "building"
-        ]
-      },
-      {
-        "topic_id": 3,
-        "weight": 0.054331,
+        "topic_id": 4,
+        "weight": 0.049674,
         "label": "Apartment / lock-up-and-leave",
         "top_terms": [
           "apartment",
@@ -380,12 +361,31 @@
           "lock leave",
           "car",
           "secure",
-          "pool",
           "park",
-          "complex",
-          "balcony",
           "kensington",
+          "balcony",
+          "complex",
+          "pool",
           "bedroom apartment"
+        ]
+      },
+      {
+        "topic_id": 9,
+        "weight": 0.044004,
+        "label": "Sea views & coastal outlook",
+        "top_terms": [
+          "section",
+          "dream",
+          "build",
+          "dream home",
+          "views",
+          "whangaparaoa",
+          "land",
+          "sea",
+          "sections",
+          "penlink",
+          "auckland",
+          "sea views"
         ]
       }
     ]
@@ -434,7 +434,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-12-05T20:35:17.567526+00:00"
+    "updated_at": "2026-12-07T03:11:36.873267+00:00"
   },
   "body": "Experience contemporary coastal living in this newly built six-bedroom home, located in Long Bay. Designed to\r\ncombine modern style with practical functionality, this home provides a spacious layout well suited to multi-generational families and everyday living.\r\n\r\nStepping inside from the sheltered entry, you are welcomed into a foyer featuring a double-height void and staircase. There is a separate formal lounge, while the central hallway leads into an open-plan dining and living area. The kitchen is supported by a separate scullery for convenient storage and preparation. Two outdoor decks—including a central courtyard deck—extend directly from the main living and dining spaces, offering practical indoor-outdoor flow.\r\n\r\nDesigned for flexibility, the ground floor includes a master bedroom with its own walk-in wardrobe and ensuite, making it suitable for guests or extended family members. A separate guest toilet, a dedicated laundry room, and a double internal-access garage complete the lower level. Upstairs, the layout comprises three additional master bedrooms—each with a walk-in wardrobe and private ensuite, alongside two further bedrooms served by a main family bathroom. A spacious upstairs family room with access to a balcony provides an additional living area.\r\n\r\nPositioned in Long Bay, the property offers convenient access to local amenities, including Long Bay Beach, regional\r\npark walking tracks, and nearby village cafes. For commuters, motorway links and the Albany Park & Ride station are within driving distance for bus services to the city centre.\r\n\r\nWith six bedrooms, five-and-a-half bathrooms, multiple living zones, and a well-considered separation of spaces, this home offers a functional and modern lifestyle in Long Bay. Don’t miss out, CALL TODAY!",
   "photos": [
@@ -653,14 +653,14 @@
         "low": 1360000,
         "mid": 2086310,
         "high": 2220000,
-        "updated_at": "2026-12-05T20:35:17.567526+00:00",
+        "updated_at": "2026-12-07T03:11:36.873267+00:00",
         "confidence": "low",
         "n": 22,
         "basis": {
           "confidence": "low",
           "source": "sold_comps_absolute",
           "n": 22,
-          "n_eff": 9.52,
+          "n_eff": 9.46,
           "radius_km": 3.0,
           "iqr_ratio": 0.4122,
           "same_suburb": 14,

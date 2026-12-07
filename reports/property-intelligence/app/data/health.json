@@ -1,112 +1,112 @@
 {
   "status": "ok",
   "counts": {
-    "listings": 2189,
-    "all_listings": 2834,
-    "delisted_listings": 645,
-    "standard_listings": 2134,
-    "non_standard_listings": 55,
-    "sales": 775,
+    "listings": 2190,
+    "all_listings": 2836,
+    "delisted_listings": 646,
+    "standard_listings": 2125,
+    "non_standard_listings": 65,
+    "sales": 789,
     "suburbs": 30
   },
   "meta": {
-    "built_at": "2026-12-05T20:35:17.567526+00:00",
+    "built_at": "2026-12-07T03:11:36.873267+00:00",
     "model_version": "comp-cv-v1+hedonic-avm-v1",
-    "listings": 2834,
-    "sales": 775,
+    "listings": 2836,
+    "sales": 789,
     "valuation": {
-      "listings": 2189,
-      "with_homes_avm": 747,
-      "with_comp_model": 1430,
-      "with_active_guide": 12,
+      "listings": 2190,
+      "with_homes_avm": 918,
+      "with_comp_model": 1261,
+      "with_active_guide": 11,
       "with_sold_median": 0,
       "unavailable": 0,
       "model_version": "comp-cv-v1",
-      "computed_at": "2026-12-05T20:35:17.567526+00:00"
+      "computed_at": "2026-12-07T03:11:36.873267+00:00"
     },
     "hedonic": {
       "model_version": "hedonic-avm-v1",
-      "n_train": 1045,
-      "n_listings": 2757,
+      "n_train": 1211,
+      "n_listings": 2749,
       "selected": "structural",
       "metrics": {
-        "n_train": 1045,
-        "n_listings": 2757,
+        "n_train": 1211,
+        "n_listings": 2749,
         "structural": {
-          "r2": 0.968,
-          "mae": 143462.1,
-          "mape": 0.062,
-          "median_ape": 0.0372
+          "r2": 0.9689,
+          "mae": 148126.1,
+          "mape": 0.0619,
+          "median_ape": 0.0381
         },
         "baseline_active_guide": {
-          "r2": 0.407,
-          "mae": 697127.1,
-          "mape": 0.3286,
-          "median_ape": 0.2205
+          "r2": 0.3806,
+          "mae": 752944.7,
+          "mape": 0.3402,
+          "median_ape": 0.2348
         },
-        "interval_low": -0.0836,
-        "interval_high": 0.086,
-        "interval_coverage_80": 0.799,
+        "interval_low": -0.086,
+        "interval_high": 0.0851,
+        "interval_coverage_80": 0.8002,
         "model_version": "hedonic-avm-v1",
-        "trained_at": "2026-12-05T20:35:17.567526+00:00",
+        "trained_at": "2026-12-07T03:11:36.873267+00:00",
         "features": 18,
         "no_cv_model": {
           "metrics": {
-            "r2": 0.7762,
-            "mae": 454744.9,
-            "mape": 0.2095,
-            "median_ape": 0.1557
+            "r2": 0.785,
+            "mae": 476971.7,
+            "mape": 0.2087,
+            "median_ape": 0.1555
           },
           "baseline_active_guide": {
-            "r2": 0.407,
-            "mae": 697127.1,
-            "mape": 0.3286,
-            "median_ape": 0.2205
+            "r2": 0.3806,
+            "mae": 752944.7,
+            "mape": 0.3402,
+            "median_ape": 0.2348
           },
           "interval": [
-            -0.3156,
-            0.3157
+            -0.3157,
+            0.3021
           ]
         },
         "with_text": {
-          "r2": 0.9677,
-          "mae": 148467.4,
-          "mape": 0.0649,
-          "median_ape": 0.0426
+          "r2": 0.969,
+          "mae": 153294.6,
+          "mape": 0.064,
+          "median_ape": 0.0408
         },
         "text_delta": {
-          "r2": -0.0003,
-          "mae": 5005.3,
-          "mape": 0.0029
+          "r2": 0.0001,
+          "mae": 5168.5,
+          "mape": 0.0021
         },
         "selected": "structural",
         "sale_model": {
-          "n": 775,
+          "n": 789,
           "metrics": {
-            "r2": 0.857,
-            "mae": 179985.0,
-            "mape": 0.1171,
+            "r2": 0.8577,
+            "mae": 177837.3,
+            "mape": 0.1158,
             "median_ape": 0.0826
           },
-          "q10": -0.173142850959643,
-          "q90": 0.15848480434606146,
+          "q10": -0.18298565003535391,
+          "q90": 0.1570962240384933,
           "model_version": "sale-cv-v1"
         }
       },
-      "predictions": 2757
+      "predictions": 2749
     },
     "text_analysis": {
       "model_version": "text-nmf-v1",
-      "generated_at": "2026-12-05T20:35:57.498376+00:00",
-      "runtime_seconds": 7.47,
-      "n_listings": 2383,
+      "generated_at": "2026-12-07T03:11:38.150704+00:00",
+      "runtime_seconds": 6.12,
+      "n_listings": 2684,
       "n_topics": 12,
       "cleaning": {
-        "documents": 2383,
-        "raw_words": 644624,
-        "cleaned_words": 601778,
-        "word_retention": 0.9335,
-        "repeated_lines_dropped": 146,
+        "documents": 2684,
+        "raw_words": 728859,
+        "cleaned_words": 679919,
+        "word_retention": 0.9329,
+        "repeated_lines_dropped": 168,
         "fallback_documents": 12,
         "empty_documents": 0,
         "suburb_names_redacted": 33
@@ -117,35 +117,35 @@
           "label": "Family living & entertaining",
           "top_terms": [
             "morning",
-            "relaxed",
             "friends",
+            "relaxed",
             "coffee",
             "life",
             "morning coffee",
+            "sense",
             "inviting",
             "setting",
-            "sense",
-            "welcoming",
             "step",
-            "summer"
+            "peaceful",
+            "welcoming"
           ],
-          "mean_weight": 0.0677,
-          "share_docs_weight_gt_10pct": 0.2602,
+          "mean_weight": 0.067,
+          "share_docs_weight_gt_10pct": 0.2608,
           "examples": [
             {
               "listing_id": 6181960549,
               "suburb": "Torbay",
-              "weight": 0.649
+              "weight": 0.664
             },
             {
               "listing_id": 6167551070,
               "suburb": "Torbay",
-              "weight": 0.58
+              "weight": 0.535
             },
             {
               "listing_id": 6227935678,
               "suburb": "Stanmore Bay",
-              "weight": 0.554
+              "weight": 0.534
             }
           ]
         },
@@ -156,23 +156,23 @@
             "potential",
             "future",
             "site",
+            "property",
             "subject",
             "development",
             "land",
-            "property",
             "council",
             "existing",
-            "approval",
-            "subject council",
-            "value"
+            "value",
+            "possibilities",
+            "subject council"
           ],
-          "mean_weight": 0.0736,
-          "share_docs_weight_gt_10pct": 0.2081,
+          "mean_weight": 0.0732,
+          "share_docs_weight_gt_10pct": 0.209,
           "examples": [
             {
               "listing_id": 6204768175,
               "suburb": "Mission Bay",
-              "weight": 0.971
+              "weight": 0.964
             },
             {
               "listing_id": 6079332508,
@@ -180,9 +180,9 @@
               "weight": 0.951
             },
             {
-              "listing_id": 6143413538,
-              "suburb": "Torbay",
-              "weight": 0.826
+              "listing_id": 6227778437,
+              "suburb": "Ōrākei",
+              "weight": 0.855
             }
           ]
         },
@@ -193,38 +193,75 @@
             "low maintenance",
             "maintenance",
             "low",
-            "brand new",
-            "brand",
-            "new",
             "single",
             "easy care",
+            "brand new",
+            "brand",
             "care",
+            "new",
             "quality",
-            "stylish",
+            "convenience",
             "strathmill"
           ],
-          "mean_weight": 0.1006,
-          "share_docs_weight_gt_10pct": 0.3298,
+          "mean_weight": 0.099,
+          "share_docs_weight_gt_10pct": 0.323,
           "examples": [
             {
               "listing_id": 6068258972,
               "suburb": "Orewa",
-              "weight": 0.927
-            },
-            {
-              "listing_id": 6090050142,
-              "suburb": "Orewa",
-              "weight": 0.919
+              "weight": 0.929
             },
             {
               "listing_id": 6104910069,
               "suburb": "Orewa",
-              "weight": 0.908
+              "weight": 0.916
+            },
+            {
+              "listing_id": 6113672066,
+              "suburb": "Orewa",
+              "weight": 0.905
             }
           ]
         },
         {
           "topic_id": 3,
+          "label": "New build / brand-new quality",
+          "top_terms": [
+            "quality",
+            "premium",
+            "finishes",
+            "appliances",
+            "designer",
+            "year",
+            "new",
+            "brand",
+            "brand new",
+            "designer kitchen",
+            "comfort",
+            "luxury"
+          ],
+          "mean_weight": 0.1054,
+          "share_docs_weight_gt_10pct": 0.3648,
+          "examples": [
+            {
+              "listing_id": 6157591930,
+              "suburb": "Torbay",
+              "weight": 0.754
+            },
+            {
+              "listing_id": 6103205595,
+              "suburb": "Torbay",
+              "weight": 0.751
+            },
+            {
+              "listing_id": 6103042410,
+              "suburb": "Orewa",
+              "weight": 0.733
+            }
+          ]
+        },
+        {
+          "topic_id": 4,
           "label": "Apartment / lock-up-and-leave",
           "top_terms": [
             "apartment",
@@ -233,67 +270,30 @@
             "lock leave",
             "car",
             "secure",
-            "pool",
             "park",
-            "complex",
-            "balcony",
             "kensington",
+            "balcony",
+            "complex",
+            "pool",
             "bedroom apartment"
           ],
-          "mean_weight": 0.0758,
-          "share_docs_weight_gt_10pct": 0.2044,
+          "mean_weight": 0.0748,
+          "share_docs_weight_gt_10pct": 0.2034,
           "examples": [
-            {
-              "listing_id": 6159200460,
-              "suburb": "Takapuna",
-              "weight": 0.961
-            },
             {
               "listing_id": 5935899776,
               "suburb": "Orewa",
-              "weight": 0.958
+              "weight": 0.955
             },
             {
               "listing_id": 6209627428,
               "suburb": "Orewa",
-              "weight": 0.928
-            }
-          ]
-        },
-        {
-          "topic_id": 4,
-          "label": "Luxury, architectural & prestige",
-          "top_terms": [
-            "quality",
-            "premium",
-            "designer",
-            "finishes",
-            "appliances",
-            "year",
-            "luxury",
-            "designer kitchen",
-            "design",
-            "comfort",
-            "new",
-            "heating"
-          ],
-          "mean_weight": 0.1037,
-          "share_docs_weight_gt_10pct": 0.3517,
-          "examples": [
-            {
-              "listing_id": 6090119785,
-              "suburb": "Torbay",
-              "weight": 0.719
+              "weight": 0.932
             },
             {
-              "listing_id": 6247743678,
-              "suburb": "Torbay",
-              "weight": 0.715
-            },
-            {
-              "listing_id": 6157591930,
-              "suburb": "Torbay",
-              "weight": 0.713
+              "listing_id": 5946082516,
+              "suburb": "Long Bay",
+              "weight": 0.929
             }
           ]
         },
@@ -302,35 +302,35 @@
           "label": "Westlake school zone",
           "top_terms": [
             "westlake",
+            "school",
             "girls",
             "girls high",
-            "school",
             "high school",
             "westlake girls",
             "boys",
-            "westlake boys",
             "high",
-            "school suburb",
+            "westlake boys",
             "intermediate",
+            "school suburb",
             "north"
           ],
-          "mean_weight": 0.0544,
-          "share_docs_weight_gt_10pct": 0.1309,
+          "mean_weight": 0.0638,
+          "share_docs_weight_gt_10pct": 0.1792,
           "examples": [
             {
               "listing_id": 6126437928,
               "suburb": "Takapuna",
-              "weight": 0.761
+              "weight": 0.769
             },
             {
               "listing_id": 6153292217,
               "suburb": "Takapuna",
-              "weight": 0.733
+              "weight": 0.748
             },
             {
               "listing_id": 6170790427,
               "suburb": "Milford",
-              "weight": 0.733
+              "weight": 0.735
             }
           ]
         },
@@ -341,186 +341,75 @@
             "fenced",
             "street",
             "parking",
+            "fully",
             "garden",
             "fully fenced",
-            "room",
-            "fully",
-            "street parking",
             "brick",
-            "double",
+            "room",
+            "street parking",
             "sunny",
-            "deck"
+            "double",
+            "north facing"
           ],
-          "mean_weight": 0.11,
-          "share_docs_weight_gt_10pct": 0.3802,
+          "mean_weight": 0.1114,
+          "share_docs_weight_gt_10pct": 0.3849,
           "examples": [
+            {
+              "listing_id": 6110651545,
+              "suburb": "Orewa",
+              "weight": 0.816
+            },
             {
               "listing_id": 6239643518,
               "suburb": "Stanmore Bay",
-              "weight": 0.807
+              "weight": 0.804
             },
             {
               "listing_id": 6203336827,
               "suburb": "Browns Bay",
-              "weight": 0.784
-            },
-            {
-              "listing_id": 6249497445,
-              "suburb": "Stanmore Bay",
-              "weight": 0.71
+              "weight": 0.745
             }
           ]
         },
         {
           "topic_id": 7,
-          "label": "Investment & rental income",
+          "label": "School zones & catchments",
           "top_terms": [
-            "extended",
-            "extended family",
-            "flexibility",
-            "living areas",
-            "areas",
-            "guests",
-            "multiple",
-            "family living",
-            "separate",
-            "income",
-            "teenagers",
-            "families"
+            "macleans",
+            "macleans college",
+            "college",
+            "intermediate",
+            "school",
+            "suburb intermediate",
+            "primary",
+            "marina",
+            "pigeon",
+            "pigeon mountain",
+            "mountain",
+            "suburb marina"
           ],
-          "mean_weight": 0.0666,
-          "share_docs_weight_gt_10pct": 0.2392,
+          "mean_weight": 0.0686,
+          "share_docs_weight_gt_10pct": 0.2027,
           "examples": [
             {
-              "listing_id": 6157887851,
-              "suburb": "Millwater",
-              "weight": 0.77
+              "listing_id": 6010686984,
+              "suburb": "Half Moon Bay",
+              "weight": 0.975
             },
             {
-              "listing_id": 6088304677,
-              "suburb": "St Heliers",
-              "weight": 0.663
+              "listing_id": 6203174743,
+              "suburb": "Bucklands Beach",
+              "weight": 0.952
             },
             {
-              "listing_id": 6199403317,
-              "suburb": "Orewa",
-              "weight": 0.643
+              "listing_id": 5980927992,
+              "suburb": "Half Moon Bay",
+              "weight": 0.869
             }
           ]
         },
         {
           "topic_id": 8,
-          "label": "School zones & catchments",
-          "top_terms": [
-            "college",
-            "macleans",
-            "school",
-            "intermediate",
-            "suburb intermediate",
-            "macleans college",
-            "primary",
-            "college suburb",
-            "zone",
-            "zoned",
-            "school zones",
-            "east"
-          ],
-          "mean_weight": 0.0845,
-          "share_docs_weight_gt_10pct": 0.2736,
-          "examples": [
-            {
-              "listing_id": 6203174743,
-              "suburb": "Bucklands Beach",
-              "weight": 0.961
-            },
-            {
-              "listing_id": 6191249721,
-              "suburb": "Browns Bay",
-              "weight": 0.885
-            },
-            {
-              "listing_id": 6191247387,
-              "suburb": "Browns Bay",
-              "weight": 0.885
-            }
-          ]
-        },
-        {
-          "topic_id": 9,
-          "label": "New build / brand-new quality",
-          "top_terms": [
-            "section",
-            "dream",
-            "build",
-            "dream home",
-            "whangaparaoa",
-            "land",
-            "auckland",
-            "marina",
-            "sections",
-            "regional",
-            "minutes",
-            "building"
-          ],
-          "mean_weight": 0.0916,
-          "share_docs_weight_gt_10pct": 0.2598,
-          "examples": [
-            {
-              "listing_id": 4473076514,
-              "suburb": "Stanmore Bay",
-              "weight": 0.995
-            },
-            {
-              "listing_id": 5976296485,
-              "suburb": "Gulf Harbour",
-              "weight": 0.977
-            },
-            {
-              "listing_id": 6186402136,
-              "suburb": "Gulf Harbour",
-              "weight": 0.919
-            }
-          ]
-        },
-        {
-          "topic_id": 10,
-          "label": "Sea views & coastal outlook",
-          "top_terms": [
-            "views",
-            "sea",
-            "residence",
-            "gulf",
-            "sea views",
-            "expansive",
-            "waterfront",
-            "hauraki",
-            "hauraki gulf",
-            "elevated",
-            "position",
-            "spectacular"
-          ],
-          "mean_weight": 0.0777,
-          "share_docs_weight_gt_10pct": 0.2803,
-          "examples": [
-            {
-              "listing_id": 5861627037,
-              "suburb": "St Heliers",
-              "weight": 0.816
-            },
-            {
-              "listing_id": 6236242107,
-              "suburb": "Torbay",
-              "weight": 0.761
-            },
-            {
-              "listing_id": 5982488308,
-              "suburb": "Castor Bay",
-              "weight": 0.75
-            }
-          ]
-        },
-        {
-          "topic_id": 11,
           "label": "Bedrooms, bathrooms & layout",
           "top_terms": [
             "wardrobe",
@@ -530,72 +419,183 @@
             "master",
             "upstairs",
             "bathroom",
-            "family bathroom",
-            "floor",
-            "lounge",
             "suite",
-            "master suite"
+            "family bathroom",
+            "lounge",
+            "master suite",
+            "floor"
           ],
-          "mean_weight": 0.0938,
-          "share_docs_weight_gt_10pct": 0.3479,
+          "mean_weight": 0.0892,
+          "share_docs_weight_gt_10pct": 0.3361,
           "examples": [
-            {
-              "listing_id": 6226307785,
-              "suburb": "Millwater",
-              "weight": 0.706
-            },
             {
               "listing_id": 5726343329,
               "suburb": "Mission Bay",
-              "weight": 0.699
+              "weight": 0.687
             },
             {
-              "listing_id": 6212799694,
+              "listing_id": 6226307785,
+              "suburb": "Millwater",
+              "weight": 0.639
+            },
+            {
+              "listing_id": 6202692186,
+              "suburb": "Long Bay",
+              "weight": 0.628
+            }
+          ]
+        },
+        {
+          "topic_id": 9,
+          "label": "Sea views & coastal outlook",
+          "top_terms": [
+            "section",
+            "dream",
+            "build",
+            "dream home",
+            "views",
+            "whangaparaoa",
+            "land",
+            "sea",
+            "sections",
+            "penlink",
+            "auckland",
+            "sea views"
+          ],
+          "mean_weight": 0.0932,
+          "share_docs_weight_gt_10pct": 0.2675,
+          "examples": [
+            {
+              "listing_id": 4473076514,
+              "suburb": "Stanmore Bay",
+              "weight": 0.988
+            },
+            {
+              "listing_id": 6165618608,
+              "suburb": "Whangaparāoa",
+              "weight": 0.952
+            },
+            {
+              "listing_id": 6156225337,
+              "suburb": "Orewa",
+              "weight": 0.951
+            }
+          ]
+        },
+        {
+          "topic_id": 10,
+          "label": "Luxury, architectural & prestige",
+          "top_terms": [
+            "views",
+            "residence",
+            "expansive",
+            "scale",
+            "waterfront",
+            "gulf",
+            "harbour",
+            "spectacular",
+            "pool",
+            "hauraki",
+            "hauraki gulf",
+            "substantial"
+          ],
+          "mean_weight": 0.073,
+          "share_docs_weight_gt_10pct": 0.2455,
+          "examples": [
+            {
+              "listing_id": 5861627037,
+              "suburb": "St Heliers",
+              "weight": 0.9
+            },
+            {
+              "listing_id": 6220888225,
+              "suburb": "Kohimarama",
+              "weight": 0.8
+            },
+            {
+              "listing_id": 6236242107,
+              "suburb": "Torbay",
+              "weight": 0.792
+            }
+          ]
+        },
+        {
+          "topic_id": 11,
+          "label": "Family living & entertaining II",
+          "top_terms": [
+            "extended",
+            "extended family",
+            "flexibility",
+            "living areas",
+            "areas",
+            "guests",
+            "multiple",
+            "family living",
+            "teenagers",
+            "separate",
+            "families",
+            "sea views"
+          ],
+          "mean_weight": 0.0814,
+          "share_docs_weight_gt_10pct": 0.2973,
+          "examples": [
+            {
+              "listing_id": 6157887851,
+              "suburb": "Millwater",
+              "weight": 0.751
+            },
+            {
+              "listing_id": 6101022192,
               "suburb": "Silverdale",
-              "weight": 0.665
+              "weight": 0.732
+            },
+            {
+              "listing_id": 6134793549,
+              "suburb": "Red Beach",
+              "weight": 0.699
             }
           ]
         }
       ],
       "lexicons": {
         "urgency": {
-          "mean": 0.0999,
-          "p90": 0.3581,
-          "share_positive": 0.2577
+          "mean": 0.1031,
+          "p90": 0.3756,
+          "share_positive": 0.2619
         },
         "luxury": {
-          "mean": 0.2261,
-          "p90": 0.6421,
-          "share_positive": 0.6362
+          "mean": 0.2249,
+          "p90": 0.6447,
+          "share_positive": 0.6356
         },
         "condition_renovation": {
-          "mean": 0.255,
-          "p90": 0.6546,
-          "share_positive": 0.6433
+          "mean": 0.2553,
+          "p90": 0.6553,
+          "share_positive": 0.6464
         },
         "views_waterfront": {
-          "mean": 0.2762,
-          "p90": 0.6935,
-          "share_positive": 0.7377
+          "mean": 0.2782,
+          "p90": 0.6998,
+          "share_positive": 0.7392
         },
         "family_school": {
-          "mean": 0.4349,
-          "p90": 0.8224,
-          "share_positive": 0.9509
+          "mean": 0.4338,
+          "p90": 0.8228,
+          "share_positive": 0.9467
         },
         "investment": {
-          "mean": 0.127,
-          "p90": 0.4274,
-          "share_positive": 0.3705
+          "mean": 0.1257,
+          "p90": 0.4077,
+          "share_positive": 0.3737
         },
         "risk": {
-          "mean": 0.0221,
+          "mean": 0.0251,
           "p90": 0.0,
-          "share_positive": 0.0596
+          "share_positive": 0.0604
         },
         "word_count": {
-          "mean": 252.5,
-          "median": 247.0,
+          "mean": 253.3,
+          "median": 248.0,
           "p90": 380.0
         }
       },
@@ -603,23 +603,36 @@
         "value_cv_ratio": {
           "name": "value_cv_ratio",
           "dependent": "log(value_mid / cv)",
-          "n": 1045,
-          "r2": 0.1756,
-          "adj_r2": 0.1235,
+          "n": 1211,
+          "r2": 0.1638,
+          "adj_r2": 0.1179,
           "fdr": "Benjamini-Hochberg across the 18 text features",
-          "n_significant_fdr_05": 1,
-          "n_significant_fdr_10": 4,
+          "n_significant_fdr_05": 2,
+          "n_significant_fdr_10": 2,
           "significant": [
             {
               "feature": "topic_05",
               "kind": "topic",
               "topic_id": 5,
               "label": "Westlake school zone",
-              "coef": -0.149064,
-              "se": 0.049722,
-              "t": -2.998,
-              "p": 0.002718,
-              "q": 0.048919,
+              "coef": -0.153548,
+              "se": 0.046267,
+              "t": -3.3187,
+              "p": 0.000904,
+              "q": 0.014942,
+              "significant_fdr_05": true,
+              "significant_fdr_10": true
+            },
+            {
+              "feature": "topic_11",
+              "kind": "topic",
+              "topic_id": 11,
+              "label": "Family living & entertaining II",
+              "coef": -0.126957,
+              "se": 0.040366,
+              "t": -3.1451,
+              "p": 0.00166,
+              "q": 0.014942,
               "significant_fdr_05": true,
               "significant_fdr_10": true
             }
@@ -630,11 +643,11 @@
               "kind": "topic",
               "topic_id": 0,
               "label": "Family living & entertaining",
-              "coef": -0.052159,
-              "se": 0.031956,
-              "t": -1.6322,
-              "p": 0.102635,
-              "q": 0.263919,
+              "coef": -0.058366,
+              "se": 0.030652,
+              "t": -1.9042,
+              "p": 0.056888,
+              "q": 0.183634,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -643,24 +656,24 @@
               "kind": "topic",
               "topic_id": 1,
               "label": "Development & land potential",
-              "coef": -0.094342,
-              "se": 0.038037,
-              "t": -2.4803,
-              "p": 0.013129,
-              "q": 0.069785,
+              "coef": -0.073339,
+              "se": 0.039178,
+              "t": -1.872,
+              "p": 0.061211,
+              "q": 0.183634,
               "significant_fdr_05": false,
-              "significant_fdr_10": true
+              "significant_fdr_10": false
             },
             {
               "feature": "topic_02",
               "kind": "topic",
               "topic_id": 2,
               "label": "Brick / tile / low-maintenance units",
-              "coef": -0.083008,
-              "se": 0.049079,
-              "t": -1.6913,
-              "p": 0.090778,
-              "q": 0.263919,
+              "coef": -0.064928,
+              "se": 0.042387,
+              "t": -1.5318,
+              "p": 0.125578,
+              "q": 0.251156,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -668,12 +681,12 @@
               "feature": "topic_03",
               "kind": "topic",
               "topic_id": 3,
-              "label": "Apartment / lock-up-and-leave",
-              "coef": -0.062707,
-              "se": 0.04048,
-              "t": -1.5491,
-              "p": 0.121368,
-              "q": 0.273077,
+              "label": "New build / brand-new quality",
+              "coef": -0.100275,
+              "se": 0.071004,
+              "t": -1.4123,
+              "p": 0.157876,
+              "q": 0.284177,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -681,12 +694,12 @@
               "feature": "topic_04",
               "kind": "topic",
               "topic_id": 4,
-              "label": "Luxury, architectural & prestige",
-              "coef": -0.071688,
-              "se": 0.069974,
-              "t": -1.0245,
-              "p": 0.305597,
-              "q": 0.549297,
+              "label": "Apartment / lock-up-and-leave",
+              "coef": -0.062688,
+              "se": 0.037362,
+              "t": -1.6778,
+              "p": 0.093377,
+              "q": 0.240112,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -695,11 +708,11 @@
               "kind": "topic",
               "topic_id": 5,
               "label": "Westlake school zone",
-              "coef": -0.149064,
-              "se": 0.049722,
-              "t": -2.998,
-              "p": 0.002718,
-              "q": 0.048919,
+              "coef": -0.153548,
+              "se": 0.046267,
+              "t": -3.3187,
+              "p": 0.000904,
+              "q": 0.014942,
               "significant_fdr_05": true,
               "significant_fdr_10": true
             },
@@ -707,25 +720,25 @@
               "feature": "topic_07",
               "kind": "topic",
               "topic_id": 7,
-              "label": "Investment & rental income",
-              "coef": -0.133316,
-              "se": 0.055083,
-              "t": -2.4203,
-              "p": 0.015508,
-              "q": 0.069785,
+              "label": "School zones & catchments",
+              "coef": -0.02027,
+              "se": 0.044023,
+              "t": -0.4604,
+              "p": 0.645199,
+              "q": 0.674217,
               "significant_fdr_05": false,
-              "significant_fdr_10": true
+              "significant_fdr_10": false
             },
             {
               "feature": "topic_08",
               "kind": "topic",
               "topic_id": 8,
-              "label": "School zones & catchments",
-              "coef": -0.0194,
-              "se": 0.050065,
-              "t": -0.3875,
-              "p": 0.698386,
-              "q": 0.739467,
+              "label": "Bedrooms, bathrooms & layout",
+              "coef": -0.060554,
+              "se": 0.030276,
+              "t": -2.0001,
+              "p": 0.045494,
+              "q": 0.183634,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -733,25 +746,25 @@
               "feature": "topic_09",
               "kind": "topic",
               "topic_id": 9,
-              "label": "New build / brand-new quality",
-              "coef": -0.146451,
-              "se": 0.060232,
-              "t": -2.4314,
-              "p": 0.015039,
-              "q": 0.069785,
+              "label": "Sea views & coastal outlook",
+              "coef": -0.138931,
+              "se": 0.058381,
+              "t": -2.3797,
+              "p": 0.017326,
+              "q": 0.103958,
               "significant_fdr_05": false,
-              "significant_fdr_10": true
+              "significant_fdr_10": false
             },
             {
               "feature": "topic_10",
               "kind": "topic",
               "topic_id": 10,
-              "label": "Sea views & coastal outlook",
-              "coef": 0.035632,
-              "se": 0.04488,
-              "t": 0.7939,
-              "p": 0.427231,
-              "q": 0.549297,
+              "label": "Luxury, architectural & prestige",
+              "coef": 0.01848,
+              "se": 0.04396,
+              "t": 0.4204,
+              "p": 0.674217,
+              "q": 0.674217,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -759,25 +772,25 @@
               "feature": "topic_11",
               "kind": "topic",
               "topic_id": 11,
-              "label": "Bedrooms, bathrooms & layout",
-              "coef": -0.055869,
-              "se": 0.031217,
-              "t": -1.7897,
-              "p": 0.073498,
-              "q": 0.263919,
-              "significant_fdr_05": false,
-              "significant_fdr_10": false
+              "label": "Family living & entertaining II",
+              "coef": -0.126957,
+              "se": 0.040366,
+              "t": -3.1451,
+              "p": 0.00166,
+              "q": 0.014942,
+              "significant_fdr_05": true,
+              "significant_fdr_10": true
             },
             {
               "feature": "urgency",
               "kind": "lexicon",
               "topic_id": null,
               "label": "urgency",
-              "coef": -0.015125,
-              "se": 0.016388,
-              "t": -0.9229,
-              "p": 0.356039,
-              "q": 0.549297,
+              "coef": -0.023061,
+              "se": 0.014554,
+              "t": -1.5845,
+              "p": 0.113086,
+              "q": 0.251156,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -786,11 +799,11 @@
               "kind": "lexicon",
               "topic_id": null,
               "label": "luxury",
-              "coef": 0.000683,
-              "se": 0.022609,
-              "t": 0.0302,
-              "p": 0.975905,
-              "q": 0.975905,
+              "coef": 0.011604,
+              "se": 0.021014,
+              "t": 0.5522,
+              "p": 0.580823,
+              "q": 0.653425,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -799,11 +812,11 @@
               "kind": "lexicon",
               "topic_id": null,
               "label": "condition_renovation",
-              "coef": -0.009952,
-              "se": 0.013704,
-              "t": -0.7262,
-              "p": 0.467696,
-              "q": 0.561235,
+              "coef": -0.01256,
+              "se": 0.013254,
+              "t": -0.9476,
+              "p": 0.343317,
+              "q": 0.514976,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -812,11 +825,11 @@
               "kind": "lexicon",
               "topic_id": null,
               "label": "views_waterfront",
-              "coef": -0.017207,
-              "se": 0.019185,
-              "t": -0.8969,
-              "p": 0.369759,
-              "q": 0.549297,
+              "coef": -0.011437,
+              "se": 0.016073,
+              "t": -0.7116,
+              "p": 0.476719,
+              "q": 0.612925,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -825,11 +838,11 @@
               "kind": "lexicon",
               "topic_id": null,
               "label": "family_school",
-              "coef": 0.019094,
-              "se": 0.021538,
-              "t": 0.8865,
-              "p": 0.37534,
-              "q": 0.549297,
+              "coef": 0.011813,
+              "se": 0.019595,
+              "t": 0.6029,
+              "p": 0.546587,
+              "q": 0.653425,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -838,11 +851,11 @@
               "kind": "lexicon",
               "topic_id": null,
               "label": "investment",
-              "coef": -0.014201,
-              "se": 0.022461,
-              "t": -0.6322,
-              "p": 0.527226,
-              "q": 0.593129,
+              "coef": -0.034487,
+              "se": 0.025446,
+              "t": -1.3553,
+              "p": 0.175316,
+              "q": 0.28688,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -851,24 +864,24 @@
               "kind": "lexicon",
               "topic_id": null,
               "label": "risk",
-              "coef": 0.031694,
-              "se": 0.039444,
-              "t": 0.8035,
-              "p": 0.421681,
-              "q": 0.549297,
+              "coef": 0.025959,
+              "se": 0.031061,
+              "t": 0.8358,
+              "p": 0.40329,
+              "q": 0.558401,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             }
           ],
           "joint_text_test": {
-            "statistic": 1.9144,
-            "p": 0.012091,
+            "statistic": 2.246,
+            "p": 0.002082,
             "df_num": 18,
-            "df_denom": 982,
-            "r2_structural_only": 0.1375,
-            "r2_with_text": 0.1756,
-            "delta_r2": 0.0381,
-            "delta_adj_r2": 0.024
+            "df_denom": 1147,
+            "r2_structural_only": 0.125,
+            "r2_with_text": 0.1638,
+            "delta_r2": 0.0388,
+            "delta_adj_r2": 0.0267
           },
           "controls": [
             "bedrooms",
@@ -932,9 +945,9 @@
         "ask_gap": {
           "name": "ask_gap",
           "dependent": "ask_gap = (asking - value_mid) / value_mid",
-          "n": 614,
-          "r2": 0.3061,
-          "adj_r2": 0.2322,
+          "n": 688,
+          "r2": 0.3229,
+          "adj_r2": 0.2593,
           "fdr": "Benjamini-Hochberg across the 18 text features",
           "n_significant_fdr_05": 0,
           "n_significant_fdr_10": 0,
@@ -945,11 +958,11 @@
               "kind": "topic",
               "topic_id": 0,
               "label": "Family living & entertaining",
-              "coef": 0.163404,
-              "se": 0.124352,
-              "t": 1.314,
-              "p": 0.188832,
-              "q": 0.312037,
+              "coef": 0.154579,
+              "se": 0.116205,
+              "t": 1.3302,
+              "p": 0.183444,
+              "q": 0.300182,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -958,11 +971,11 @@
               "kind": "topic",
               "topic_id": 1,
               "label": "Development & land potential",
-              "coef": -0.020967,
-              "se": 0.111534,
-              "t": -0.188,
-              "p": 0.850884,
-              "q": 0.902351,
+              "coef": 0.006995,
+              "se": 0.100253,
+              "t": 0.0698,
+              "p": 0.944377,
+              "q": 0.944377,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -971,11 +984,11 @@
               "kind": "topic",
               "topic_id": 2,
               "label": "Brick / tile / low-maintenance units",
-              "coef": -0.184729,
-              "se": 0.081003,
-              "t": -2.2805,
-              "p": 0.022577,
-              "q": 0.138325,
+              "coef": -0.168446,
+              "se": 0.081291,
+              "t": -2.0721,
+              "p": 0.038252,
+              "q": 0.114757,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -983,12 +996,12 @@
               "feature": "topic_03",
               "kind": "topic",
               "topic_id": 3,
-              "label": "Apartment / lock-up-and-leave",
-              "coef": 0.295418,
-              "se": 0.143561,
-              "t": 2.0578,
-              "p": 0.03961,
-              "q": 0.142595,
+              "label": "New build / brand-new quality",
+              "coef": 0.153931,
+              "se": 0.125049,
+              "t": 1.231,
+              "p": 0.218334,
+              "q": 0.327501,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -996,12 +1009,12 @@
               "feature": "topic_04",
               "kind": "topic",
               "topic_id": 4,
-              "label": "Luxury, architectural & prestige",
-              "coef": 0.185616,
-              "se": 0.14185,
-              "t": 1.3085,
-              "p": 0.190689,
-              "q": 0.312037,
+              "label": "Apartment / lock-up-and-leave",
+              "coef": 0.265573,
+              "se": 0.12675,
+              "t": 2.0953,
+              "p": 0.036148,
+              "q": 0.114757,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -1010,11 +1023,11 @@
               "kind": "topic",
               "topic_id": 5,
               "label": "Westlake school zone",
-              "coef": -0.178333,
-              "se": 0.218077,
-              "t": -0.8178,
-              "p": 0.413498,
-              "q": 0.531571,
+              "coef": -0.096591,
+              "se": 0.186792,
+              "t": -0.5171,
+              "p": 0.605082,
+              "q": 0.777963,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -1022,12 +1035,12 @@
               "feature": "topic_07",
               "kind": "topic",
               "topic_id": 7,
-              "label": "Investment & rental income",
-              "coef": 0.149683,
-              "se": 0.191222,
-              "t": 0.7828,
-              "p": 0.433763,
-              "q": 0.531571,
+              "label": "School zones & catchments",
+              "coef": -0.038715,
+              "se": 0.147088,
+              "t": -0.2632,
+              "p": 0.792387,
+              "q": 0.891436,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -1035,12 +1048,12 @@
               "feature": "topic_08",
               "kind": "topic",
               "topic_id": 8,
-              "label": "School zones & catchments",
-              "coef": 0.026027,
-              "se": 0.139715,
-              "t": 0.1863,
-              "p": 0.852221,
-              "q": 0.902351,
+              "label": "Bedrooms, bathrooms & layout",
+              "coef": 0.269529,
+              "se": 0.15781,
+              "t": 1.7079,
+              "p": 0.087648,
+              "q": 0.197207,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -1048,12 +1061,12 @@
               "feature": "topic_09",
               "kind": "topic",
               "topic_id": 9,
-              "label": "New build / brand-new quality",
-              "coef": 0.298744,
-              "se": 0.162009,
-              "t": 1.844,
-              "p": 0.065183,
-              "q": 0.195549,
+              "label": "Sea views & coastal outlook",
+              "coef": 0.351443,
+              "se": 0.1563,
+              "t": 2.2485,
+              "p": 0.024543,
+              "q": 0.114757,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -1061,12 +1074,12 @@
               "feature": "topic_10",
               "kind": "topic",
               "topic_id": 10,
-              "label": "Sea views & coastal outlook",
-              "coef": 0.356195,
-              "se": 0.219572,
-              "t": 1.6222,
-              "p": 0.104755,
-              "q": 0.232847,
+              "label": "Luxury, architectural & prestige",
+              "coef": 0.346456,
+              "se": 0.192296,
+              "t": 1.8017,
+              "p": 0.071595,
+              "q": 0.184102,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -1074,12 +1087,12 @@
               "feature": "topic_11",
               "kind": "topic",
               "topic_id": 11,
-              "label": "Bedrooms, bathrooms & layout",
-              "coef": 0.180842,
-              "se": 0.181097,
-              "t": 0.9986,
-              "p": 0.317993,
-              "q": 0.476989,
+              "label": "Family living & entertaining II",
+              "coef": 0.149719,
+              "se": 0.143027,
+              "t": 1.0468,
+              "p": 0.295197,
+              "q": 0.408734,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -1088,11 +1101,11 @@
               "kind": "lexicon",
               "topic_id": null,
               "label": "urgency",
-              "coef": -0.03455,
-              "se": 0.045035,
-              "t": -0.7672,
-              "p": 0.442975,
-              "q": 0.531571,
+              "coef": -0.015837,
+              "se": 0.042067,
+              "t": -0.3765,
+              "p": 0.706563,
+              "q": 0.847876,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -1101,11 +1114,11 @@
               "kind": "lexicon",
               "topic_id": null,
               "label": "luxury",
-              "coef": 0.142944,
-              "se": 0.065923,
-              "t": 2.1684,
-              "p": 0.030132,
-              "q": 0.138325,
+              "coef": 0.144206,
+              "se": 0.06731,
+              "t": 2.1424,
+              "p": 0.032161,
+              "q": 0.114757,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -1114,11 +1127,11 @@
               "kind": "lexicon",
               "topic_id": null,
               "label": "condition_renovation",
-              "coef": -0.053584,
-              "se": 0.032874,
-              "t": -1.63,
-              "p": 0.10311,
-              "q": 0.232847,
+              "coef": -0.046159,
+              "se": 0.032364,
+              "t": -1.4262,
+              "p": 0.153798,
+              "q": 0.276836,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -1127,11 +1140,11 @@
               "kind": "lexicon",
               "topic_id": null,
               "label": "views_waterfront",
-              "coef": -0.106388,
-              "se": 0.049244,
-              "t": -2.1604,
-              "p": 0.030739,
-              "q": 0.138325,
+              "coef": -0.095058,
+              "se": 0.040381,
+              "t": -2.354,
+              "p": 0.018573,
+              "q": 0.114757,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -1140,11 +1153,11 @@
               "kind": "lexicon",
               "topic_id": null,
               "label": "family_school",
-              "coef": -0.006828,
-              "se": 0.0582,
-              "t": -0.1173,
-              "p": 0.906609,
-              "q": 0.906609,
+              "coef": -0.007368,
+              "se": 0.053288,
+              "t": -0.1383,
+              "p": 0.890028,
+              "q": 0.942383,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -1153,11 +1166,11 @@
               "kind": "lexicon",
               "topic_id": null,
               "label": "investment",
-              "coef": 0.146727,
-              "se": 0.062204,
-              "t": 2.3588,
-              "p": 0.018334,
-              "q": 0.138325,
+              "coef": 0.125228,
+              "se": 0.060253,
+              "t": 2.0784,
+              "p": 0.037675,
+              "q": 0.114757,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             },
@@ -1166,24 +1179,24 @@
               "kind": "lexicon",
               "topic_id": null,
               "label": "risk",
-              "coef": -0.14261,
-              "se": 0.090837,
-              "t": -1.57,
-              "p": 0.116423,
-              "q": 0.232847,
+              "coef": -0.123862,
+              "se": 0.077487,
+              "t": -1.5985,
+              "p": 0.109933,
+              "q": 0.219866,
               "significant_fdr_05": false,
               "significant_fdr_10": false
             }
           ],
           "joint_text_test": {
-            "statistic": 2.6635,
-            "p": 0.000239,
+            "statistic": 2.3187,
+            "p": 0.001562,
             "df_num": 18,
-            "df_denom": 554,
-            "r2_structural_only": 0.2347,
-            "r2_with_text": 0.3061,
-            "delta_r2": 0.0714,
-            "delta_adj_r2": 0.0523
+            "df_denom": 628,
+            "r2_structural_only": 0.2562,
+            "r2_with_text": 0.3229,
+            "delta_r2": 0.0667,
+            "delta_adj_r2": 0.0503
           },
           "controls": [
             "bedrooms",
@@ -1246,41 +1259,41 @@
         }
       },
       "incremental_model": {
-        "n": 1045,
+        "n": 1211,
         "folds": 5,
         "alpha": 1.0,
         "target": "log(value_mid) for Homes AVM listings",
         "structural": {
-          "r2_log": 0.6158,
-          "r2_dollar": 0.3892,
-          "mae_dollar": 593851.7,
-          "mape_pct": 26.823
+          "r2_log": 0.6102,
+          "r2_dollar": 0.3831,
+          "mae_dollar": 631197.2,
+          "mape_pct": 27.734
         },
         "structural_plus_text": {
-          "r2_log": 0.7529,
-          "r2_dollar": 0.6016,
-          "mae_dollar": 477470.3,
-          "mape_pct": 21.969
+          "r2_log": 0.7587,
+          "r2_dollar": 0.6066,
+          "mae_dollar": 502114.1,
+          "mape_pct": 22.097
         },
         "delta": {
-          "r2_log": 0.1371,
-          "r2_dollar": 0.2124,
-          "mae_dollar": -116381.4,
-          "mape_pct": -4.854
+          "r2_log": 0.1485,
+          "r2_dollar": 0.2235,
+          "mae_dollar": -129083.1,
+          "mape_pct": -5.637
         }
       },
       "description_index": {
-        "corpus_mean_log_premium": -0.055506,
-        "corpus_sd_log_premium": 0.178793,
+        "corpus_mean_log_premium": -0.063521,
+        "corpus_sd_log_premium": 0.184516,
         "winsorise_residual_pct": 2.5,
         "clip_z": 3.0,
-        "share_clipped": 0.0109,
-        "mean_index_corpus": -0.0075,
-        "sd_index_corpus": 0.9736,
-        "premium_pct_p10": -17.53,
-        "premium_pct_p90": 26.52,
-        "premium_pct_sd": 19.05,
-        "text_model_oof_sd_log": 0.18,
+        "share_clipped": 0.0145,
+        "mean_index_corpus": -0.0097,
+        "sd_index_corpus": 0.9649,
+        "premium_pct_p10": -18.29,
+        "premium_pct_p90": 26.96,
+        "premium_pct_sd": 19.75,
+        "text_model_oof_sd_log": 0.1853,
         "most_positive": [
           {
             "listing_id": 5861627037,
@@ -1288,8 +1301,17 @@
             "property_type": "House",
             "value_mid": 2335000,
             "description_index": 3.0,
-            "description_premium_pct": 70.98,
+            "description_premium_pct": 73.94,
             "snippet": "hanene street st heliers award winning architecture extraordinary harbour views discover the residence winner of the 2026 tida new zealand renovation of ..."
+          },
+          {
+            "listing_id": 5932793738,
+            "suburb": "Ōrākei",
+            "property_type": "House",
+            "value_mid": 21551552,
+            "description_index": 3.0,
+            "description_premium_pct": 73.94,
+            "snippet": "an international sized floodlit tennis court sets this exceptional paritai drive estate apart occupying nearly half an acre in one of aucklands ..."
           },
           {
             "listing_id": 6236242107,
@@ -1297,97 +1319,88 @@
             "property_type": "House",
             "value_mid": 3380322,
             "description_index": 3.0,
-            "description_premium_pct": 70.98,
+            "description_premium_pct": 73.94,
             "snippet": "occupying an exclusive position on one of torbays most sought after streets 10 cliff road is a distinguished european inspired residence where ..."
-          },
-          {
-            "listing_id": 5982488308,
-            "suburb": "Castor Bay",
-            "property_type": "House",
-            "value_mid": 1550000,
-            "description_index": 3.0,
-            "description_premium_pct": 70.98,
-            "snippet": "our vendors are committed to achieving a sale and are calling for all serious offers to be presented positioned proudly on a ..."
           }
         ],
         "most_negative": [
           {
-            "listing_id": 6251369304,
-            "suburb": "Millwater",
+            "listing_id": 5237720472,
+            "suburb": "Gulf Harbour",
             "property_type": "House",
-            "value_mid": 1500000,
-            "description_index": -2.396,
-            "description_premium_pct": -34.84,
-            "snippet": "brand new impressive legal home and income opportunity on a generous 650 sqm section offering approximately 346 sqm of living space featuring ..."
+            "value_mid": 839000,
+            "description_index": -2.13,
+            "description_premium_pct": -32.5,
+            "snippet": "dont compromise on quality experience comfort and affordability with this modern well crafted standalone home thoughtfully designed with a modern layout and ..."
           },
           {
-            "listing_id": 6157887851,
-            "suburb": "Millwater",
+            "listing_id": 5237717544,
+            "suburb": "Gulf Harbour",
             "property_type": "House",
-            "value_mid": 799583,
-            "description_index": -2.27,
-            "description_premium_pct": -33.36,
-            "snippet": "brand new legal home and income two homes on one title 6 bedrooms 3 bathrooms 3 separate lounges 3 garages 323 sqm ..."
+            "value_mid": 866000,
+            "description_index": -2.087,
+            "description_premium_pct": -31.96,
+            "snippet": "dont compromise on quality experience comfort and affordability with this modern well crafted standalone home thoughtfully designed with a modern layout and ..."
           },
           {
-            "listing_id": 6126447170,
-            "suburb": "Takapuna",
-            "property_type": "Apartment",
-            "value_mid": 1240000,
-            "description_index": -2.255,
-            "description_premium_pct": -33.18,
-            "snippet": "a rare opportunity in takapuna offering flexible dual key living with impressive sea and city views designed as two self contained living ..."
+            "listing_id": 5245356534,
+            "suburb": "Gulf Harbour",
+            "property_type": "House",
+            "value_mid": 866000,
+            "description_index": -2.059,
+            "description_premium_pct": -31.61,
+            "snippet": "dont compromise on quality experience comfort and affordability with this modern well crafted standalone home thoughtfully designed with a modern layout and ..."
           }
         ],
         "top_text_features": [
           {
             "feature": "topic_10",
-            "log_points_per_unit": 0.94471
-          },
-          {
-            "feature": "topic_07",
-            "log_points_per_unit": -0.598615
-          },
-          {
-            "feature": "topic_02",
-            "log_points_per_unit": -0.418993
-          },
-          {
-            "feature": "topic_05",
-            "log_points_per_unit": -0.367245
-          },
-          {
-            "feature": "topic_04",
-            "log_points_per_unit": -0.248143
-          },
-          {
-            "feature": "topic_01",
-            "log_points_per_unit": 0.205747
-          },
-          {
-            "feature": "topic_08",
-            "log_points_per_unit": -0.101761
-          },
-          {
-            "feature": "luxury",
-            "log_points_per_unit": 0.090958
+            "log_points_per_unit": 0.89386
           },
           {
             "feature": "topic_11",
-            "log_points_per_unit": -0.07962
+            "log_points_per_unit": -0.480509
+          },
+          {
+            "feature": "topic_02",
+            "log_points_per_unit": -0.368284
+          },
+          {
+            "feature": "topic_05",
+            "log_points_per_unit": -0.351758
           },
           {
             "feature": "topic_03",
-            "log_points_per_unit": -0.071775
+            "log_points_per_unit": -0.336547
+          },
+          {
+            "feature": "topic_01",
+            "log_points_per_unit": 0.216451
+          },
+          {
+            "feature": "topic_08",
+            "log_points_per_unit": -0.110378
+          },
+          {
+            "feature": "luxury",
+            "log_points_per_unit": 0.086675
+          },
+          {
+            "feature": "views_waterfront",
+            "log_points_per_unit": 0.08621
+          },
+          {
+            "feature": "topic_04",
+            "log_points_per_unit": -0.077948
           }
         ]
       },
       "price_change_test": {
         "name": "estimate_history_trend_8w",
         "dependent": "Homes AVM 8-week trend (% per week)",
-        "n": 1043,
-        "r2": 0.1321,
-        "adj_r2": 0.0734,
+        "n": 1208,
+        "r2": 0.0722,
+        "adj_r2": 0.0186,
         "fdr": "Benjamini-Hochberg across the 18 text features",
         "n_significant_fdr_05": 0,
         "n_significant_fdr_10": 0,
@@ -1398,11 +1411,11 @@
             "kind": "topic",
             "topic_id": 0,
             "label": "Family living & entertaining",
-            "coef": 0.644402,
-            "se": 0.607586,
-            "t": 1.0606,
-            "p": 0.288874,
-            "q": 0.834446,
+            "coef": 0.889925,
+            "se": 0.679325,
+            "t": 1.31,
+            "p": 0.190191,
+            "q": 0.778965,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1411,11 +1424,11 @@
             "kind": "topic",
             "topic_id": 1,
             "label": "Development & land potential",
-            "coef": 0.464738,
-            "se": 0.376429,
-            "t": 1.2346,
-            "p": 0.216981,
-            "q": 0.834446,
+            "coef": 0.251221,
+            "se": 0.430616,
+            "t": 0.5834,
+            "p": 0.559624,
+            "q": 0.902184,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1424,11 +1437,11 @@
             "kind": "topic",
             "topic_id": 2,
             "label": "Brick / tile / low-maintenance units",
-            "coef": 0.313386,
-            "se": 0.41934,
-            "t": 0.7473,
-            "p": 0.454864,
-            "q": 0.834446,
+            "coef": 0.654053,
+            "se": 0.413188,
+            "t": 1.5829,
+            "p": 0.113434,
+            "q": 0.778965,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1436,12 +1449,12 @@
             "feature": "topic_03",
             "kind": "topic",
             "topic_id": 3,
-            "label": "Apartment / lock-up-and-leave",
-            "coef": 0.298419,
-            "se": 0.494831,
-            "t": 0.6031,
-            "p": 0.546461,
-            "q": 0.834446,
+            "label": "New build / brand-new quality",
+            "coef": -0.038424,
+            "se": 0.504466,
+            "t": -0.0762,
+            "p": 0.939286,
+            "q": 0.976191,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1449,12 +1462,12 @@
             "feature": "topic_04",
             "kind": "topic",
             "topic_id": 4,
-            "label": "Luxury, architectural & prestige",
-            "coef": 0.095061,
-            "se": 0.459124,
-            "t": 0.207,
-            "p": 0.835971,
-            "q": 0.940468,
+            "label": "Apartment / lock-up-and-leave",
+            "coef": 0.529452,
+            "se": 0.576849,
+            "t": 0.9178,
+            "p": 0.358705,
+            "q": 0.778965,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1463,11 +1476,11 @@
             "kind": "topic",
             "topic_id": 5,
             "label": "Westlake school zone",
-            "coef": 1.241064,
-            "se": 0.538496,
-            "t": 2.3047,
-            "p": 0.021184,
-            "q": 0.381316,
+            "coef": 0.323353,
+            "se": 0.79024,
+            "t": 0.4092,
+            "p": 0.682405,
+            "q": 0.929598,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1475,12 +1488,12 @@
             "feature": "topic_07",
             "kind": "topic",
             "topic_id": 7,
-            "label": "Investment & rental income",
-            "coef": 0.517324,
-            "se": 0.63688,
-            "t": 0.8123,
-            "p": 0.416631,
-            "q": 0.834446,
+            "label": "School zones & catchments",
+            "coef": -0.100866,
+            "se": 0.572742,
+            "t": -0.1761,
+            "p": 0.860207,
+            "q": 0.976191,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1488,12 +1501,12 @@
             "feature": "topic_08",
             "kind": "topic",
             "topic_id": 8,
-            "label": "School zones & catchments",
-            "coef": 0.355236,
-            "se": 0.501321,
-            "t": 0.7086,
-            "p": 0.478572,
-            "q": 0.834446,
+            "label": "Bedrooms, bathrooms & layout",
+            "coef": -0.615094,
+            "se": 0.588879,
+            "t": -1.0445,
+            "p": 0.296246,
+            "q": 0.778965,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1501,12 +1514,12 @@
             "feature": "topic_09",
             "kind": "topic",
             "topic_id": 9,
-            "label": "New build / brand-new quality",
-            "coef": 0.81981,
-            "se": 0.561235,
-            "t": 1.4607,
-            "p": 0.144091,
-            "q": 0.834446,
+            "label": "Sea views & coastal outlook",
+            "coef": 0.323502,
+            "se": 0.619371,
+            "t": 0.5223,
+            "p": 0.601456,
+            "q": 0.902184,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1514,12 +1527,12 @@
             "feature": "topic_10",
             "kind": "topic",
             "topic_id": 10,
-            "label": "Sea views & coastal outlook",
-            "coef": 0.777794,
-            "se": 0.656184,
-            "t": 1.1853,
-            "p": 0.235887,
-            "q": 0.834446,
+            "label": "Luxury, architectural & prestige",
+            "coef": 0.026835,
+            "se": 0.572365,
+            "t": 0.0469,
+            "p": 0.962605,
+            "q": 0.976191,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1527,12 +1540,12 @@
             "feature": "topic_11",
             "kind": "topic",
             "topic_id": 11,
-            "label": "Bedrooms, bathrooms & layout",
-            "coef": 0.505831,
-            "se": 0.487158,
-            "t": 1.0383,
-            "p": 0.299116,
-            "q": 0.834446,
+            "label": "Family living & entertaining II",
+            "coef": 0.575127,
+            "se": 0.53358,
+            "t": 1.0779,
+            "p": 0.281094,
+            "q": 0.778965,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1541,11 +1554,11 @@
             "kind": "lexicon",
             "topic_id": null,
             "label": "urgency",
-            "coef": 0.099487,
-            "se": 0.205809,
-            "t": 0.4834,
-            "p": 0.628815,
-            "q": 0.841486,
+            "coef": 0.115057,
+            "se": 0.195764,
+            "t": 0.5877,
+            "p": 0.556711,
+            "q": 0.902184,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1554,11 +1567,11 @@
             "kind": "lexicon",
             "topic_id": null,
             "label": "luxury",
-            "coef": -0.030549,
-            "se": 0.245325,
-            "t": -0.1245,
-            "p": 0.900899,
-            "q": 0.953893,
+            "coef": 0.143496,
+            "se": 0.166747,
+            "t": 0.8606,
+            "p": 0.389483,
+            "q": 0.778965,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1567,11 +1580,11 @@
             "kind": "lexicon",
             "topic_id": null,
             "label": "condition_renovation",
-            "coef": -0.046758,
-            "se": 0.151189,
-            "t": -0.3093,
-            "p": 0.757119,
-            "q": 0.908542,
+            "coef": -0.004143,
+            "se": 0.138808,
+            "t": -0.0298,
+            "p": 0.976191,
+            "q": 0.976191,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1580,11 +1593,11 @@
             "kind": "lexicon",
             "topic_id": null,
             "label": "views_waterfront",
-            "coef": 0.120406,
-            "se": 0.20465,
-            "t": 0.5884,
-            "p": 0.556297,
-            "q": 0.834446,
+            "coef": -0.160654,
+            "se": 0.158079,
+            "t": -1.0163,
+            "p": 0.309491,
+            "q": 0.778965,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1593,11 +1606,11 @@
             "kind": "lexicon",
             "topic_id": null,
             "label": "family_school",
-            "coef": -0.124138,
-            "se": 0.277382,
-            "t": -0.4475,
-            "p": 0.654489,
-            "q": 0.841486,
+            "coef": -0.092082,
+            "se": 0.259806,
+            "t": -0.3544,
+            "p": 0.723021,
+            "q": 0.929598,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1606,11 +1619,11 @@
             "kind": "lexicon",
             "topic_id": null,
             "label": "investment",
-            "coef": 0.106219,
-            "se": 0.170311,
-            "t": 0.6237,
-            "p": 0.532841,
-            "q": 0.834446,
+            "coef": -0.318448,
+            "se": 0.152553,
+            "t": -2.0875,
+            "p": 0.036847,
+            "q": 0.66324,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           },
@@ -1619,24 +1632,24 @@
             "kind": "lexicon",
             "topic_id": null,
             "label": "risk",
-            "coef": 0.006366,
-            "se": 0.260194,
-            "t": 0.0245,
-            "p": 0.980482,
-            "q": 0.980482,
+            "coef": -0.265165,
+            "se": 0.280698,
+            "t": -0.9447,
+            "p": 0.344832,
+            "q": 0.778965,
             "significant_fdr_05": false,
             "significant_fdr_10": false
           }
         ],
         "joint_text_test": {
-          "statistic": 1.0434,
-          "p": 0.407031,
+          "statistic": 1.0999,
+          "p": 0.346143,
           "df_num": 18,
-          "df_denom": 976,
-          "r2_structural_only": 0.1226,
-          "r2_with_text": 0.1321,
-          "delta_r2": 0.0094,
-          "delta_adj_r2": -0.0069
+          "df_denom": 1141,
+          "r2_structural_only": 0.0585,
+          "r2_with_text": 0.0722,
+          "delta_r2": 0.0137,
+          "delta_adj_r2": -0.001
         },
         "controls": [
           "bedrooms",
@@ -1691,15 +1704,15 @@
           "sale_method=negotiation",
           "sale_method=tender"
         ],
-        "n_listings_with_history": 1077,
-        "mean_abs_change_8w_pct": 3.722,
-        "share_changed_gt_half_pct": 0.811,
+        "n_listings_with_history": 1247,
+        "mean_abs_change_8w_pct": 3.719,
+        "share_changed_gt_half_pct": 0.809,
         "snapshots": {
           "available": true,
-          "listings_with_snapshots": 2834,
-          "listings_with_multiple_snapshots": 2811,
-          "listings_with_changing_value": 2618,
-          "max_snapshots": 44,
+          "listings_with_snapshots": 2836,
+          "listings_with_multiple_snapshots": 2825,
+          "listings_with_changing_value": 2635,
+          "max_snapshots": 45,
           "note": "Snapshot history is too thin (mostly one capture per listing) to measure price changes; the AVM estimate history is used instead."
         },
         "limitations": "AVM revision history, not transaction prices. 8 weekly points at most. Homes AVM revisions are largely market-wide, and the text model observes marketing language at one point in time, so this test detects association at best; it is not a causal or predictive price-change model. Daily snapshots would be required to study true asking-price changes."
@@ -1707,419 +1720,412 @@
     },
     "text_terms": {
       "model_version": "text-terms-v1",
-      "n_listings": 2383,
+      "n_listings": 2684,
       "n_terms": 56,
       "n_associations": 100,
       "cleaning": {
-        "documents": 2383,
-        "raw_words": 644624,
-        "cleaned_words": 601778,
-        "word_retention": 0.9335,
-        "repeated_lines_dropped": 146,
+        "documents": 2684,
+        "raw_words": 728859,
+        "cleaned_words": 679919,
+        "word_retention": 0.9329,
+        "repeated_lines_dropped": 168,
         "fallback_documents": 12,
         "empty_documents": 0
       },
       "value_significant_fdr_05": [
         {
-          "term": "waterfront",
-          "group": "views",
-          "effect_pct": 18.96,
-          "q": 2.7e-05,
-          "n_with": 195
-        },
-        {
           "term": "modern",
           "group": "quality",
-          "effect_pct": -5.68,
-          "q": 3.9e-05,
-          "n_with": 1111
+          "effect_pct": -6.35,
+          "q": 1e-06,
+          "n_with": 1256
         },
         {
-          "term": "character",
-          "group": "quality",
-          "effect_pct": 13.49,
-          "q": 6.7e-05,
-          "n_with": 188
-        },
-        {
-          "term": "garage",
-          "group": "amenity",
-          "effect_pct": -5.64,
-          "q": 7.1e-05,
-          "n_with": 1131
+          "term": "section",
+          "group": "land",
+          "effect_pct": -6.8,
+          "q": 1e-06,
+          "n_with": 571
         },
         {
           "term": "granny",
           "group": "investment",
-          "effect_pct": -11.86,
-          "q": 9.9e-05,
-          "n_with": 50
+          "effect_pct": -14.0,
+          "q": 1.2e-05,
+          "n_with": 54
         },
         {
-          "term": "ocean",
+          "term": "waterfront",
           "group": "views",
-          "effect_pct": 21.72,
-          "q": 0.000358,
-          "n_with": 80
+          "effect_pct": 16.92,
+          "q": 1.5e-05,
+          "n_with": 247
         },
         {
-          "term": "coastal",
-          "group": "views",
-          "effect_pct": 5.1,
-          "q": 0.000853,
-          "n_with": 1090
+          "term": "garage",
+          "group": "amenity",
+          "effect_pct": -5.74,
+          "q": 1.8e-05,
+          "n_with": 1272
         },
         {
           "term": "transport",
           "group": "location",
-          "effect_pct": -5.99,
-          "q": 0.000978,
-          "n_with": 360
+          "effect_pct": -7.29,
+          "q": 1.8e-05,
+          "n_with": 421
         },
         {
-          "term": "investment",
-          "group": "investment",
-          "effect_pct": -5.8,
-          "q": 0.001094,
-          "n_with": 278
-        },
-        {
-          "term": "villa",
-          "group": "quality",
-          "effect_pct": 23.14,
-          "q": 0.002936,
-          "n_with": 23
-        },
-        {
-          "term": "westlake",
-          "group": "school",
-          "effect_pct": -14.55,
-          "q": 0.002936,
-          "n_with": 212
-        },
-        {
-          "term": "new build",
-          "group": "quality",
-          "effect_pct": -7.63,
-          "q": 0.003151,
-          "n_with": 68
-        },
-        {
-          "term": "motorway",
-          "group": "location",
-          "effect_pct": -4.85,
-          "q": 0.003921,
-          "n_with": 482
-        },
-        {
-          "term": "sea",
+          "term": "coastal",
           "group": "views",
-          "effect_pct": 5.1,
-          "q": 0.009455,
-          "n_with": 477
+          "effect_pct": 5.68,
+          "q": 8.1e-05,
+          "n_with": 1231
         },
         {
-          "term": "rangitoto",
+          "term": "character",
+          "group": "quality",
+          "effect_pct": 11.64,
+          "q": 0.000228,
+          "n_with": 206
+        },
+        {
+          "term": "ocean",
           "group": "views",
-          "effect_pct": 8.63,
-          "q": 0.011985,
-          "n_with": 357
+          "effect_pct": 19.48,
+          "q": 0.000434,
+          "n_with": 87
         },
         {
           "term": "harbour",
           "group": "views",
-          "effect_pct": 11.57,
-          "q": 0.016814,
-          "n_with": 190
+          "effect_pct": 16.14,
+          "q": 0.000956,
+          "n_with": 208
+        },
+        {
+          "term": "westlake",
+          "group": "school",
+          "effect_pct": -15.7,
+          "q": 0.000956,
+          "n_with": 231
+        },
+        {
+          "term": "sea",
+          "group": "views",
+          "effect_pct": 6.06,
+          "q": 0.001262,
+          "n_with": 527
+        },
+        {
+          "term": "investment",
+          "group": "investment",
+          "effect_pct": -5.26,
+          "q": 0.001266,
+          "n_with": 317
+        },
+        {
+          "term": "new build",
+          "group": "quality",
+          "effect_pct": -7.21,
+          "q": 0.002499,
+          "n_with": 76
         },
         {
           "term": "sunny",
           "group": "orientation",
-          "effect_pct": -3.57,
-          "q": 0.026229,
-          "n_with": 393
+          "effect_pct": -4.58,
+          "q": 0.003033,
+          "n_with": 426
         },
         {
-          "term": "rental",
-          "group": "investment",
-          "effect_pct": -6.26,
-          "q": 0.037136,
-          "n_with": 110
+          "term": "rangitoto",
+          "group": "views",
+          "effect_pct": 9.22,
+          "q": 0.005285,
+          "n_with": 391
         },
         {
-          "term": "home and income",
-          "group": "investment",
-          "effect_pct": -9.95,
-          "q": 0.042349,
-          "n_with": 31
+          "term": "villa",
+          "group": "quality",
+          "effect_pct": 19.88,
+          "q": 0.00748,
+          "n_with": 25
         },
         {
-          "term": "income",
-          "group": "investment",
-          "effect_pct": -6.4,
-          "q": 0.042349,
-          "n_with": 134
-        },
-        {
-          "term": "north facing",
-          "group": "orientation",
-          "effect_pct": 5.25,
-          "q": 0.042349,
-          "n_with": 282
+          "term": "motorway",
+          "group": "location",
+          "effect_pct": -4.09,
+          "q": 0.014424,
+          "n_with": 509
         },
         {
           "term": "original",
           "group": "quality",
-          "effect_pct": 10.51,
-          "q": 0.046574,
-          "n_with": 69
+          "effect_pct": 10.92,
+          "q": 0.02204,
+          "n_with": 80
+        },
+        {
+          "term": "sea view",
+          "group": "views",
+          "effect_pct": -6.02,
+          "q": 0.045359,
+          "n_with": 38
+        },
+        {
+          "term": "deck",
+          "group": "amenity",
+          "effect_pct": -2.86,
+          "q": 0.045359,
+          "n_with": 901
         },
         {
           "term": "brand new",
           "group": "quality",
-          "effect_pct": -11.47,
+          "effect_pct": -12.32,
           "q": 0.0,
-          "n_with": 603
+          "n_with": 666
         },
         {
           "term": "school",
           "group": "school",
-          "effect_pct": -7.48,
+          "effect_pct": -7.95,
           "q": 0.0,
-          "n_with": 908
+          "n_with": 1026
         },
         {
           "term": "freehold",
           "group": "land",
-          "effect_pct": -17.97,
+          "effect_pct": -19.41,
           "q": 0.0,
-          "n_with": 709
+          "n_with": 786
         },
         {
           "term": "pool",
           "group": "amenity",
-          "effect_pct": 21.26,
+          "effect_pct": 22.08,
           "q": 0.0,
-          "n_with": 304
+          "n_with": 341
         }
       ],
       "premium_significant_fdr_05": [],
       "top_value": [
         {
-          "term": "waterfront",
-          "term_group": "views",
-          "dependent": "value",
-          "n": 2383,
-          "n_with": 195,
-          "coef": 0.17359987106367236,
-          "se": 0.03696312903130611,
-          "p": 2.6456841030999e-06,
-          "effect_pct": 18.96,
-          "mean_value_with": 2426575.0,
-          "mean_value_without": 1451049.0,
-          "mean_premium_with": 0.9917,
-          "mean_premium_without": 0.9879,
-          "q": 2.7e-05,
-          "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
-        },
-        {
           "term": "modern",
           "term_group": "quality",
           "dependent": "value",
-          "n": 2383,
-          "n_with": 1111,
-          "coef": -0.058498883154982514,
-          "se": 0.0127685906657209,
-          "p": 4.617243686566321e-06,
-          "effect_pct": -5.68,
-          "mean_value_with": 1421329.0,
-          "mean_value_without": 1626558.0,
-          "mean_premium_with": 0.9867,
-          "mean_premium_without": 0.9894,
-          "q": 3.9e-05,
+          "n": 2684,
+          "n_with": 1256,
+          "coef": -0.06557340782289134,
+          "se": 0.0122950473757732,
+          "p": 9.643376668602223e-08,
+          "effect_pct": -6.35,
+          "mean_value_with": 1434357.0,
+          "mean_value_without": 1685587.0,
+          "mean_premium_with": 0.9827,
+          "mean_premium_without": 0.9871,
+          "q": 1e-06,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         },
         {
-          "term": "character",
-          "term_group": "quality",
+          "term": "section",
+          "term_group": "land",
           "dependent": "value",
-          "n": 2383,
-          "n_with": 188,
-          "coef": 0.12650593931879345,
-          "se": 0.02851618093587848,
-          "p": 9.152415729301619e-06,
-          "effect_pct": 13.49,
-          "mean_value_with": 1972643.0,
-          "mean_value_without": 1493039.0,
-          "mean_premium_with": 0.9866,
-          "mean_premium_without": 0.9886,
-          "q": 6.7e-05,
+          "n": 2684,
+          "n_with": 571,
+          "coef": -0.07046424717817168,
+          "se": 0.013416749210624449,
+          "p": 1.504881135795158e-07,
+          "effect_pct": -6.8,
+          "mean_value_with": 1345721.0,
+          "mean_value_without": 1628094.0,
+          "mean_premium_with": 0.9852,
+          "mean_premium_without": 0.9855,
+          "q": 1e-06,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
-        },
-        {
-          "term": "garage",
-          "term_group": "amenity",
-          "dependent": "value",
-          "n": 2383,
-          "n_with": 1131,
-          "coef": -0.05807115081966416,
-          "se": 0.013212943930467746,
-          "p": 1.1076263311786117e-05,
-          "effect_pct": -5.64,
-          "mean_value_with": 1497777.0,
-          "mean_value_without": 1560776.0,
-          "mean_premium_with": 0.995,
-          "mean_premium_without": 0.9819,
-          "q": 7.1e-05,
-          "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         },
         {
           "term": "granny",
           "term_group": "investment",
           "dependent": "value",
-          "n": 2383,
-          "n_with": 50,
-          "coef": -0.12622245648473074,
-          "se": 0.029386827487376917,
-          "p": 1.7453176412474578e-05,
-          "effect_pct": -11.86,
-          "mean_value_with": 1537411.0,
-          "mean_value_without": 1530736.0,
-          "mean_premium_with": 1.0058,
-          "mean_premium_without": 0.9881,
-          "q": 9.9e-05,
+          "n": 2684,
+          "n_with": 54,
+          "coef": -0.15076959927918215,
+          "se": 0.03136426225480365,
+          "p": 1.5317314506879676e-06,
+          "effect_pct": -14.0,
+          "mean_value_with": 1517115.0,
+          "mean_value_without": 1569067.0,
+          "mean_premium_with": 1.0037,
+          "mean_premium_without": 0.9852,
+          "q": 1.2e-05,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         },
         {
-          "term": "ocean",
+          "term": "waterfront",
           "term_group": "views",
           "dependent": "value",
-          "n": 2383,
-          "n_with": 80,
-          "coef": 0.1965490307952077,
-          "se": 0.04943946762347399,
-          "p": 7.021705571279157e-05,
-          "effect_pct": 21.72,
-          "mean_value_with": 2058744.0,
-          "mean_value_without": 1512540.0,
-          "mean_premium_with": 1.0024,
-          "mean_premium_without": 0.9878,
-          "q": 0.000358,
+          "n": 2684,
+          "n_with": 247,
+          "coef": 0.15630125487581797,
+          "se": 0.03302898483651336,
+          "p": 2.2204995197038495e-06,
+          "effect_pct": 16.92,
+          "mean_value_with": 2458786.0,
+          "mean_value_without": 1477739.0,
+          "mean_premium_with": 0.982,
+          "mean_premium_without": 0.986,
+          "q": 1.5e-05,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         },
         {
-          "term": "coastal",
-          "term_group": "views",
+          "term": "garage",
+          "term_group": "amenity",
           "dependent": "value",
-          "n": 2383,
-          "n_with": 1090,
-          "coef": 0.04973759719163963,
-          "se": 0.013298393445521004,
-          "p": 0.00018393187780801028,
-          "effect_pct": 5.1,
-          "mean_value_with": 1587406.0,
-          "mean_value_without": 1483222.0,
-          "mean_premium_with": 1.0006,
-          "mean_premium_without": 0.9776,
-          "q": 0.000853,
+          "n": 2684,
+          "n_with": 1272,
+          "coef": -0.05914187737685367,
+          "se": 0.01270392457404977,
+          "p": 3.233489954797434e-06,
+          "effect_pct": -5.74,
+          "mean_value_with": 1505979.0,
+          "mean_value_without": 1623913.0,
+          "mean_premium_with": 0.9905,
+          "mean_premium_without": 0.9807,
+          "q": 1.8e-05,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         },
         {
           "term": "transport",
           "term_group": "location",
           "dependent": "value",
-          "n": 2383,
-          "n_with": 360,
-          "coef": -0.06180489978850978,
-          "se": 0.016779546243640225,
-          "p": 0.00023019101343748786,
-          "effect_pct": -5.99,
-          "mean_value_with": 1377238.0,
-          "mean_value_without": 1558217.0,
-          "mean_premium_with": 0.9774,
-          "mean_premium_without": 0.9905,
-          "q": 0.000978,
+          "n": 2684,
+          "n_with": 421,
+          "coef": -0.07565085861584653,
+          "se": 0.016280972773064947,
+          "p": 3.3748166911132512e-06,
+          "effect_pct": -7.29,
+          "mean_value_with": 1397915.0,
+          "mean_value_without": 1599668.0,
+          "mean_premium_with": 0.9746,
+          "mean_premium_without": 0.9876,
+          "q": 1.8e-05,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         },
         {
-          "term": "investment",
-          "term_group": "investment",
+          "term": "coastal",
+          "term_group": "views",
           "dependent": "value",
-          "n": 2383,
-          "n_with": 278,
-          "coef": -0.059771836763953645,
-          "se": 0.016447554990430942,
-          "p": 0.0002789673176314679,
-          "effect_pct": -5.8,
-          "mean_value_with": 1288806.0,
-          "mean_value_without": 1562846.0,
-          "mean_premium_with": 0.9737,
-          "mean_premium_without": 0.99,
-          "q": 0.001094,
+          "n": 2684,
+          "n_with": 1231,
+          "coef": 0.055236777579728405,
+          "se": 0.012836450455551278,
+          "p": 1.6841011449878555e-05,
+          "effect_pct": 5.68,
+          "mean_value_with": 1622088.0,
+          "mean_value_without": 1522216.0,
+          "mean_premium_with": 0.9971,
+          "mean_premium_without": 0.9753,
+          "q": 8.1e-05,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         },
         {
-          "term": "villa",
+          "term": "character",
           "term_group": "quality",
           "dependent": "value",
-          "n": 2383,
-          "n_with": 23,
-          "coef": 0.20812484962243705,
-          "se": 0.06225610206551193,
-          "p": 0.0008286494609372633,
-          "effect_pct": 23.14,
-          "mean_value_with": 2419715.0,
-          "mean_value_without": 1522214.0,
-          "mean_premium_with": 1.0089,
-          "mean_premium_without": 0.988,
-          "q": 0.002936,
+          "n": 2684,
+          "n_with": 206,
+          "coef": 0.11007663993261418,
+          "se": 0.02719143227000645,
+          "p": 5.16107336287019e-05,
+          "effect_pct": 11.64,
+          "mean_value_with": 1934738.0,
+          "mean_value_without": 1537536.0,
+          "mean_premium_with": 0.9844,
+          "mean_premium_without": 0.9856,
+          "q": 0.000228,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
+        },
+        {
+          "term": "ocean",
+          "term_group": "views",
+          "dependent": "value",
+          "n": 2684,
+          "n_with": 87,
+          "coef": 0.17798369360674388,
+          "se": 0.045925825055168505,
+          "p": 0.00010642350331859373,
+          "effect_pct": 19.48,
+          "mean_value_with": 1996568.0,
+          "mean_value_without": 1553665.0,
+          "mean_premium_with": 0.996,
+          "mean_premium_without": 0.9851,
+          "q": 0.000434,
+          "model_version": "text-terms-v1",
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
+        },
+        {
+          "term": "harbour",
+          "term_group": "views",
+          "dependent": "value",
+          "n": 2684,
+          "n_with": 208,
+          "coef": 0.149606202948111,
+          "se": 0.04107799751883756,
+          "p": 0.0002705245934762129,
+          "effect_pct": 16.14,
+          "mean_value_with": 1976893.0,
+          "mean_value_without": 1533674.0,
+          "mean_premium_with": 1.013,
+          "mean_premium_without": 0.9824,
+          "q": 0.000956,
+          "model_version": "text-terms-v1",
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         },
         {
           "term": "westlake",
           "term_group": "school",
           "dependent": "value",
-          "n": 2383,
-          "n_with": 212,
-          "coef": -0.15721716356520987,
-          "se": 0.04718994797650023,
-          "p": 0.0008635397150269964,
-          "effect_pct": -14.55,
-          "mean_value_with": 1694145.0,
-          "mean_value_without": 1514933.0,
-          "mean_premium_with": 1.0059,
-          "mean_premium_without": 0.9867,
-          "q": 0.002936,
+          "n": 2684,
+          "n_with": 231,
+          "coef": -0.170752631865004,
+          "se": 0.04684185456679993,
+          "p": 0.0002670796256789378,
+          "effect_pct": -15.7,
+          "mean_value_with": 1667779.0,
+          "mean_value_without": 1558627.0,
+          "mean_premium_with": 1.0041,
+          "mean_premium_without": 0.9839,
+          "q": 0.000956,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         },
         {
-          "term": "new build",
-          "term_group": "quality",
+          "term": "sea",
+          "term_group": "views",
           "dependent": "value",
-          "n": 2383,
-          "n_with": 68,
-          "coef": -0.07935776238074665,
-          "se": 0.024093305989190274,
-          "p": 0.0009885402304595922,
-          "effect_pct": -7.63,
-          "mean_value_with": 1264025.0,
-          "mean_value_without": 1538715.0,
-          "mean_premium_with": 0.9826,
-          "mean_premium_without": 0.9884,
-          "q": 0.003151,
+          "n": 2684,
+          "n_with": 527,
+          "coef": 0.0588477055716754,
+          "se": 0.016563032442450498,
+          "p": 0.00038092991582218416,
+          "effect_pct": 6.06,
+          "mean_value_with": 1765180.0,
+          "mean_value_without": 1519852.0,
+          "mean_premium_with": 0.9956,
+          "mean_premium_without": 0.9827,
+          "q": 0.001262,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         }
       ],
       "top_premium": [
@@ -2127,217 +2133,217 @@
           "term": "pool",
           "term_group": "amenity",
           "dependent": "premium",
-          "n": 1045,
-          "n_with": 304,
-          "coef": 0.026415552816073832,
-          "se": 0.00919675813887753,
-          "p": 0.004075373728700421,
-          "effect_pct": 2.68,
-          "mean_value_with": 2802383.0,
-          "mean_value_without": 1701465.0,
-          "mean_premium_with": 1.02,
-          "mean_premium_without": 0.9806,
-          "q": 0.199693,
+          "n": 1211,
+          "n_with": 341,
+          "coef": 0.025009453856002457,
+          "se": 0.008731830255846694,
+          "p": 0.0041810240648379555,
+          "effect_pct": 2.53,
+          "mean_value_with": 2994361.0,
+          "mean_value_without": 1733558.0,
+          "mean_premium_with": 1.0154,
+          "mean_premium_without": 0.9784,
+          "q": 0.189414,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         },
         {
           "term": "parking",
           "term_group": "amenity",
           "dependent": "premium",
-          "n": 1045,
-          "n_with": 788,
-          "coef": 0.0159044469492786,
-          "se": 0.006150727879138978,
-          "p": 0.009715810635943716,
-          "effect_pct": 1.6,
-          "mean_value_with": 1841365.0,
-          "mean_value_without": 1967946.0,
-          "mean_premium_with": 0.9991,
-          "mean_premium_without": 0.9813,
-          "q": 0.238037,
+          "n": 1211,
+          "n_with": 878,
+          "coef": 0.015052774408072506,
+          "se": 0.005681280637524434,
+          "p": 0.008060167771094784,
+          "effect_pct": 1.52,
+          "mean_value_with": 1860635.0,
+          "mean_value_without": 2048022.0,
+          "mean_premium_with": 0.9952,
+          "mean_premium_without": 0.9792,
+          "q": 0.189414,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         },
         {
           "term": "westlake",
           "term_group": "school",
           "dependent": "premium",
-          "n": 1045,
-          "n_with": 212,
-          "coef": -0.043909551567261715,
-          "se": 0.01913491453535764,
-          "p": 0.021748335301748547,
-          "effect_pct": -4.3,
-          "mean_value_with": 2080517.0,
-          "mean_value_without": 1902065.0,
-          "mean_premium_with": 1.0059,
-          "mean_premium_without": 0.9867,
-          "q": 0.266417,
+          "n": 1211,
+          "n_with": 231,
+          "coef": -0.04569229004785499,
+          "se": 0.018749062617305093,
+          "p": 0.014807878542081843,
+          "effect_pct": -4.47,
+          "mean_value_with": 2053373.0,
+          "mean_value_without": 1967460.0,
+          "mean_premium_with": 1.0041,
+          "mean_premium_without": 0.9839,
+          "q": 0.23199,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
-        },
-        {
-          "term": "north facing",
-          "term_group": "orientation",
-          "dependent": "premium",
-          "n": 1045,
-          "n_with": 282,
-          "coef": 0.01879225623182739,
-          "se": 0.008158109902671936,
-          "p": 0.021250382232283777,
-          "effect_pct": 1.9,
-          "mean_value_with": 2106552.0,
-          "mean_value_without": 1878080.0,
-          "mean_premium_with": 1.0058,
-          "mean_premium_without": 0.9847,
-          "q": 0.266417,
-          "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
-        },
-        {
-          "term": "rangitoto",
-          "term_group": "views",
-          "dependent": "premium",
-          "n": 1045,
-          "n_with": 357,
-          "coef": 0.024655559672056463,
-          "se": 0.012650874124167478,
-          "p": 0.05130480858393741,
-          "effect_pct": 2.5,
-          "mean_value_with": 2598882.0,
-          "mean_value_without": 1788742.0,
-          "mean_premium_with": 1.0291,
-          "mean_premium_without": 0.9807,
-          "q": 0.338128,
-          "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
-        },
-        {
-          "term": "brand new",
-          "term_group": "quality",
-          "dependent": "premium",
-          "n": 1045,
-          "n_with": 603,
-          "coef": -0.04638185803733863,
-          "se": 0.02353496455575351,
-          "p": 0.048750890098701885,
-          "effect_pct": -4.53,
-          "mean_value_with": 1451934.0,
-          "mean_value_without": 1951880.0,
-          "mean_premium_with": 0.9562,
-          "mean_premium_without": 0.9907,
-          "q": 0.338128,
-          "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
-        },
-        {
-          "term": "rental",
-          "term_group": "investment",
-          "dependent": "premium",
-          "n": 1045,
-          "n_with": 110,
-          "coef": -0.043954557546727516,
-          "se": 0.02261710823429784,
-          "p": 0.051965341636628075,
-          "effect_pct": -4.3,
-          "mean_value_with": 1593632.0,
-          "mean_value_without": 1932344.0,
-          "mean_premium_with": 0.9528,
-          "mean_premium_without": 0.99,
-          "q": 0.338128,
-          "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         },
         {
           "term": "tenanted",
           "term_group": "investment",
           "dependent": "premium",
-          "n": 1045,
-          "n_with": 19,
-          "coef": -0.050268400380944184,
-          "se": 0.026218834331395952,
-          "p": 0.05520453080544522,
-          "effect_pct": -4.9,
-          "mean_value_with": 1386723.0,
-          "mean_value_without": 1921529.0,
-          "mean_premium_with": 0.9477,
-          "mean_premium_without": 0.9887,
-          "q": 0.338128,
+          "n": 1211,
+          "n_with": 22,
+          "coef": -0.04486747340020443,
+          "se": 0.01962889309638163,
+          "p": 0.022266708458999068,
+          "effect_pct": -4.39,
+          "mean_value_with": 1439236.0,
+          "mean_value_without": 1978511.0,
+          "mean_premium_with": 0.9522,
+          "mean_premium_without": 0.9857,
+          "q": 0.261634,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
+        },
+        {
+          "term": "brand new",
+          "term_group": "quality",
+          "dependent": "premium",
+          "n": 1211,
+          "n_with": 666,
+          "coef": -0.04891208862140336,
+          "se": 0.02306594203646897,
+          "p": 0.03396113126544697,
+          "effect_pct": -4.77,
+          "mean_value_with": 1444134.0,
+          "mean_value_without": 2013050.0,
+          "mean_premium_with": 0.9582,
+          "mean_premium_without": 0.9875,
+          "q": 0.319235,
+          "model_version": "text-terms-v1",
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
+        },
+        {
+          "term": "rental",
+          "term_group": "investment",
+          "dependent": "premium",
+          "n": 1211,
+          "n_with": 124,
+          "coef": -0.038674522736653776,
+          "se": 0.019099879238724134,
+          "p": 0.042882057833420806,
+          "effect_pct": -3.79,
+          "mean_value_with": 1781009.0,
+          "mean_value_without": 1983418.0,
+          "mean_premium_with": 0.9511,
+          "mean_premium_without": 0.9871,
+          "q": 0.335909,
+          "model_version": "text-terms-v1",
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         },
         {
           "term": "coastal",
           "term_group": "views",
           "dependent": "premium",
-          "n": 1045,
-          "n_with": 1090,
-          "coef": 0.010995594748163195,
-          "se": 0.006670433854844445,
-          "p": 0.0992690302545053,
-          "effect_pct": 1.11,
-          "mean_value_with": 2020036.0,
-          "mean_value_without": 1827196.0,
-          "mean_premium_with": 1.0006,
-          "mean_premium_without": 0.9776,
-          "q": 0.459516,
+          "n": 1211,
+          "n_with": 1231,
+          "coef": 0.009396655330928656,
+          "se": 0.006266675553624874,
+          "p": 0.13375326239535285,
+          "effect_pct": 0.94,
+          "mean_value_with": 2073969.0,
+          "mean_value_without": 1886674.0,
+          "mean_premium_with": 0.9971,
+          "mean_premium_without": 0.9753,
+          "q": 0.62864,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
+        },
+        {
+          "term": "rangitoto",
+          "term_group": "views",
+          "dependent": "premium",
+          "n": 1211,
+          "n_with": 391,
+          "coef": 0.018009068841956903,
+          "se": 0.011575987567931883,
+          "p": 0.11977317889581243,
+          "effect_pct": 1.82,
+          "mean_value_with": 2776606.0,
+          "mean_value_without": 1834856.0,
+          "mean_premium_with": 1.022,
+          "mean_premium_without": 0.9791,
+          "q": 0.62864,
+          "model_version": "text-terms-v1",
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
+        },
+        {
+          "term": "reserve",
+          "term_group": "views",
+          "dependent": "premium",
+          "n": 1211,
+          "n_with": 213,
+          "coef": 0.014558787994549018,
+          "se": 0.0096360031248546,
+          "p": 0.1308205190354285,
+          "effect_pct": 1.47,
+          "mean_value_with": 1967324.0,
+          "mean_value_without": 1974717.0,
+          "mean_premium_with": 1.0017,
+          "mean_premium_without": 0.9839,
+          "q": 0.62864,
+          "model_version": "text-terms-v1",
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         },
         {
           "term": "subdivision",
           "term_group": "land",
           "dependent": "premium",
-          "n": 1045,
-          "n_with": 56,
-          "coef": -0.03870313698995265,
-          "se": 0.02255012204272626,
-          "p": 0.08610420743701241,
-          "effect_pct": -3.8,
-          "mean_value_with": 2105793.0,
-          "mean_value_without": 1914133.0,
-          "mean_premium_with": 0.9303,
-          "mean_premium_without": 0.9894,
-          "q": 0.459516,
+          "n": 1211,
+          "n_with": 61,
+          "coef": -0.08608953932378846,
+          "se": 0.05294484243983925,
+          "p": 0.1039447313718521,
+          "effect_pct": -8.25,
+          "mean_value_with": 2026951.0,
+          "mean_value_without": 1973215.0,
+          "mean_premium_with": 0.9034,
+          "mean_premium_without": 0.9868,
+          "q": 0.62864,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
+        },
+        {
+          "term": "original",
+          "term_group": "quality",
+          "dependent": "premium",
+          "n": 1211,
+          "n_with": 80,
+          "coef": 0.01398434977117979,
+          "se": 0.009984000831823485,
+          "p": 0.16131100002769283,
+          "effect_pct": 1.41,
+          "mean_value_with": 2473879.0,
+          "mean_value_without": 1949370.0,
+          "mean_premium_with": 1.0013,
+          "mean_premium_without": 0.9847,
+          "q": 0.658822,
+          "model_version": "text-terms-v1",
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         },
         {
           "term": "garage",
           "term_group": "amenity",
           "dependent": "premium",
-          "n": 1045,
-          "n_with": 1131,
-          "coef": 0.011169192376970083,
-          "se": 0.006987408797876583,
-          "p": 0.10993749269982625,
-          "effect_pct": 1.12,
-          "mean_value_with": 1764080.0,
-          "mean_value_without": 2065879.0,
-          "mean_premium_with": 0.995,
-          "mean_premium_without": 0.9819,
-          "q": 0.459516,
+          "n": 1211,
+          "n_with": 1272,
+          "coef": 0.0085540519838103,
+          "se": 0.006512425192998711,
+          "p": 0.18901547788235895,
+          "effect_pct": 0.86,
+          "mean_value_with": 1771006.0,
+          "mean_value_without": 2166336.0,
+          "mean_premium_with": 0.9905,
+          "mean_premium_without": 0.9807,
+          "q": 0.658822,
           "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
-        },
-        {
-          "term": "sunny",
-          "term_group": "orientation",
-          "dependent": "premium",
-          "n": 1045,
-          "n_with": 393,
-          "coef": 0.012348153470511707,
-          "se": 0.007781287790969944,
-          "p": 0.11253448347072012,
-          "effect_pct": 1.24,
-          "mean_value_with": 1558268.0,
-          "mean_value_without": 2009927.0,
-          "mean_premium_with": 0.9944,
-          "mean_premium_without": 0.9868,
-          "q": 0.459516,
-          "model_version": "text-terms-v1",
-          "updated_at": "2026-12-05T20:52:10.890446+00:00"
+          "updated_at": "2026-12-07T03:11:46.830704+00:00"
         }
       ],
       "note": "Curated pre-specified phrases; OLS controls for suburb, type, beds, baths, land/floor area, DOM, tenure and sale method; HC3 + BH-FDR within each dependent. Associations are conditional, not causal, and the value target is the Homes AVM."
@@ -2353,141 +2359,141 @@
         "5": "Asking price",
         "9": "Other"
       },
-      "n": 2757,
+      "n": 2749,
       "ols": {
-        "n": 1044,
-        "r2": 0.1224,
+        "n": 1210,
+        "r2": 0.1112,
         "terms": {
           "C(stage_c)[T.1]": {
-            "coef": -0.0462,
-            "p": 0.0744
+            "coef": -0.0455,
+            "p": 0.1064
           },
           "C(stage_c)[T.2]": {
-            "coef": 0.0083,
-            "p": 0.5714
+            "coef": 0.0115,
+            "p": 0.3643
           },
           "C(stage_c)[T.3]": {
-            "coef": -0.0056,
-            "p": 0.5419
+            "coef": -0.0044,
+            "p": 0.6079
           },
           "C(stage_c)[T.4]": {
-            "coef": -0.0063,
-            "p": 0.7417
+            "coef": -0.0003,
+            "p": 0.9827
           },
           "C(stage_c)[T.5]": {
-            "coef": -0.0009,
-            "p": 0.8938
+            "coef": 0.0032,
+            "p": 0.6363
           },
           "C(stage_c)[T.9]": {
             "coef": -0.0,
-            "p": 0.9283
+            "p": 0.377
           }
         },
         "1": {
-          "coef": -0.0462,
-          "p": 0.0744
+          "coef": -0.0455,
+          "p": 0.1064
         },
         "2": {
-          "coef": 0.0083,
-          "p": 0.5714
+          "coef": 0.0115,
+          "p": 0.3643
         },
         "3": {
-          "coef": -0.0056,
-          "p": 0.5419
+          "coef": -0.0044,
+          "p": 0.6079
         },
         "4": {
-          "coef": -0.0063,
-          "p": 0.7417
+          "coef": -0.0003,
+          "p": 0.9827
         },
         "5": {
-          "coef": -0.0009,
-          "p": 0.8938
+          "coef": 0.0032,
+          "p": 0.6363
         },
         "9": {
           "coef": -0.0,
-          "p": 0.9283
+          "p": 0.377
         }
       },
-      "updated_at": "2026-12-05T20:35:17.567526+00:00"
+      "updated_at": "2026-12-07T03:11:36.873267+00:00"
     },
     "counts": {
-      "listings": 2834,
-      "sales": 775,
-      "properties": 1781,
+      "listings": 2836,
+      "sales": 789,
+      "properties": 1958,
       "schools": 437,
-      "estimate_history": 27786,
-      "events": 9631,
-      "active_listings": 2189,
-      "delisted_listings": 645,
-      "model_predictions": 8070,
-      "price_history": 3520,
-      "price_dynamics": 2834,
-      "property_sales": 3485,
-      "sale_outcomes": 39,
-      "listing_signals": 2834,
-      "tenure_known": 1526,
-      "build_year_known": 1088,
-      "description_changes": 1047
+      "estimate_history": 32109,
+      "events": 9892,
+      "active_listings": 2190,
+      "delisted_listings": 646,
+      "model_predictions": 8210,
+      "price_history": 3533,
+      "price_dynamics": 2836,
+      "property_sales": 3971,
+      "sale_outcomes": 42,
+      "listing_signals": 2836,
+      "tenure_known": 1730,
+      "build_year_known": 1260,
+      "description_changes": 1073
     },
     "lifecycle": {
       "available": true,
-      "inventory_ids": 2189,
-      "marked_delisted": 645,
+      "inventory_ids": 2190,
+      "marked_delisted": 646,
       "relisted": 0
     },
     "history_policy": {
-      "snapshots_before": 75722,
-      "snapshots_keep": 75722,
+      "snapshots_before": 77912,
+      "snapshots_keep": 77912,
       "snapshots_removed": 0,
-      "estimate_history_before": 28130,
-      "estimate_history_keep": 27786,
+      "estimate_history_before": 32453,
+      "estimate_history_keep": 32109,
       "estimate_history_removed": 344,
       "snapshot_days_full": 120,
       "older_snapshot_rule": "first+last capture per listing per month"
     },
     "sale_feedback": {
-      "matched": 39,
-      "outcomes": 39,
-      "median_ratio": 0.981555,
-      "mae": 146562.6,
-      "predictions_applied": 2134,
+      "matched": 42,
+      "outcomes": 42,
+      "median_ratio": 0.987551,
+      "mae": 143457.1,
+      "predictions_applied": 2125,
       "ml": {
         "available": true,
-        "n": 39,
-        "mae": 206855.3,
-        "mape": 0.1211
+        "n": 42,
+        "mae": 196646.4,
+        "mape": 0.1135
       }
     },
-    "listing_signals": 2834,
+    "listing_signals": 2836,
     "derived": {
-      "standard": 2757,
-      "hedonic_predictions": 2757,
-      "text_eligible": 2383,
-      "text_features": 2383,
+      "standard": 2749,
+      "hedonic_predictions": 2749,
+      "text_eligible": 2684,
+      "text_features": 2684,
       "text_nulls": 0,
       "topics": 12,
       "model_metrics": 41,
       "text_metrics": 49,
       "text_terms": 100,
       "sale_stages": 6,
-      "price_dynamics": 2834,
-      "property_sales": 3485,
-      "sale_outcomes": 39,
-      "listing_signals": 2834,
-      "tenure_known": 1526,
-      "build_year_known": 1088,
-      "price_history": 3520,
+      "price_dynamics": 2836,
+      "property_sales": 3971,
+      "sale_outcomes": 42,
+      "listing_signals": 2836,
+      "tenure_known": 1730,
+      "build_year_known": 1260,
+      "price_history": 3533,
       "price_history_missing_dates": 0,
       "validated": true,
       "errors": []
     },
     "manifest": {
       "started_at": "2026-10-23T14:16:36.107264+00:00",
-      "finished_at": "2026-12-05T19:18:03.922965+00:00",
-      "unique_listings": 2834,
-      "details_ok": 2457,
-      "details_missing_estimate": 1378,
-      "details_failed": 377
+      "finished_at": "2026-12-07T03:09:32.651344+00:00",
+      "unique_listings": 2836,
+      "details_ok": 2771,
+      "details_missing_estimate": 1521,
+      "details_failed": 65
     }
   }
 }

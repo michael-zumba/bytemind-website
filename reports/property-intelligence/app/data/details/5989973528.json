@@ -17,7 +17,7 @@
   "sale_method": "Price by negotiation",
   "deadline_at": null,
   "listed_at": "2026-06-16T20:51:37.127000+00:00",
-  "days_on_market": 171,
+  "days_on_market": 173,
   "lat": -36.8626371,
   "lon": 174.8498536,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2312889191.jpg",
@@ -29,11 +29,11 @@
   "estimate_high": 1809489,
   "estimate_source": "homes_avm",
   "estimate_updated_at": "2026-11-25T11:00:00+00:00",
-  "comp_low": 1400943,
+  "comp_low": 1397143,
   "comp_mid": 1553841,
   "comp_high": 1711111,
   "comp_confidence": "high",
-  "comp_n": 115,
+  "comp_n": 126,
   "value_low": 1601988,
   "value_mid": 1705739,
   "value_high": 1809489,
@@ -51,8 +51,8 @@
   "ask_gap": null,
   "ask_gap_pct": null,
   "deal_gap": null,
-  "view_count": 26414,
-  "watchers": 638,
+  "view_count": 26615,
+  "watchers": 637,
   "is_standard": 1,
   "standard_reason": null,
   "tenure": "crosslease",
@@ -63,7 +63,7 @@
   "change_signal": "price increase",
   "change_count": 9,
   "last_change_at": "2026-11-25T22:00:29.454900+00:00",
-  "days_since_last_change": 9.94,
+  "days_since_last_change": 11.22,
   "price_drop_count": 0,
   "description_change_count": 1,
   "prior_sale_count": 2,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 3,
-  "sale_pressure": 73.5,
+  "sale_pressure": 73.8,
   "sale_pressure_label": "high",
-  "model_low": 1545403,
-  "model_mid": 1680192,
-  "model_high": 1831059,
+  "model_low": 1540763,
+  "model_mid": 1679162,
+  "model_high": 1828241,
   "model_confidence": "high",
-  "text_signal_pct": 13.7674,
-  "description_index": 0.721423,
+  "text_signal_pct": 10.5767,
+  "description_index": 0.544882,
   "events_count": 9,
   "last_event": "cv_change",
   "schools": [
@@ -268,11 +268,11 @@
   ],
   "model": {
     "listing_id": 5989973528,
-    "low": 1545403,
-    "mid": 1680192,
-    "high": 1831059,
+    "low": 1540763,
+    "mid": 1679162,
+    "high": 1828241,
     "confidence": "high",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0836, 0.086], \"rel_width\": 0.17, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.086, 0.0851], \"rel_width\": 0.1712, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
   },
   "text": {
     "listing_id": 5989973528,
@@ -286,67 +286,48 @@
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.3679,
-    "description_premium_pct": 13.7674,
-    "description_index": 0.721423,
+    "description_premium_pct": 10.5767,
+    "description_index": 0.544882,
     "lexicon_hits_json": "{\"urgency\": 2, \"luxury\": 0, \"condition_renovation\": 0, \"views_waterfront\": 0, \"family_school\": 0, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-12-05T20:35:57.498376+00:00",
+    "updated_at": "2026-12-07T03:11:38.150704+00:00",
     "top_topics": [
       {
         "topic_id": 1,
-        "weight": 0.759712,
+        "weight": 0.764618,
         "label": "Development & land potential",
         "top_terms": [
           "potential",
           "future",
           "site",
+          "property",
           "subject",
           "development",
           "land",
-          "property",
           "council",
           "existing",
-          "approval",
-          "subject council",
-          "value"
+          "value",
+          "possibilities",
+          "subject council"
         ]
       },
       {
         "topic_id": 6,
-        "weight": 0.229563,
+        "weight": 0.235382,
         "label": "Parking, garden & section",
         "top_terms": [
           "fenced",
           "street",
           "parking",
+          "fully",
           "garden",
           "fully fenced",
-          "room",
-          "fully",
-          "street parking",
           "brick",
-          "double",
+          "room",
+          "street parking",
           "sunny",
-          "deck"
-        ]
-      },
-      {
-        "topic_id": 2,
-        "weight": 0.010725,
-        "label": "Brick / tile / low-maintenance units",
-        "top_terms": [
-          "low maintenance",
-          "maintenance",
-          "low",
-          "brand new",
-          "brand",
-          "new",
-          "single",
-          "easy care",
-          "care",
-          "quality",
-          "stylish",
-          "strathmill"
+          "double",
+          "north facing"
         ]
       },
       {
@@ -355,17 +336,36 @@
         "label": "Family living & entertaining",
         "top_terms": [
           "morning",
-          "relaxed",
           "friends",
+          "relaxed",
           "coffee",
           "life",
           "morning coffee",
+          "sense",
           "inviting",
           "setting",
-          "sense",
-          "welcoming",
           "step",
-          "summer"
+          "peaceful",
+          "welcoming"
+        ]
+      },
+      {
+        "topic_id": 2,
+        "weight": 0.0,
+        "label": "Brick / tile / low-maintenance units",
+        "top_terms": [
+          "low maintenance",
+          "maintenance",
+          "low",
+          "single",
+          "easy care",
+          "brand new",
+          "brand",
+          "care",
+          "new",
+          "quality",
+          "convenience",
+          "strathmill"
         ]
       }
     ]
@@ -492,14 +492,14 @@
     "first_description_change_at": null,
     "last_description_change_at": null,
     "days_to_first_change": 19.38,
-    "days_since_last_change": 24.19,
+    "days_since_last_change": 25.46,
     "avg_days_between_changes": null,
     "cumulative_change": 0,
     "cumulative_change_pct": 0.0,
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": "removed",
-    "updated_at": "2026-12-05T20:35:17.567526+00:00"
+    "updated_at": "2026-12-07T03:11:36.873267+00:00"
   },
   "body": "Our owners are highly motivated to sell and understand that we need buyers prepared to undertake the necessary improvements and unlock the property's potential. \r\n\r\nFor further information about the property - please send an enquiry or call Vanessa & Jono before booking in your viewing \r\n\r\nOur instructions are clear - this property MUST BE SOLD BY DECEMBER!",
   "photos": [
@@ -730,20 +730,6 @@
       "estimate_mid": 2010000
     },
     {
-      "property_id": "d2bd1304-d1c6-430e-8058-2041ccf2fa48",
-      "address": "90 Grampian Road, St Heliers, Auckland",
-      "sale_price": 5250000,
-      "sale_date": "2026-09-13T00:00:00+00:00",
-      "distance_km": 0.38,
-      "bedrooms": 4,
-      "bathrooms": 3,
-      "land_area": null,
-      "floor_area": null,
-      "property_type": null,
-      "cv": 2775000,
-      "estimate_mid": 5290000
-    },
-    {
       "property_id": "68f391c1-cf4a-4172-acdd-e7df8c35bfa1",
       "address": "12A Sayegh Street, St Heliers, Auckland",
       "sale_price": 1950000,
@@ -854,6 +840,20 @@
       "property_type": null,
       "cv": 2150000,
       "estimate_mid": 2280000
+    },
+    {
+      "property_id": "819c261e-17db-4a8e-822d-d5fdb7560efe",
+      "address": "48 The Parade, St Heliers, Auckland",
+      "sale_price": 2830000,
+      "sale_date": "2026-09-30T00:00:00+00:00",
+      "distance_km": 0.94,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "land_area": null,
+      "floor_area": null,
+      "property_type": null,
+      "cv": 2925000,
+      "estimate_mid": 2860000
     }
   ],
   "valuation": {
@@ -876,20 +876,20 @@
       {
         "name": "Nearby sold comparables",
         "range": "$1.40M – $1.71M",
-        "low": 1400943,
+        "low": 1397143,
         "mid": 1553841,
         "high": 1711111,
-        "updated_at": "2026-12-05T20:35:17.567526+00:00",
+        "updated_at": "2026-12-07T03:11:36.873267+00:00",
         "confidence": "high",
-        "n": 115,
+        "n": 126,
         "basis": {
           "confidence": "high",
           "source": "sold_comps",
-          "n": 115,
-          "n_eff": 20.3,
+          "n": 126,
+          "n_eff": 20.81,
           "radius_km": 3.0,
           "median_ratio": 0.9417,
-          "iqr_ratio": 0.1996,
+          "iqr_ratio": 0.2021,
           "same_suburb": 31,
           "model_version": "comp-cv-v1"
         }

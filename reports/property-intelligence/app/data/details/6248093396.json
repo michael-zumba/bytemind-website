@@ -17,7 +17,7 @@
   "sale_method": "Auction",
   "deadline_at": "2026-12-16T23:00:00+00:00",
   "listed_at": "2026-11-25T03:46:00.563000+00:00",
-  "days_on_market": 9,
+  "days_on_market": 11,
   "lat": -36.7793918,
   "lon": 174.774133,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2344258459.jpg",
@@ -63,7 +63,7 @@
   "change_signal": null,
   "change_count": 1,
   "last_change_at": "2026-11-26T02:30:57.551421+00:00",
-  "days_since_last_change": 9.75,
+  "days_since_last_change": 11.03,
   "price_drop_count": 0,
   "description_change_count": 0,
   "prior_sale_count": 4,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 0,
-  "sale_pressure": 1.5,
+  "sale_pressure": 1.8,
   "sale_pressure_label": "low",
-  "model_low": 3454559,
-  "model_mid": 3755863,
-  "model_high": 4093108,
+  "model_low": 3424214,
+  "model_mid": 3731794,
+  "model_high": 4063108,
   "model_confidence": "high",
-  "text_signal_pct": 22.7921,
-  "description_index": 1.148381,
+  "text_signal_pct": 26.4326,
+  "description_index": 1.271109,
   "events_count": 1,
   "last_event": "new_listing",
   "schools": [
@@ -288,33 +288,52 @@
   ],
   "model": {
     "listing_id": 6248093396,
-    "low": 3454559,
-    "mid": 3755863,
-    "high": 4093108,
+    "low": 3424214,
+    "mid": 3731794,
+    "high": 4063108,
     "confidence": "high",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0836, 0.086], \"rel_width\": 0.17, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.086, 0.0851], \"rel_width\": 0.1712, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
   },
   "text": {
     "listing_id": 6248093396,
     "word_count": 351,
     "exclamations": 0,
     "urgency": 0.0,
-    "luxury": 0.3185,
-    "condition_renovation": 0.1219,
-    "views_waterfront": 0.1516,
-    "family_school": 0.1996,
+    "luxury": 0.3148,
+    "condition_renovation": 0.1211,
+    "views_waterfront": 0.1535,
+    "family_school": 0.1994,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.2439,
-    "description_premium_pct": 22.7921,
-    "description_index": 1.148381,
+    "description_premium_pct": 26.4326,
+    "description_index": 1.271109,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 4, \"condition_renovation\": 1, \"views_waterfront\": 2, \"family_school\": 4, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-12-05T20:35:57.498376+00:00",
+    "updated_at": "2026-12-07T03:11:38.150704+00:00",
     "top_topics": [
       {
-        "topic_id": 11,
-        "weight": 0.249095,
+        "topic_id": 10,
+        "weight": 0.288792,
+        "label": "Luxury, architectural & prestige",
+        "top_terms": [
+          "views",
+          "residence",
+          "expansive",
+          "scale",
+          "waterfront",
+          "gulf",
+          "harbour",
+          "spectacular",
+          "pool",
+          "hauraki",
+          "hauraki gulf",
+          "substantial"
+        ]
+      },
+      {
+        "topic_id": 8,
+        "weight": 0.279985,
         "label": "Bedrooms, bathrooms & layout",
         "top_terms": [
           "wardrobe",
@@ -324,68 +343,49 @@
           "master",
           "upstairs",
           "bathroom",
-          "family bathroom",
-          "floor",
-          "lounge",
           "suite",
-          "master suite"
-        ]
-      },
-      {
-        "topic_id": 4,
-        "weight": 0.224185,
-        "label": "Luxury, architectural & prestige",
-        "top_terms": [
-          "quality",
-          "premium",
-          "designer",
-          "finishes",
-          "appliances",
-          "year",
-          "luxury",
-          "designer kitchen",
-          "design",
-          "comfort",
-          "new",
-          "heating"
-        ]
-      },
-      {
-        "topic_id": 10,
-        "weight": 0.223064,
-        "label": "Sea views & coastal outlook",
-        "top_terms": [
-          "views",
-          "sea",
-          "residence",
-          "gulf",
-          "sea views",
-          "expansive",
-          "waterfront",
-          "hauraki",
-          "hauraki gulf",
-          "elevated",
-          "position",
-          "spectacular"
+          "family bathroom",
+          "lounge",
+          "master suite",
+          "floor"
         ]
       },
       {
         "topic_id": 0,
-        "weight": 0.190859,
+        "weight": 0.203458,
         "label": "Family living & entertaining",
         "top_terms": [
           "morning",
-          "relaxed",
           "friends",
+          "relaxed",
           "coffee",
           "life",
           "morning coffee",
+          "sense",
           "inviting",
           "setting",
-          "sense",
-          "welcoming",
           "step",
-          "summer"
+          "peaceful",
+          "welcoming"
+        ]
+      },
+      {
+        "topic_id": 3,
+        "weight": 0.160258,
+        "label": "New build / brand-new quality",
+        "top_terms": [
+          "quality",
+          "premium",
+          "finishes",
+          "appliances",
+          "designer",
+          "year",
+          "new",
+          "brand",
+          "brand new",
+          "designer kitchen",
+          "comfort",
+          "luxury"
         ]
       }
     ]
@@ -467,7 +467,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-12-05T20:35:17.567526+00:00"
+    "updated_at": "2026-12-07T03:11:36.873267+00:00"
   },
   "body": "Our Spanish-based owner has decided it is time to relinquish her European-inspired haven on Takapuna's coveted Golden Mile. Privately positioned well back from the road behind an automatic gate, this substantial 337sqm solid masonry residence enjoys a wonderfully peaceful and private setting, offering a lifestyle of space, comfort and understated sophistication.\r\n\r\nA timeless European aesthetic is woven throughout, with classic white shutters, wrought-iron balustrades, bedroom ceiling fans and impressive high ceilings. Light-filled interiors, generous proportions and an abundance of double-glazed windows create a relaxed yet sophisticated coastal ambience, with a seamless connection between indoor and outdoor living. \r\n\r\nThe ground floor offers exceptional flexibility for guests, teenagers or extended family, featuring its own spacious lounge with gas fireplace, bedroom and bathroom. The internal garage accommodates up to three vehicles, with abundant additional storage.\r\n\r\nUpstairs, the heart of the home is where family and friends naturally come together. A generous lounge, warmed by a gas fireplace, opens on one side to a Juliet balcony and on the other to a pergola-covered terrace. Enjoying beautiful sunshine well into the evening during summer, this inviting outdoor setting is perfect for relaxed entertaining and long summer evenings. Expansive doors surrounding the dining area open wide to invite fresh air and enhance the sense of space. The well-appointed chef's kitchen is equally impressive, featuring a substantial island bench and quality Miele appliances. Three double bedrooms are also positioned on this level, complemented by a guest powder room and family bathroom.\r\n\r\nThe entire top floor is devoted to an impressive master retreat, offering exceptional space, comfort and privacy. The generous bedroom provides ample room for a nursery or private sitting area, while the beautifully appointed tiled ensuite features a spa bath, twin vanities and double shower. A dedicated dressing room completes the suite, with illuminated attic storage providing a practical solution for luggage and seasonal belongings.\r\n\r\nSophisticated, stylish and exceptionally spacious, this is Golden Mile living at its finest - a private European-inspired coastal sanctuary in one of Takapuna's most sought-after locations.\r\n\r\nAuction 17th December at 12.00pm (Unless Sold Prior) In Rooms, 128 Hurstmere Road, Takapuna\r\nTo download property files please go to: https://www.harcourtsfiles.co.nz/listings/GMG7",
   "photos": [
@@ -849,14 +849,14 @@
         "low": 3293788,
         "mid": 3592727,
         "high": 3934118,
-        "updated_at": "2026-12-05T20:35:17.567526+00:00",
+        "updated_at": "2026-12-07T03:11:36.873267+00:00",
         "confidence": "high",
         "n": 79,
         "basis": {
           "confidence": "high",
           "source": "sold_comps",
           "n": 79,
-          "n_eff": 10.21,
+          "n_eff": 10.15,
           "radius_km": 3.0,
           "median_ratio": 0.9455,
           "iqr_ratio": 0.1782,

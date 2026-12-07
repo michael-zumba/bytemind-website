@@ -11,13 +11,13 @@
   "parking": 6,
   "land_area": null,
   "floor_area": null,
-  "price_display": "Auction on 10 Dec, 12:00 pm",
+  "price_display": "Price by negotiation",
   "asking_price": null,
   "asking_kind": null,
-  "sale_method": "Auction",
+  "sale_method": "Price by negotiation",
   "deadline_at": "2026-12-09T23:00:00+00:00",
   "listed_at": "2026-11-17T20:56:43.830000+00:00",
-  "days_on_market": 18,
+  "days_on_market": 19,
   "lat": -36.7649561,
   "lon": 174.7618526,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2342725716.jpg",
@@ -61,9 +61,9 @@
   "school_zone_eqi_mean": 387.8,
   "school_zone_label": "In zone for 5 schools",
   "change_signal": "copy changed",
-  "change_count": 4,
-  "last_change_at": "2026-12-02T19:56:04.644001+00:00",
-  "days_since_last_change": 4.3,
+  "change_count": 6,
+  "last_change_at": "2026-12-07T14:38:48.476617+00:00",
+  "days_since_last_change": 0.13,
   "price_drop_count": 0,
   "description_change_count": 2,
   "prior_sale_count": 2,
@@ -73,16 +73,16 @@
   "sale_frequency_label": "Longer holding period",
   "status": "active",
   "delisted_at": null,
-  "sale_method_stage": 0,
-  "sale_pressure": 13.0,
-  "sale_pressure_label": "low",
-  "model_low": 1937749,
-  "model_mid": 2111808,
-  "model_high": 2299297,
+  "sale_method_stage": 3,
+  "sale_pressure": 53.2,
+  "sale_pressure_label": "medium",
+  "model_low": 1941403,
+  "model_mid": 2118515,
+  "model_high": 2309028,
   "model_confidence": "medium",
-  "text_signal_pct": -13.941,
-  "description_index": -0.813681,
-  "events_count": 4,
+  "text_signal_pct": -13.6816,
+  "description_index": -0.799953,
+  "events_count": 6,
   "last_event": "new_listing",
   "schools": [
     {
@@ -308,11 +308,11 @@
   ],
   "model": {
     "listing_id": 6235742951,
-    "low": 1937749,
-    "mid": 2111808,
-    "high": 2299297,
+    "low": 1941403,
+    "mid": 2118515,
+    "high": 2309028,
     "confidence": "medium",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.086, 0.0851], \"rel_width\": 0.1712, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0873, 0.0861], \"rel_width\": 0.1735, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
   },
   "text": {
     "listing_id": 6235742951,
@@ -321,20 +321,20 @@
     "urgency": 0.0,
     "luxury": 0.0,
     "condition_renovation": 0.0,
-    "views_waterfront": 0.1967,
-    "family_school": 0.5748,
+    "views_waterfront": 0.1971,
+    "family_school": 0.5736,
     "investment": 0.1324,
     "risk": 0.0,
     "readability": 0.652,
-    "description_premium_pct": -13.941,
-    "description_index": -0.813681,
+    "description_premium_pct": -13.6816,
+    "description_index": -0.799953,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 0, \"condition_renovation\": 0, \"views_waterfront\": 2, \"family_school\": 9, \"investment\": 1, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-12-07T03:11:38.150704+00:00",
+    "updated_at": "2026-12-07T17:46:15.590195+00:00",
     "top_topics": [
       {
         "topic_id": 5,
-        "weight": 0.415465,
+        "weight": 0.415857,
         "label": "Westlake school zone",
         "top_terms": [
           "westlake",
@@ -353,7 +353,7 @@
       },
       {
         "topic_id": 11,
-        "weight": 0.25476,
+        "weight": 0.256373,
         "label": "Family living & entertaining II",
         "top_terms": [
           "extended",
@@ -365,21 +365,21 @@
           "multiple",
           "family living",
           "teenagers",
-          "separate",
-          "families",
-          "sea views"
+          "sea",
+          "sea views",
+          "separate"
         ]
       },
       {
         "topic_id": 6,
-        "weight": 0.168595,
+        "weight": 0.17069,
         "label": "Parking, garden & section",
         "top_terms": [
-          "fenced",
           "street",
+          "fenced",
           "parking",
-          "fully",
           "garden",
+          "fully",
           "fully fenced",
           "brick",
           "room",
@@ -391,7 +391,7 @@
       },
       {
         "topic_id": 9,
-        "weight": 0.06875,
+        "weight": 0.069281,
         "label": "Sea views & coastal outlook",
         "top_terms": [
           "section",
@@ -399,8 +399,8 @@
           "build",
           "dream home",
           "views",
-          "whangaparaoa",
           "land",
+          "whangaparaoa",
           "sea",
           "sections",
           "penlink",
@@ -430,6 +430,20 @@
   ],
   "sale_outcome": null,
   "sale_events": [
+    {
+      "event_type": "method_change",
+      "event_at": "2026-12-07T14:38:48.476617+00:00",
+      "old_value": "auction/",
+      "new_value": "negotiation/",
+      "detail_json": "{\"old\": [\"auction\", null], \"new\": [\"negotiation\", null]}"
+    },
+    {
+      "event_type": "price_display_change",
+      "event_at": "2026-12-07T14:38:48.476617+00:00",
+      "old_value": "Auction on 10 Dec, 12:00 pm",
+      "new_value": "Price by negotiation",
+      "detail_json": "{\"old_price\": null, \"new_price\": null}"
+    },
     {
       "event_type": "title_change",
       "event_at": "2026-12-02T19:56:04.644001+00:00",
@@ -492,7 +506,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-12-07T03:11:36.873267+00:00"
+    "updated_at": "2026-12-07T17:46:14.320461+00:00"
   },
   "body": "1/36 Seaview Road, Castor Bay - with a Milford lifestyle right on your doorstep.\r\n\r\nOver 400sqm. Three levels. And views that simply stop you in your tracks.\r\n\r\nRangitoto. The Hauraki Gulf. Milford Beach. The marina. Takapuna. Right across to the Auckland skyline.\r\n\r\nBut the views are only part of the story.\r\n\r\nThis is a home designed to adapt.\r\n\r\nSplit-level living creates separation without disconnecting the family.\r\n\r\nMultiple living zones and self-contained spaces mean everyone can have their own space - extended family, teenagers, guests, an au pair, or even an income-producing setup.\r\n\r\nOr bring it all together and make the entire home work as one seriously spacious family residence.\r\n\r\nThe choice is yours.\r\n\r\nThe main living level delivers high-stud ceilings, a modern kitchen and excellent indoor-outdoor flow, opening to generous entertaining spaces made for summer afternoons and long lunches.\r\n\r\nOutside, it's sunny, private and easy care.\r\n\r\nAnd there's serious utility too - a large tandem garage with hobby or storage space, plus plenty of off-street parking for the boat, cars and toys.\r\n\r\nThen there's the location.\r\n\r\nWalk to Milford Marina. Walk to the beach. Walk to parks and reserves.\r\n\r\nWalk to Milford Village for your morning coffee, shopping, dinner or a night out.\r\n\r\nExcellent schooling is close by, with Campbells Bay Primary, Murrays Bay Intermediate, Wairau Intermediate and Westlake Boys and Girls High Schools all zoned, with St Joseph's, Rosmini and Carmel College also nearby.\r\n\r\nNorth Shore Hospital and Smales Farm are close. Motorway access is easy. And Takapuna is just minutes away.\r\n\r\nBig views. Big living. Separate when you want it. Connected when you need it.\r\n\r\n1/36 Seaview Road. Come and see what's possible.\r\n\r\nTo view property files, please follow this link: https://www.harcourtsfiles.co.nz/listings/K9I1",
   "photos": [
@@ -878,7 +892,7 @@
         "low": 1781091,
         "mid": 1970768,
         "high": 2104928,
-        "updated_at": "2026-12-07T03:11:36.873267+00:00",
+        "updated_at": "2026-12-07T17:46:14.320461+00:00",
         "confidence": "high",
         "n": 90,
         "basis": {

@@ -17,7 +17,7 @@
   "sale_method": "Price by negotiation",
   "deadline_at": null,
   "listed_at": "2026-11-23T03:01:27.633000+00:00",
-  "days_on_market": 14,
+  "days_on_market": 15,
   "lat": -36.6987686,
   "lon": 174.7245331,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2345068860.jpg",
@@ -51,8 +51,8 @@
   "ask_gap": null,
   "ask_gap_pct": null,
   "deal_gap": null,
-  "view_count": 1102,
-  "watchers": 12,
+  "view_count": 1224,
+  "watchers": 17,
   "is_standard": 1,
   "standard_reason": null,
   "tenure": "freehold",
@@ -63,7 +63,7 @@
   "change_signal": null,
   "change_count": 2,
   "last_change_at": "2026-11-25T21:34:57.879206+00:00",
-  "days_since_last_change": 11.84,
+  "days_since_last_change": 13.89,
   "price_drop_count": 0,
   "description_change_count": 0,
   "prior_sale_count": 1,
@@ -74,14 +74,14 @@
   "status": "active",
   "delisted_at": null,
   "sale_method_stage": 3,
-  "sale_pressure": 32.3,
+  "sale_pressure": 32.5,
   "sale_pressure_label": "low",
-  "model_low": 885922,
-  "model_mid": 966744,
-  "model_high": 1053681,
+  "model_low": 880671,
+  "model_mid": 958397,
+  "model_high": 1052023,
   "model_confidence": "high",
-  "text_signal_pct": -3.0338,
-  "description_index": -0.167508,
+  "text_signal_pct": -0.6721,
+  "description_index": -0.036869,
   "events_count": 2,
   "last_event": "new_listing",
   "schools": [
@@ -89,7 +89,7 @@
       "id": 27,
       "name": "LONG BAY COLLEGE",
       "type": "Secondary (Year 9-13)",
-      "roll": 1960,
+      "roll": 1961,
       "authority": "State",
       "gender": "Co-Educational",
       "decile": null,
@@ -278,11 +278,11 @@
   ],
   "model": {
     "listing_id": 6244696531,
-    "low": 885922,
-    "mid": 966744,
-    "high": 1053681,
+    "low": 880671,
+    "mid": 958397,
+    "high": 1052023,
     "confidence": "high",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0873, 0.0861], \"rel_width\": 0.1735, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.0846, 0.0932], \"rel_width\": 0.1788, \"selected\": \"structural\", \"variant\": \"with_cv\"}"
   },
   "text": {
     "listing_id": 6244696531,
@@ -290,21 +290,21 @@
     "exclamations": 0,
     "urgency": 0.0,
     "luxury": 0.0,
-    "condition_renovation": 0.1403,
-    "views_waterfront": 0.3564,
-    "family_school": 0.634,
+    "condition_renovation": 0.1338,
+    "views_waterfront": 0.3497,
+    "family_school": 0.6197,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.482,
-    "description_premium_pct": -3.0338,
-    "description_index": -0.167508,
+    "description_premium_pct": -0.6721,
+    "description_index": -0.036869,
     "lexicon_hits_json": "{\"urgency\": 0, \"luxury\": 0, \"condition_renovation\": 1, \"views_waterfront\": 4, \"family_school\": 11, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-12-07T17:46:15.590195+00:00",
+    "updated_at": "2026-12-09T19:01:14.014585+00:00",
     "top_topics": [
       {
         "topic_id": 8,
-        "weight": 0.262314,
+        "weight": 0.285344,
         "label": "Bedrooms, bathrooms & layout",
         "top_terms": [
           "wardrobe",
@@ -318,31 +318,12 @@
           "family bathroom",
           "lounge",
           "master suite",
-          "floor"
+          "separate"
         ]
       },
       {
-        "topic_id": 6,
-        "weight": 0.232464,
-        "label": "Parking, garden & section",
-        "top_terms": [
-          "street",
-          "fenced",
-          "parking",
-          "garden",
-          "fully",
-          "fully fenced",
-          "brick",
-          "room",
-          "street parking",
-          "sunny",
-          "double",
-          "north facing"
-        ]
-      },
-      {
-        "topic_id": 4,
-        "weight": 0.228309,
+        "topic_id": 11,
+        "weight": 0.195577,
         "label": "Apartment / lock-up-and-leave",
         "top_terms": [
           "apartment",
@@ -350,32 +331,51 @@
           "leave",
           "lock leave",
           "car",
+          "kensington",
           "secure",
           "park",
-          "kensington",
           "balcony",
+          "kensington park",
           "complex",
-          "pool",
-          "bedroom apartment"
+          "pool"
+        ]
+      },
+      {
+        "topic_id": 3,
+        "weight": 0.192597,
+        "label": "Parking, garden & section",
+        "top_terms": [
+          "fenced",
+          "street",
+          "fully",
+          "fully fenced",
+          "parking",
+          "garden",
+          "brick",
+          "room",
+          "street parking",
+          "sunny",
+          "facing",
+          "north facing"
         ]
       },
       {
         "topic_id": 2,
-        "weight": 0.100748,
+        "weight": 0.102795,
         "label": "Brick / tile / low-maintenance units",
         "top_terms": [
-          "low maintenance",
           "maintenance",
+          "low maintenance",
           "low",
           "single",
-          "easy care",
           "brand new",
           "brand",
-          "care",
           "new",
-          "quality",
-          "convenience",
-          "buyers"
+          "easy care",
+          "care",
+          "strathmill",
+          "buyers",
+          "convenience"
         ]
       }
     ]
@@ -440,20 +440,20 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-12-07T17:46:14.320461+00:00"
+    "updated_at": "2026-12-09T19:01:12.591664+00:00"
   },
   "body": "Looking for a home that actually works with your lifestyle and your budget? Tucked away in a prime pocket, 338C Glenvar Road delivers effortless low-maintenance living, elevated sea views, and a clever split-level layout built for modern life.\r\n\r\nWhether you are a first-home buyer wanting flatmates downstairs to help smash the mortgage, or a growing family with teenagers craving their own space, this floor plan nails the brief:\r\n\r\nDownstairs Independence & Outdoor Flow: Two generous bedrooms sit on the lower level, both opening directly out to a private, fully fenced lawn area. Serviced by a full family bathroom, it is an ideal setup for boarders, flatmates, guests, or teens who want their own domain.\r\n\r\nUpstairs Sanctuary: Retreat to your private top-floor master suite complete with a walk-in wardrobe, sleek ensuite, and covered deck for your morning coffee\r\n\r\nEntertainer’s Heart (with Zero Bathroom Queues): The light-filled open-plan living and dining zone anchors the home, featuring a contemporary kitchen, seamless flow to a sun-drenched entertaining area, and a separate guest toilet so visitors never have to use the main bathrooms and nobody is waiting in line during the morning rush.\r\n\r\nLock-Up-and-Leave Living: Complete with a single garage, an additional off-street car park, and ample storage on an easy-care 163m² footprint, your weekends belong to the beach not the lawnmower.\r\n\r\nLeave the car at home and stroll down to Long Bay Village for morning coffee, dinner at the local eateries, or a sunset walk along Long Bay Regional Park and Beach. Near Long Bay Primary, Northcross Intermediate, and Long Bay College, this address locks in long-term value on the North Shore.\r\n\r\nSmart layout, coastal views, two-car parking, and zero wasted maintenance come see how easily you can make this yours. View at our open homes this weekend or get in touch to book a private walkthrough.",
   "photos": [
-    "https://trademe.tmcdn.co.nz/photoserver/tq/2343724321.jpg",
-    "https://trademe.tmcdn.co.nz/photoserver/tq/2343724377.jpg",
-    "https://trademe.tmcdn.co.nz/photoserver/tq/2343724348.jpg",
     "https://trademe.tmcdn.co.nz/photoserver/tq/2345068860.jpg",
-    "https://trademe.tmcdn.co.nz/photoserver/tq/2343724458.jpg",
+    "https://trademe.tmcdn.co.nz/photoserver/tq/2343724321.jpg",
+    "https://trademe.tmcdn.co.nz/photoserver/tq/2343724432.jpg",
     "https://trademe.tmcdn.co.nz/photoserver/tq/2343724419.jpg",
+    "https://trademe.tmcdn.co.nz/photoserver/tq/2343724377.jpg",
+    "https://trademe.tmcdn.co.nz/photoserver/tq/2343724458.jpg",
+    "https://trademe.tmcdn.co.nz/photoserver/tq/2343724348.jpg",
     "https://trademe.tmcdn.co.nz/photoserver/tq/2343724393.jpg",
     "https://trademe.tmcdn.co.nz/photoserver/tq/2343724401.jpg",
     "https://trademe.tmcdn.co.nz/photoserver/tq/2343724362.jpg",
-    "https://trademe.tmcdn.co.nz/photoserver/tq/2343724432.jpg",
     "https://trademe.tmcdn.co.nz/photoserver/tq/2343724468.jpg",
     "https://trademe.tmcdn.co.nz/photoserver/tq/2343724485.jpg",
     "https://trademe.tmcdn.co.nz/photoserver/tq/2343724499.jpg",
@@ -465,9 +465,9 @@
     "https://trademe.tmcdn.co.nz/photoserver/tq/2343724613.jpg",
     "https://trademe.tmcdn.co.nz/photoserver/tq/2343724663.jpg",
     "https://trademe.tmcdn.co.nz/photoserver/tq/2343724651.jpg",
+    "https://trademe.tmcdn.co.nz/photoserver/tq/2345072663.jpg",
     "https://trademe.tmcdn.co.nz/photoserver/tq/2343724231.jpg",
-    "https://trademe.tmcdn.co.nz/photoserver/tq/2345072656.jpg",
-    "https://trademe.tmcdn.co.nz/photoserver/tq/2343724664.jpg"
+    "https://trademe.tmcdn.co.nz/photoserver/tq/2345072656.jpg"
   ],
   "agency": {
     "name": "Barfoot & Thompson Beach Haven, (Licensed: REAA 2008)",
@@ -826,18 +826,18 @@
         "low": 880000,
         "mid": 988182,
         "high": 1037313,
-        "updated_at": "2026-12-07T17:46:14.320461+00:00",
+        "updated_at": "2026-12-09T19:01:12.591664+00:00",
         "confidence": "high",
         "n": 116,
         "basis": {
           "confidence": "high",
           "source": "sold_comps",
           "n": 116,
-          "n_eff": 15.2,
+          "n_eff": 15.1,
           "radius_km": 3.0,
           "median_ratio": 0.9882,
           "iqr_ratio": 0.1592,
-          "same_suburb": 38,
+          "same_suburb": 37,
           "model_version": "comp-cv-v1"
         }
       },

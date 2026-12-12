@@ -17,7 +17,7 @@
   "sale_method": "Price by negotiation",
   "deadline_at": null,
   "listed_at": "2026-04-30T00:57:42.033000+00:00",
-  "days_on_market": 222,
+  "days_on_market": 225,
   "lat": -36.8880158,
   "lon": 174.9159088,
   "photo_url": "https://trademe.tmcdn.co.nz/photoserver/med/2303349608.jpg",
@@ -30,12 +30,12 @@
   "estimate_source": null,
   "estimate_updated_at": null,
   "comp_low": 1003000,
-  "comp_mid": 1400000,
+  "comp_mid": 1480000,
   "comp_high": 1870000,
   "comp_confidence": "low",
-  "comp_n": 33,
+  "comp_n": 39,
   "value_low": 1003000,
-  "value_mid": 1400000,
+  "value_mid": 1480000,
   "value_high": 1870000,
   "value_source": "sold_comps_absolute",
   "value_confidence": "low",
@@ -51,7 +51,7 @@
   "ask_gap": null,
   "ask_gap_pct": null,
   "deal_gap": null,
-  "view_count": 2582,
+  "view_count": 2606,
   "watchers": 20,
   "is_standard": 1,
   "standard_reason": null,
@@ -63,7 +63,7 @@
   "change_signal": null,
   "change_count": 1,
   "last_change_at": "2026-11-03T20:39:48.411071+00:00",
-  "days_since_last_change": 35.93,
+  "days_since_last_change": 38.2,
   "price_drop_count": 0,
   "description_change_count": 0,
   "prior_sale_count": 0,
@@ -76,12 +76,12 @@
   "sale_method_stage": 3,
   "sale_pressure": 60.0,
   "sale_pressure_label": "medium",
-  "model_low": 1022349,
-  "model_mid": 1388984,
-  "model_high": 1863374,
+  "model_low": 1106735,
+  "model_mid": 1534964,
+  "model_high": 2106962,
   "model_confidence": "low",
-  "text_signal_pct": -13.9477,
-  "description_index": -0.821299,
+  "text_signal_pct": -7.0384,
+  "description_index": -0.403283,
   "events_count": 1,
   "last_event": "new_listing",
   "schools": [
@@ -308,33 +308,71 @@
   ],
   "model": {
     "listing_id": 5910330518,
-    "low": 1022349,
-    "mid": 1388984,
-    "high": 1863374,
+    "low": 1106735,
+    "mid": 1534964,
+    "high": 2106962,
     "confidence": "low",
-    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3065, 0.2938], \"rel_width\": 0.6055, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
+    "basis_json": "{\"model_version\": \"hedonic-avm-v1\", \"interval\": [-0.3271, 0.3167], \"rel_width\": 0.6516, \"selected\": \"structural\", \"variant\": \"no_cv\"}"
   },
   "text": {
     "listing_id": 5910330518,
     "word_count": 217,
     "exclamations": 1,
-    "urgency": 0.3076,
-    "luxury": 0.5082,
+    "urgency": 0.3041,
+    "luxury": 0.5113,
     "condition_renovation": 0.0,
     "views_waterfront": 0.0,
-    "family_school": 0.3933,
+    "family_school": 0.4002,
     "investment": 0.0,
     "risk": 0.0,
     "readability": 0.4252,
-    "description_premium_pct": -13.9477,
-    "description_index": -0.821299,
+    "description_premium_pct": -7.0384,
+    "description_index": -0.403283,
     "lexicon_hits_json": "{\"urgency\": 1, \"luxury\": 4, \"condition_renovation\": 0, \"views_waterfront\": 0, \"family_school\": 5, \"investment\": 0, \"risk\": 0}",
     "model_version": "text-nmf-v1",
-    "updated_at": "2026-12-09T19:01:14.014585+00:00",
+    "updated_at": "2026-12-12T01:29:03.748124+00:00",
     "top_topics": [
       {
+        "topic_id": 7,
+        "weight": 0.303298,
+        "label": "School zones & catchments",
+        "top_terms": [
+          "macleans",
+          "macleans college",
+          "college",
+          "school",
+          "intermediate",
+          "suburb intermediate",
+          "marina",
+          "primary",
+          "pigeon",
+          "pigeon mountain",
+          "mountain",
+          "suburb marina"
+        ]
+      },
+      {
+        "topic_id": 8,
+        "weight": 0.258022,
+        "label": "Bedrooms, bathrooms & layout",
+        "top_terms": [
+          "separate",
+          "walk wardrobe",
+          "ensuite",
+          "bathroom",
+          "wardrobe",
+          "extended",
+          "upstairs",
+          "master",
+          "guests",
+          "extended family",
+          "walk",
+          "floor"
+        ]
+      },
+      {
         "topic_id": 6,
-        "weight": 0.281833,
+        "weight": 0.255705,
         "label": "New build / brand-new quality",
         "top_terms": [
           "quality",
@@ -344,68 +382,30 @@
           "designer",
           "year",
           "new",
+          "brand",
+          "brand new",
           "comfort",
-          "designer kitchen",
           "luxury",
-          "design",
-          "brand"
+          "designer kitchen"
         ]
       },
       {
-        "topic_id": 7,
-        "weight": 0.269014,
-        "label": "School zones & catchments",
+        "topic_id": 3,
+        "weight": 0.08916,
+        "label": "Luxury, architectural & prestige",
         "top_terms": [
-          "macleans",
-          "macleans college",
-          "college",
-          "intermediate",
-          "school",
-          "suburb intermediate",
-          "primary",
-          "pigeon",
-          "pigeon mountain",
-          "mountain",
-          "marina",
-          "suburb marina"
-        ]
-      },
-      {
-        "topic_id": 10,
-        "weight": 0.205131,
-        "label": "Family living & entertaining II",
-        "top_terms": [
-          "extended",
-          "extended family",
-          "flexibility",
-          "living areas",
-          "areas",
-          "guests",
-          "multiple",
-          "family living",
-          "teenagers",
-          "sea views",
-          "separate",
-          "sea"
-        ]
-      },
-      {
-        "topic_id": 8,
-        "weight": 0.175727,
-        "label": "Bedrooms, bathrooms & layout",
-        "top_terms": [
-          "wardrobe",
-          "walk wardrobe",
-          "ensuite",
-          "walk",
-          "master",
-          "upstairs",
-          "bathroom",
-          "suite",
-          "family bathroom",
-          "lounge",
-          "master suite",
-          "separate"
+          "residence",
+          "expansive",
+          "pool",
+          "scale",
+          "waterfront",
+          "substantial",
+          "views",
+          "swimming",
+          "swimming pool",
+          "harbour",
+          "spaces",
+          "setting"
         ]
       }
     ]
@@ -454,7 +454,7 @@
     "largest_drop": null,
     "largest_drop_pct": null,
     "last_direction": null,
-    "updated_at": "2026-12-09T19:01:12.591664+00:00"
+    "updated_at": "2026-12-12T01:29:02.368960+00:00"
   },
   "body": "Negotiation Range Low/Mid $1,300,000’s\r\n\r\nWalk to Macleans, huge floor area approx. 200sqm (more or less)\r\n\r\nDiscover the perfect blend of contemporary elegance and everyday comfort in this stunning free-standing residence. Designed for seamless indoor-outdoor living, this light-filled home opens effortlessly onto a generous first-floor deck—ideal for relaxing and entertaining.\r\n\r\nKey Features:\r\n• 5 Spacious Bedrooms & 3.5 Bathrooms – Perfect for multi-generational living or hosting guests in style.\r\n• Open-Plan Living – Sun-drenched lounge and dining areas extend through large sliding doors to a private, expansive deck, creating the ultimate indoor-outdoor flow.\r\n• Designer Kitchen – Equipped with premium Miele appliances, sleek cabinetry, and ample storage for a superior culinary experience.\r\n• Self-Contained Guest Suite – A private entry leads to a downstairs bedroom with its own en-suite, offering a perfect retreat for extended family or visitors.\r\n• Double Internal-Access Garage – Secure parking plus extra storage for added convenience.\r\n• Prime Location – Zoned for top-tier schools including Macleans College and BBI, with beaches, parks, and shopping centres just moments away.\r\n\r\nNestled in one of East Auckland’s most sought-after neighbourhoods, this exceptional home offers a lifestyle of convenience and prestige. With Macleans Park and Murvale Reserve nearby, outdoor adventures are always within reach.\r\n\r\nThis is a rare opportunity—don’t miss out! Contact us today to arrange a private viewing",
   "photos": [
@@ -488,20 +488,6 @@
   },
   "history": [],
   "comps": [
-    {
-      "property_id": "d344ecdf-dc0f-4a0d-bde3-55501b197215",
-      "address": "42 Murvale Drive, Bucklands Beach, Auckland",
-      "sale_price": 2150000,
-      "sale_date": "2026-09-04T00:00:00+00:00",
-      "distance_km": 0.11,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "land_area": null,
-      "floor_area": null,
-      "property_type": null,
-      "cv": 2225000,
-      "estimate_mid": 2150000
-    },
     {
       "property_id": "d1d7dc8b-a716-4335-bb7a-079f987055fc",
       "address": "48 Priestley Drive, Bucklands Beach, Auckland",
@@ -542,35 +528,21 @@
       "floor_area": null,
       "property_type": null,
       "cv": 2925000,
-      "estimate_mid": 2710000
+      "estimate_mid": 2810000
     },
     {
-      "property_id": "4839d005-c40f-4269-a5bc-6d1cc0e93b38",
-      "address": "69B Priestley Drive, Bucklands Beach, Auckland",
-      "sale_price": 1325000,
-      "sale_date": "2026-08-31T00:00:00+00:00",
-      "distance_km": 0.55,
-      "bedrooms": 3,
-      "bathrooms": null,
+      "property_id": "db250a83-0927-4a71-9288-a57e1b16e3c9",
+      "address": "27 Vanbrugh Place, Bucklands Beach, Auckland",
+      "sale_price": 1703000,
+      "sale_date": "2026-10-21T00:00:00+00:00",
+      "distance_km": 0.49,
+      "bedrooms": 4,
+      "bathrooms": 2,
       "land_area": null,
       "floor_area": null,
       "property_type": null,
-      "cv": 1400000,
-      "estimate_mid": 1330000
-    },
-    {
-      "property_id": "3be56937-a5e6-40a0-82ef-183b2ef87a6f",
-      "address": "3A Jillteresa Crescent, Half Moon Bay, Auckland",
-      "sale_price": 1488000,
-      "sale_date": "2026-08-28T00:00:00+00:00",
-      "distance_km": 0.66,
-      "bedrooms": 3,
-      "bathrooms": null,
-      "land_area": null,
-      "floor_area": null,
-      "property_type": null,
-      "cv": 1300000,
-      "estimate_mid": 1250000
+      "cv": 2075000,
+      "estimate_mid": 1990000
     },
     {
       "property_id": "4241a3c0-4a86-490f-b80c-64c40e0eeeea",
@@ -584,7 +556,21 @@
       "floor_area": null,
       "property_type": null,
       "cv": 1860000,
-      "estimate_mid": 1570000
+      "estimate_mid": 1540000
+    },
+    {
+      "property_id": "97042d86-2c1e-463b-87dc-33066ed2f643",
+      "address": "348D Bucklands Beach Road, Bucklands Beach, Auckland",
+      "sale_price": 963000,
+      "sale_date": "2026-10-16T00:00:00+00:00",
+      "distance_km": 0.66,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "land_area": null,
+      "floor_area": null,
+      "property_type": null,
+      "cv": 1075000,
+      "estimate_mid": 1040000
     },
     {
       "property_id": "f75ab3b6-246d-44b4-8229-ee275b2a769c",
@@ -612,7 +598,21 @@
       "floor_area": null,
       "property_type": null,
       "cv": 1375000,
-      "estimate_mid": 1220000
+      "estimate_mid": 1210000
+    },
+    {
+      "property_id": "da51f2e4-d5e1-472d-8ce8-9c0f33d81f78",
+      "address": "8 Malvina Place, Bucklands Beach, Auckland",
+      "sale_price": 1110000,
+      "sale_date": "2026-10-22T00:00:00+00:00",
+      "distance_km": 0.71,
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "land_area": null,
+      "floor_area": null,
+      "property_type": null,
+      "cv": 1325000,
+      "estimate_mid": 1190000
     },
     {
       "property_id": "1f34d94c-da76-47ee-b6d1-fe4d0a67662a",
@@ -640,26 +640,26 @@
       "floor_area": null,
       "property_type": null,
       "cv": 2300000,
-      "estimate_mid": 2250000
+      "estimate_mid": 2260000
     },
     {
-      "property_id": "b1db0fbb-1b00-4d8d-9b1e-9376ba792e17",
-      "address": "53C Hutchinsons Road, Bucklands Beach, Auckland",
-      "sale_price": 930000,
-      "sale_date": "2026-09-29T00:00:00+00:00",
-      "distance_km": 0.88,
+      "property_id": "8531e4ed-544c-4b33-9767-09fcf480230f",
+      "address": "60D Sunderlands Road, Half Moon Bay, Auckland",
+      "sale_price": 1050000,
+      "sale_date": "2026-11-02T00:00:00+00:00",
+      "distance_km": 0.8,
       "bedrooms": null,
       "bathrooms": null,
       "land_area": null,
       "floor_area": null,
       "property_type": null,
-      "cv": 1025000,
-      "estimate_mid": 930000
+      "cv": 1325000,
+      "estimate_mid": 1260000
     }
   ],
   "valuation": {
     "value_low": 1003000,
-    "value_mid": 1400000,
+    "value_mid": 1480000,
     "value_high": 1870000,
     "value_source": "sold_comps_absolute",
     "value_confidence": "low",
@@ -668,19 +668,19 @@
         "name": "Nearby sold comparables",
         "range": "$1M – $1.87M",
         "low": 1003000,
-        "mid": 1400000,
+        "mid": 1480000,
         "high": 1870000,
-        "updated_at": "2026-12-09T19:01:12.591664+00:00",
+        "updated_at": "2026-12-12T01:29:02.368960+00:00",
         "confidence": "low",
-        "n": 33,
+        "n": 39,
         "basis": {
           "confidence": "low",
           "source": "sold_comps_absolute",
-          "n": 33,
-          "n_eff": 11.27,
+          "n": 39,
+          "n_eff": 13.96,
           "radius_km": 3.0,
-          "iqr_ratio": 0.6193,
-          "same_suburb": 17,
+          "iqr_ratio": 0.5858,
+          "same_suburb": 21,
           "model_version": "comp-cv-v1"
         }
       }
